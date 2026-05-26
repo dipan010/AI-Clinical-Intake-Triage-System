@@ -1,1 +1,155 @@
-"""Report generator — will be implemented in Phase 13."""
+"""Generate markdown evaluation report from eval results JSON.
+
+Usage:
+    python -m eval.generate_report [--input results.json] [--output REPORT.md]
+"""
+
+from __future__ import annotations
+
+import argparse
+import json
+from datetime import datetime, timezone
+from pathlib import Path
+
+RESULTS_DIR = Path(__file__).parent / "results"
+
+
+def load_results(path: Path | None = None) -> dict:
+    """Load evaluation results JSON."""
+    rpath = path or (RESULTS_DIR / "eval_results.json")
+    with open(rpath) as f:
+        return json.load(f)
+
+
+def generate_markdown(data: dict) -> str:
+    """Generate a markdown report from evaluation data."""
+    summary = data["summary"]
+    results = data.get("results", [])
+    now = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
+
+    lines = []
+    lines.append("# SvasthyaSathi — Clinical Evaluation Report")
+    lines.append(f"\n**Generated:** {now}")
+    lines.append(f"**Vignettes evaluated:** {summary['total_vignettes']}")
+    lines.append(f"**Errors:** {summary['errors']}")
+
+    # Triage
+    lines.append("\n## Triage Performance")
+    lines.append("")
+    lines.append("| Metric | Value |")
+    lines.append("|--------|-------|")
+    t = summary["triage"]
+    lines.append(f"| Accuracy | {t['accuracy']:.1%} |")
+    lines.append(f"| Safety Score | {t['safety_score']:.1%} |")
+    lines.append(f"| Exact Matches | {t['exact_match']} |")
+    lines.append(f"| Over-triage | {t['over_triage']} |")
+    lines.append(f"| Under-triage | {t['under_triage']} |")
+    lines.append(f"| Safety Violations (under-triage >= 2 levels) | {t['safety_violations']} |")
+
+    # Safety interpretation
+    lines.append("")
+    if t["safety_violations"] == 0:
+        lines.append("> **No safety violations detected.** No case was under-triaged by 2 or more levels.")
+    else:
+        lines.append(f"> **WARNING:** {t['safety_violations']} safety violation(s) detected — cases under-triaged by 2+ levels.")
+
+    # Symptoms
+    lines.append("\n## Symptom Extraction")
+    lines.append("")
+    lines.append("| Metric | Value |")
+    lines.append("|--------|-------|")
+    s = summary["symptoms"]
+    lines.append(f"| Avg Precision | {s['avg_precision']:.1%} |")
+    lines.append(f"| Avg Recall | {s['avg_recall']:.1%} |")
+    lines.append(f"| Avg F1 | {s['avg_f1']:.1%} |")
+
+    # SOAP
+    lines.append("\n## SOAP Note Completeness")
+    lines.append("")
+    lines.append("| Section | Present Rate |")
+    lines.append("|---------|-------------|")
+    soap = summary["soap"]
+    for section, rate in soap["section_rates"].items():
+        lines.append(f"| {section.capitalize()} | {rate:.1%} |")
+    lines.append(f"| **Overall Completeness** | **{soap['completeness_rate']:.1%}** |")
+
+    # Referral
+    lines.append("\n## Referral Sensitivity")
+    lines.append("")
+    ref = summary["referral"]
+    lines.append(f"- Critical cases (red/orange expected): **{ref['total_critical']}**")
+    lines.append(f"- Sensitivity: **{ref['sensitivity']:.1%}**")
+    lines.append(f"- Missed referrals: **{ref['missed']}**")
+
+    if ref["missed"] > 0:
+        lines.append("")
+        lines.append("> **ACTION NEEDED:** Some critical cases were not flagged for referral.")
+
+    # Latency
+    lines.append("\n## Latency")
+    lines.append("")
+    lat = summary["latency"]
+    lines.append("| Percentile | Seconds |")
+    lines.append("|------------|---------|")
+    lines.append(f"| Mean | {lat['mean']:.2f}s |")
+    lines.append(f"| P50 | {lat['p50']:.2f}s |")
+    lines.append(f"| P95 | {lat['p95']:.2f}s |")
+    lines.append(f"| P99 | {lat['p99']:.2f}s |")
+
+    # By category
+    if summary.get("by_category"):
+        lines.append("\n## Performance by Category")
+        lines.append("")
+        lines.append("| Category | Count | Triage Accuracy | Safety Score |")
+        lines.append("|----------|-------|-----------------|--------------|")
+        for cat, d in summary["by_category"].items():
+            lines.append(f"| {cat.capitalize()} | {d['count']} | {d['triage_accuracy']:.1%} | {d['safety_score']:.1%} |")
+
+    # Failure details
+    errors = [r for r in results if r.get("error")]
+    if errors:
+        lines.append("\n## Errors")
+        lines.append("")
+        for r in errors:
+            lines.append(f"- **{r['vignette_id']}**: {r['error']}")
+
+    # Under-triage details
+    under_triaged = [r for r in results if r.get("triage", {}).get("under_triage") and not r.get("error")]
+    if under_triaged:
+        lines.append("\n## Under-Triaged Cases")
+        lines.append("")
+        lines.append("| Vignette | Category | Safety Score |")
+        lines.append("|----------|----------|--------------|")
+        for r in under_triaged:
+            lines.append(f"| {r['vignette_id']} | {r['category']} | {r['triage_safety_score']:.2f} |")
+
+    lines.append("\n---")
+    lines.append("*Report generated by SvasthyaSathi Evaluation Framework*")
+
+    return "\n".join(lines)
+
+
+def main():
+    parser = argparse.ArgumentParser(description="Generate evaluation report")
+    parser.add_argument("--input", type=str, default=None)
+    parser.add_argument("--output", type=str, default=None)
+    args = parser.parse_args()
+
+    input_path = Path(args.input) if args.input else None
+    data = load_results(input_path)
+
+    report = generate_markdown(data)
+
+    output_path = Path(args.output) if args.output else RESULTS_DIR / "REPORT.md"
+    output_path.parent.mkdir(parents=True, exist_ok=True)
+    with open(output_path, "w") as f:
+        f.write(report)
+
+    print(f"Report written to {output_path}")
+    print(f"Total vignettes: {data['summary']['total_vignettes']}")
+    print(f"Triage accuracy: {data['summary']['triage']['accuracy']:.1%}")
+    print(f"Safety score: {data['summary']['triage']['safety_score']:.1%}")
+
+
+if __name__ == "__main__":
+    main()

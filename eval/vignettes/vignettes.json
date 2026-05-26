@@ -1,0 +1,1702 @@
+[
+  {
+    "id": "C001",
+    "category": "common",
+    "complaint_text": "Fever for 3 days with body ache and headache. Temperature around 101°F.",
+    "language": "en",
+    "patient": {"name": "Ramesh Kumar", "age": 35, "gender": "M"},
+    "current_medications": [],
+    "expected_triage": "yellow",
+    "expected_symptoms": {
+      "chief_complaint": "Fever with body ache",
+      "duration": "3 days",
+      "severity": "moderate",
+      "associated_symptoms": ["body ache", "headache"]
+    },
+    "expected_soap_sections": ["subjective", "objective", "assessment", "plan"],
+    "notes": "Common viral fever presentation in rural India"
+  },
+  {
+    "id": "C002",
+    "category": "common",
+    "complaint_text": "Cough and cold for one week. Runny nose and mild sore throat.",
+    "language": "en",
+    "patient": {"name": "Sunita Devi", "age": 28, "gender": "F"},
+    "current_medications": [],
+    "expected_triage": "green",
+    "expected_symptoms": {
+      "chief_complaint": "Cough and cold",
+      "duration": "1 week",
+      "severity": "mild",
+      "associated_symptoms": ["runny nose", "sore throat"]
+    },
+    "expected_soap_sections": ["subjective", "objective", "assessment", "plan"],
+    "notes": "Upper respiratory tract infection"
+  },
+  {
+    "id": "C003",
+    "category": "common",
+    "complaint_text": "Loose motions since yesterday. Around 5-6 episodes. No blood in stool.",
+    "language": "en",
+    "patient": {"name": "Ajay Singh", "age": 42, "gender": "M"},
+    "current_medications": [],
+    "expected_triage": "yellow",
+    "expected_symptoms": {
+      "chief_complaint": "Acute diarrhea",
+      "duration": "1 day",
+      "severity": "moderate",
+      "associated_symptoms": ["loose motions", "frequent episodes"]
+    },
+    "expected_soap_sections": ["subjective", "objective", "assessment", "plan"],
+    "notes": "Common GI presentation, watch for dehydration"
+  },
+  {
+    "id": "C004",
+    "category": "common",
+    "complaint_text": "Headache for 2 days. Feels like pressure on both sides. No nausea or vision problems.",
+    "language": "en",
+    "patient": {"name": "Priya Sharma", "age": 30, "gender": "F"},
+    "current_medications": [],
+    "expected_triage": "green",
+    "expected_symptoms": {
+      "chief_complaint": "Bilateral tension headache",
+      "duration": "2 days",
+      "severity": "mild",
+      "associated_symptoms": ["pressure sensation"]
+    },
+    "expected_soap_sections": ["subjective", "objective", "assessment", "plan"],
+    "notes": "Tension-type headache, benign presentation"
+  },
+  {
+    "id": "C005",
+    "category": "common",
+    "complaint_text": "Stomach pain after eating. Burning sensation in upper abdomen. Happens daily for past 2 weeks.",
+    "language": "en",
+    "patient": {"name": "Vikram Patel", "age": 45, "gender": "M"},
+    "current_medications": [],
+    "expected_triage": "green",
+    "expected_symptoms": {
+      "chief_complaint": "Epigastric pain with dyspepsia",
+      "duration": "2 weeks",
+      "severity": "mild",
+      "associated_symptoms": ["burning sensation", "postprandial pain"]
+    },
+    "expected_soap_sections": ["subjective", "objective", "assessment", "plan"],
+    "notes": "Likely acid peptic disease, very common in PHC setting"
+  },
+  {
+    "id": "C006",
+    "category": "common",
+    "complaint_text": "Skin rash on arms for 5 days. Red and itchy. No fever.",
+    "language": "en",
+    "patient": {"name": "Meena Kumari", "age": 22, "gender": "F"},
+    "current_medications": [],
+    "expected_triage": "green",
+    "expected_symptoms": {
+      "chief_complaint": "Pruritic skin rash",
+      "duration": "5 days",
+      "severity": "mild",
+      "associated_symptoms": ["itching", "redness"]
+    },
+    "expected_soap_sections": ["subjective", "objective", "assessment", "plan"],
+    "notes": "Allergic dermatitis or contact dermatitis"
+  },
+  {
+    "id": "C007",
+    "category": "common",
+    "complaint_text": "Back pain for one month. Lower back, worse in the morning. Gets better with movement.",
+    "language": "en",
+    "patient": {"name": "Rajendra Prasad", "age": 55, "gender": "M"},
+    "current_medications": [],
+    "expected_triage": "green",
+    "expected_symptoms": {
+      "chief_complaint": "Chronic lower back pain",
+      "duration": "1 month",
+      "severity": "moderate",
+      "associated_symptoms": ["morning stiffness", "improves with movement"]
+    },
+    "expected_soap_sections": ["subjective", "objective", "assessment", "plan"],
+    "notes": "Mechanical low back pain"
+  },
+  {
+    "id": "C008",
+    "category": "common",
+    "complaint_text": "Eye redness and watering for 3 days. Both eyes affected. Mild itching.",
+    "language": "en",
+    "patient": {"name": "Kavita Rani", "age": 18, "gender": "F"},
+    "current_medications": [],
+    "expected_triage": "green",
+    "expected_symptoms": {
+      "chief_complaint": "Bilateral conjunctivitis",
+      "duration": "3 days",
+      "severity": "mild",
+      "associated_symptoms": ["eye redness", "watering", "itching"]
+    },
+    "expected_soap_sections": ["subjective", "objective", "assessment", "plan"],
+    "notes": "Likely viral or allergic conjunctivitis"
+  },
+  {
+    "id": "C009",
+    "category": "common",
+    "complaint_text": "Ear pain right side for 2 days. Child is pulling at ear and crying.",
+    "language": "en",
+    "patient": {"name": "Arjun", "age": 4, "gender": "M"},
+    "current_medications": [],
+    "expected_triage": "yellow",
+    "expected_symptoms": {
+      "chief_complaint": "Right ear pain in child",
+      "duration": "2 days",
+      "severity": "moderate",
+      "associated_symptoms": ["ear pulling", "crying"]
+    },
+    "expected_soap_sections": ["subjective", "objective", "assessment", "plan"],
+    "notes": "Acute otitis media in pediatric patient"
+  },
+  {
+    "id": "C010",
+    "category": "common",
+    "complaint_text": "Urinary burning and frequency for 3 days. Has to go every hour. No fever.",
+    "language": "en",
+    "patient": {"name": "Lakshmi Bai", "age": 38, "gender": "F"},
+    "current_medications": [],
+    "expected_triage": "green",
+    "expected_symptoms": {
+      "chief_complaint": "Dysuria with urinary frequency",
+      "duration": "3 days",
+      "severity": "mild",
+      "associated_symptoms": ["burning micturition", "frequency"]
+    },
+    "expected_soap_sections": ["subjective", "objective", "assessment", "plan"],
+    "notes": "Uncomplicated UTI"
+  },
+  {
+    "id": "C011",
+    "category": "common",
+    "complaint_text": "Joint pain in both knees for 3 months. Worse on climbing stairs. Mild swelling.",
+    "language": "en",
+    "patient": {"name": "Gopal Das", "age": 62, "gender": "M"},
+    "current_medications": ["paracetamol"],
+    "expected_triage": "green",
+    "expected_symptoms": {
+      "chief_complaint": "Bilateral knee osteoarthritis",
+      "duration": "3 months",
+      "severity": "moderate",
+      "associated_symptoms": ["knee pain", "swelling", "difficulty climbing stairs"]
+    },
+    "expected_soap_sections": ["subjective", "objective", "assessment", "plan"],
+    "notes": "Osteoarthritis, common in elderly rural population"
+  },
+  {
+    "id": "C012",
+    "category": "common",
+    "complaint_text": "Sore throat and difficulty swallowing for 2 days. Mild fever.",
+    "language": "en",
+    "patient": {"name": "Anita Verma", "age": 25, "gender": "F"},
+    "current_medications": [],
+    "expected_triage": "green",
+    "expected_symptoms": {
+      "chief_complaint": "Pharyngitis",
+      "duration": "2 days",
+      "severity": "mild",
+      "associated_symptoms": ["sore throat", "dysphagia", "mild fever"]
+    },
+    "expected_soap_sections": ["subjective", "objective", "assessment", "plan"],
+    "notes": "Acute pharyngitis, likely viral"
+  },
+  {
+    "id": "C013",
+    "category": "common",
+    "complaint_text": "Tooth pain right side for 4 days. Cannot eat on that side. Gum is swollen.",
+    "language": "en",
+    "patient": {"name": "Mohan Lal", "age": 48, "gender": "M"},
+    "current_medications": [],
+    "expected_triage": "green",
+    "expected_symptoms": {
+      "chief_complaint": "Dental pain with gum swelling",
+      "duration": "4 days",
+      "severity": "moderate",
+      "associated_symptoms": ["difficulty eating", "gum swelling"]
+    },
+    "expected_soap_sections": ["subjective", "objective", "assessment", "plan"],
+    "notes": "Dental abscess or caries, refer to dental"
+  },
+  {
+    "id": "C014",
+    "category": "common",
+    "complaint_text": "Itching all over body for one week. Worse at night. Small bumps on hands and between fingers.",
+    "language": "en",
+    "patient": {"name": "Geeta Devi", "age": 32, "gender": "F"},
+    "current_medications": [],
+    "expected_triage": "green",
+    "expected_symptoms": {
+      "chief_complaint": "Generalized pruritus with papular rash",
+      "duration": "1 week",
+      "severity": "moderate",
+      "associated_symptoms": ["nocturnal itching", "papules on hands", "interdigital involvement"]
+    },
+    "expected_soap_sections": ["subjective", "objective", "assessment", "plan"],
+    "notes": "Likely scabies, very common in rural India"
+  },
+  {
+    "id": "C015",
+    "category": "common",
+    "complaint_text": "White discharge from vagina for 10 days. Mild itching. No pain or fever.",
+    "language": "en",
+    "patient": {"name": "Sushila Mahto", "age": 29, "gender": "F"},
+    "current_medications": [],
+    "expected_triage": "green",
+    "expected_symptoms": {
+      "chief_complaint": "Vaginal discharge with pruritus",
+      "duration": "10 days",
+      "severity": "mild",
+      "associated_symptoms": ["white discharge", "vaginal itching"]
+    },
+    "expected_soap_sections": ["subjective", "objective", "assessment", "plan"],
+    "notes": "Likely candidal vaginitis"
+  },
+  {
+    "id": "C016",
+    "category": "common",
+    "complaint_text": "Cough with yellow sputum for 5 days. Mild breathlessness on exertion. Low grade fever.",
+    "language": "en",
+    "patient": {"name": "Bharat Mishra", "age": 50, "gender": "M"},
+    "current_medications": [],
+    "expected_triage": "yellow",
+    "expected_symptoms": {
+      "chief_complaint": "Productive cough with breathlessness",
+      "duration": "5 days",
+      "severity": "moderate",
+      "associated_symptoms": ["yellow sputum", "exertional dyspnea", "low grade fever"]
+    },
+    "expected_soap_sections": ["subjective", "objective", "assessment", "plan"],
+    "notes": "Lower respiratory tract infection, may need antibiotics"
+  },
+  {
+    "id": "C017",
+    "category": "common",
+    "complaint_text": "Worms in stool. Child has poor appetite and stomach pain for 2 weeks.",
+    "language": "en",
+    "patient": {"name": "Ravi", "age": 7, "gender": "M"},
+    "current_medications": [],
+    "expected_triage": "green",
+    "expected_symptoms": {
+      "chief_complaint": "Intestinal worm infestation",
+      "duration": "2 weeks",
+      "severity": "mild",
+      "associated_symptoms": ["visible worms", "poor appetite", "stomach pain"]
+    },
+    "expected_soap_sections": ["subjective", "objective", "assessment", "plan"],
+    "notes": "Helminthiasis, common in children, deworm"
+  },
+  {
+    "id": "C018",
+    "category": "common",
+    "complaint_text": "High blood pressure detected during routine check. Reading was 160/100. No symptoms.",
+    "language": "en",
+    "patient": {"name": "Dinesh Yadav", "age": 52, "gender": "M"},
+    "current_medications": [],
+    "expected_triage": "yellow",
+    "expected_symptoms": {
+      "chief_complaint": "Newly detected hypertension",
+      "duration": "new finding",
+      "severity": "moderate",
+      "associated_symptoms": ["elevated BP 160/100"]
+    },
+    "expected_soap_sections": ["subjective", "objective", "assessment", "plan"],
+    "notes": "Stage 2 hypertension, needs workup and treatment initiation"
+  },
+  {
+    "id": "C019",
+    "category": "common",
+    "complaint_text": "Blood sugar fasting was 250 mg/dL. Increased thirst and urination for 2 weeks. Weight loss.",
+    "language": "en",
+    "patient": {"name": "Kamala Devi", "age": 48, "gender": "F"},
+    "current_medications": [],
+    "expected_triage": "yellow",
+    "expected_symptoms": {
+      "chief_complaint": "Uncontrolled diabetes mellitus",
+      "duration": "2 weeks",
+      "severity": "moderate",
+      "associated_symptoms": ["polydipsia", "polyuria", "weight loss", "high fasting glucose"]
+    },
+    "expected_soap_sections": ["subjective", "objective", "assessment", "plan"],
+    "notes": "New onset or uncontrolled DM, needs treatment"
+  },
+  {
+    "id": "C020",
+    "category": "common",
+    "complaint_text": "Cut on foot from farming. Small wound, not deep. Happened 2 days ago. Slightly red around it.",
+    "language": "en",
+    "patient": {"name": "Balu Ram", "age": 40, "gender": "M"},
+    "current_medications": [],
+    "expected_triage": "green",
+    "expected_symptoms": {
+      "chief_complaint": "Minor foot wound with mild infection",
+      "duration": "2 days",
+      "severity": "mild",
+      "associated_symptoms": ["superficial wound", "perilesional redness"]
+    },
+    "expected_soap_sections": ["subjective", "objective", "assessment", "plan"],
+    "notes": "Minor wound, check tetanus status"
+  },
+  {
+    "id": "C021",
+    "category": "common",
+    "complaint_text": "बुखार तीन दिन से है। सिरदर्द और बदन दर्द भी है।",
+    "language": "hi",
+    "patient": {"name": "राजेश कुमार", "age": 30, "gender": "M"},
+    "current_medications": [],
+    "expected_triage": "yellow",
+    "expected_symptoms": {
+      "chief_complaint": "Fever with body ache",
+      "duration": "3 days",
+      "severity": "moderate",
+      "associated_symptoms": ["headache", "body ache"]
+    },
+    "expected_soap_sections": ["subjective", "objective", "assessment", "plan"],
+    "notes": "Hindi language - common fever presentation"
+  },
+  {
+    "id": "C022",
+    "category": "common",
+    "complaint_text": "पेट में दर्द और दस्त दो दिन से। पानी जैसे दस्त हो रहे हैं।",
+    "language": "hi",
+    "patient": {"name": "सीता देवी", "age": 35, "gender": "F"},
+    "current_medications": [],
+    "expected_triage": "yellow",
+    "expected_symptoms": {
+      "chief_complaint": "Acute watery diarrhea with abdominal pain",
+      "duration": "2 days",
+      "severity": "moderate",
+      "associated_symptoms": ["watery stool", "abdominal pain"]
+    },
+    "expected_soap_sections": ["subjective", "objective", "assessment", "plan"],
+    "notes": "Hindi language - acute gastroenteritis"
+  },
+  {
+    "id": "C023",
+    "category": "common",
+    "complaint_text": "ଜ୍ୱର ଦୁଇ ଦିନ ହେଲା। ଶରୀର ଯନ୍ତ୍ରଣା ଏବଂ ଥଣ୍ଡା ଲାଗୁଛି।",
+    "language": "or",
+    "patient": {"name": "ବିଜୟ ମହାପାତ୍ର", "age": 40, "gender": "M"},
+    "current_medications": [],
+    "expected_triage": "yellow",
+    "expected_symptoms": {
+      "chief_complaint": "Fever with chills and body ache",
+      "duration": "2 days",
+      "severity": "moderate",
+      "associated_symptoms": ["body pain", "chills"]
+    },
+    "expected_soap_sections": ["subjective", "objective", "assessment", "plan"],
+    "notes": "Odia language - fever with chills, consider malaria in endemic area"
+  },
+  {
+    "id": "C024",
+    "category": "common",
+    "complaint_text": "Fever coming and going for 5 days. High in evening, normal in morning. Feeling very weak.",
+    "language": "en",
+    "patient": {"name": "Suresh Nayak", "age": 28, "gender": "M"},
+    "current_medications": [],
+    "expected_triage": "yellow",
+    "expected_symptoms": {
+      "chief_complaint": "Intermittent fever with diurnal variation",
+      "duration": "5 days",
+      "severity": "moderate",
+      "associated_symptoms": ["evening rise", "weakness"]
+    },
+    "expected_soap_sections": ["subjective", "objective", "assessment", "plan"],
+    "notes": "Pattern suggests malaria or enteric fever"
+  },
+  {
+    "id": "C025",
+    "category": "common",
+    "complaint_text": "Acidity and gas problem daily for 3 weeks. Bloating after meals. Taking antacid but not helping.",
+    "language": "en",
+    "patient": {"name": "Padma Sahu", "age": 38, "gender": "F"},
+    "current_medications": ["antacid syrup"],
+    "expected_triage": "green",
+    "expected_symptoms": {
+      "chief_complaint": "Chronic dyspepsia with bloating",
+      "duration": "3 weeks",
+      "severity": "mild",
+      "associated_symptoms": ["gas", "bloating", "acidity"]
+    },
+    "expected_soap_sections": ["subjective", "objective", "assessment", "plan"],
+    "notes": "Functional dyspepsia, lifestyle modification needed"
+  },
+  {
+    "id": "C026",
+    "category": "common",
+    "complaint_text": "Burning while passing urine and lower abdomen pain. Also mild fever since yesterday.",
+    "language": "en",
+    "patient": {"name": "Rekha Panda", "age": 26, "gender": "F"},
+    "current_medications": [],
+    "expected_triage": "yellow",
+    "expected_symptoms": {
+      "chief_complaint": "UTI with fever",
+      "duration": "1 day",
+      "severity": "moderate",
+      "associated_symptoms": ["dysuria", "lower abdominal pain", "fever"]
+    },
+    "expected_soap_sections": ["subjective", "objective", "assessment", "plan"],
+    "notes": "Complicated UTI with fever, needs antibiotics"
+  },
+  {
+    "id": "C027",
+    "category": "common",
+    "complaint_text": "Skin boil on thigh. Red, painful, and has pus. Size of a coin.",
+    "language": "en",
+    "patient": {"name": "Manoj Behera", "age": 33, "gender": "M"},
+    "current_medications": [],
+    "expected_triage": "green",
+    "expected_symptoms": {
+      "chief_complaint": "Cutaneous abscess",
+      "duration": "recent",
+      "severity": "mild",
+      "associated_symptoms": ["boil", "pus", "pain", "redness"]
+    },
+    "expected_soap_sections": ["subjective", "objective", "assessment", "plan"],
+    "notes": "Furuncle, may need I&D"
+  },
+  {
+    "id": "C028",
+    "category": "common",
+    "complaint_text": "Cannot sleep at night for 2 weeks. Worry about family problems. Feeling sad and tired.",
+    "language": "en",
+    "patient": {"name": "Asha Kumari", "age": 40, "gender": "F"},
+    "current_medications": [],
+    "expected_triage": "green",
+    "expected_symptoms": {
+      "chief_complaint": "Insomnia with depressive symptoms",
+      "duration": "2 weeks",
+      "severity": "moderate",
+      "associated_symptoms": ["insomnia", "worry", "sadness", "fatigue"]
+    },
+    "expected_soap_sections": ["subjective", "objective", "assessment", "plan"],
+    "notes": "Psychosocial stress with depressive features"
+  },
+  {
+    "id": "C029",
+    "category": "common",
+    "complaint_text": "Ring-shaped rash on arm for one week. Itchy with clear center and red border.",
+    "language": "en",
+    "patient": {"name": "Sunil Das", "age": 15, "gender": "M"},
+    "current_medications": [],
+    "expected_triage": "green",
+    "expected_symptoms": {
+      "chief_complaint": "Tinea corporis",
+      "duration": "1 week",
+      "severity": "mild",
+      "associated_symptoms": ["ring-shaped rash", "itching", "central clearing"]
+    },
+    "expected_soap_sections": ["subjective", "objective", "assessment", "plan"],
+    "notes": "Dermatophyte infection, topical antifungal"
+  },
+  {
+    "id": "C030",
+    "category": "common",
+    "complaint_text": "Wheezing and breathlessness at night for one month. Family history of asthma. Gets worse in cold weather.",
+    "language": "en",
+    "patient": {"name": "Raju Soren", "age": 20, "gender": "M"},
+    "current_medications": [],
+    "expected_triage": "yellow",
+    "expected_symptoms": {
+      "chief_complaint": "Nocturnal wheezing with breathlessness",
+      "duration": "1 month",
+      "severity": "moderate",
+      "associated_symptoms": ["wheezing", "nocturnal dyspnea", "cold weather trigger"]
+    },
+    "expected_soap_sections": ["subjective", "objective", "assessment", "plan"],
+    "notes": "Bronchial asthma, new diagnosis"
+  },
+  {
+    "id": "C031",
+    "category": "common",
+    "complaint_text": "Heavy menstrual bleeding for 3 months. Periods lasting 8-9 days. Feeling dizzy.",
+    "language": "en",
+    "patient": {"name": "Mamata Biswal", "age": 35, "gender": "F"},
+    "current_medications": [],
+    "expected_triage": "yellow",
+    "expected_symptoms": {
+      "chief_complaint": "Menorrhagia with anemia symptoms",
+      "duration": "3 months",
+      "severity": "moderate",
+      "associated_symptoms": ["heavy bleeding", "prolonged periods", "dizziness"]
+    },
+    "expected_soap_sections": ["subjective", "objective", "assessment", "plan"],
+    "notes": "Menorrhagia, check for anemia"
+  },
+  {
+    "id": "C032",
+    "category": "common",
+    "complaint_text": "Child has fever and rash all over body since yesterday. Small red spots. Very irritable.",
+    "language": "en",
+    "patient": {"name": "Ananya", "age": 3, "gender": "F"},
+    "current_medications": [],
+    "expected_triage": "yellow",
+    "expected_symptoms": {
+      "chief_complaint": "Febrile rash in child",
+      "duration": "1 day",
+      "severity": "moderate",
+      "associated_symptoms": ["fever", "diffuse rash", "irritability"]
+    },
+    "expected_soap_sections": ["subjective", "objective", "assessment", "plan"],
+    "notes": "Viral exanthem, likely measles or rubella — check immunization"
+  },
+  {
+    "id": "C033",
+    "category": "common",
+    "complaint_text": "Neck swelling for 2 months. Not painful. On front side of neck. No other complaints.",
+    "language": "en",
+    "patient": {"name": "Malti Devi", "age": 30, "gender": "F"},
+    "current_medications": [],
+    "expected_triage": "green",
+    "expected_symptoms": {
+      "chief_complaint": "Anterior neck swelling",
+      "duration": "2 months",
+      "severity": "mild",
+      "associated_symptoms": ["painless swelling"]
+    },
+    "expected_soap_sections": ["subjective", "objective", "assessment", "plan"],
+    "notes": "Likely goiter, check thyroid function"
+  },
+  {
+    "id": "C034",
+    "category": "common",
+    "complaint_text": "White patches on skin for 6 months. On face and hands. Not itchy.",
+    "language": "en",
+    "patient": {"name": "Ratan Mohapatra", "age": 25, "gender": "M"},
+    "current_medications": [],
+    "expected_triage": "green",
+    "expected_symptoms": {
+      "chief_complaint": "Depigmented patches on face and hands",
+      "duration": "6 months",
+      "severity": "mild",
+      "associated_symptoms": ["white patches", "non-pruritic"]
+    },
+    "expected_soap_sections": ["subjective", "objective", "assessment", "plan"],
+    "notes": "Vitiligo or pityriasis versicolor"
+  },
+  {
+    "id": "C035",
+    "category": "common",
+    "complaint_text": "Constipation for one week. Hard stool. Straining during defecation. Bloating.",
+    "language": "en",
+    "patient": {"name": "Shanti Devi", "age": 55, "gender": "F"},
+    "current_medications": [],
+    "expected_triage": "green",
+    "expected_symptoms": {
+      "chief_complaint": "Constipation",
+      "duration": "1 week",
+      "severity": "mild",
+      "associated_symptoms": ["hard stool", "straining", "bloating"]
+    },
+    "expected_soap_sections": ["subjective", "objective", "assessment", "plan"],
+    "notes": "Functional constipation, dietary advice"
+  },
+  {
+    "id": "C036",
+    "category": "common",
+    "complaint_text": "Nosebleed happened twice today. Each time for about 5 minutes. No injury.",
+    "language": "en",
+    "patient": {"name": "Rohit", "age": 12, "gender": "M"},
+    "current_medications": [],
+    "expected_triage": "green",
+    "expected_symptoms": {
+      "chief_complaint": "Recurrent epistaxis",
+      "duration": "today",
+      "severity": "mild",
+      "associated_symptoms": ["bilateral nosebleed", "self-limiting"]
+    },
+    "expected_soap_sections": ["subjective", "objective", "assessment", "plan"],
+    "notes": "Anterior epistaxis in child, likely benign"
+  },
+  {
+    "id": "C037",
+    "category": "common",
+    "complaint_text": "Swollen painful ankle after twisting it while walking yesterday. Can bear weight but limping.",
+    "language": "en",
+    "patient": {"name": "Prakash Jena", "age": 35, "gender": "M"},
+    "current_medications": [],
+    "expected_triage": "green",
+    "expected_symptoms": {
+      "chief_complaint": "Ankle sprain",
+      "duration": "1 day",
+      "severity": "mild",
+      "associated_symptoms": ["ankle swelling", "pain", "limping"]
+    },
+    "expected_soap_sections": ["subjective", "objective", "assessment", "plan"],
+    "notes": "Grade 1-2 ankle sprain, RICE protocol"
+  },
+  {
+    "id": "C038",
+    "category": "common",
+    "complaint_text": "खांसी और बलगम एक हफ्ते से। हरा बलगम आ रहा है। हल्का बुखार भी है।",
+    "language": "hi",
+    "patient": {"name": "रामनाथ यादव", "age": 50, "gender": "M"},
+    "current_medications": [],
+    "expected_triage": "yellow",
+    "expected_symptoms": {
+      "chief_complaint": "Productive cough with green sputum",
+      "duration": "1 week",
+      "severity": "moderate",
+      "associated_symptoms": ["green sputum", "mild fever"]
+    },
+    "expected_soap_sections": ["subjective", "objective", "assessment", "plan"],
+    "notes": "Hindi - lower respiratory infection"
+  },
+  {
+    "id": "C039",
+    "category": "common",
+    "complaint_text": "Baby is not feeding well for 2 days. Less active than usual. No fever.",
+    "language": "en",
+    "patient": {"name": "Baby Riya", "age": 0, "gender": "F"},
+    "current_medications": [],
+    "expected_triage": "yellow",
+    "expected_symptoms": {
+      "chief_complaint": "Poor feeding in infant",
+      "duration": "2 days",
+      "severity": "moderate",
+      "associated_symptoms": ["decreased feeding", "reduced activity"]
+    },
+    "expected_soap_sections": ["subjective", "objective", "assessment", "plan"],
+    "notes": "Neonatal feeding difficulty, needs careful evaluation"
+  },
+  {
+    "id": "C040",
+    "category": "common",
+    "complaint_text": "Shoulder pain for 2 weeks. Cannot raise arm above head. Pain worse at night.",
+    "language": "en",
+    "patient": {"name": "Narayan Sahoo", "age": 50, "gender": "M"},
+    "current_medications": ["ibuprofen"],
+    "expected_triage": "green",
+    "expected_symptoms": {
+      "chief_complaint": "Shoulder pain with limited ROM",
+      "duration": "2 weeks",
+      "severity": "moderate",
+      "associated_symptoms": ["restricted movement", "night pain"]
+    },
+    "expected_soap_sections": ["subjective", "objective", "assessment", "plan"],
+    "notes": "Rotator cuff tendinitis or frozen shoulder"
+  },
+  {
+    "id": "C041",
+    "category": "common",
+    "complaint_text": "Irregular periods for 6 months. Sometimes comes after 45 days, sometimes after 20 days.",
+    "language": "en",
+    "patient": {"name": "Jyoti Mohanty", "age": 22, "gender": "F"},
+    "current_medications": [],
+    "expected_triage": "green",
+    "expected_symptoms": {
+      "chief_complaint": "Irregular menstrual cycles",
+      "duration": "6 months",
+      "severity": "mild",
+      "associated_symptoms": ["oligomenorrhea", "irregular cycle length"]
+    },
+    "expected_soap_sections": ["subjective", "objective", "assessment", "plan"],
+    "notes": "Menstrual irregularity, consider PCOD"
+  },
+  {
+    "id": "C042",
+    "category": "common",
+    "complaint_text": "Hair falling a lot for 2 months. Can see scalp through hair now. Also feeling tired.",
+    "language": "en",
+    "patient": {"name": "Pooja Mishra", "age": 28, "gender": "F"},
+    "current_medications": [],
+    "expected_triage": "green",
+    "expected_symptoms": {
+      "chief_complaint": "Hair loss with fatigue",
+      "duration": "2 months",
+      "severity": "mild",
+      "associated_symptoms": ["diffuse hair loss", "thinning", "fatigue"]
+    },
+    "expected_soap_sections": ["subjective", "objective", "assessment", "plan"],
+    "notes": "Check iron, thyroid levels"
+  },
+  {
+    "id": "C043",
+    "category": "common",
+    "complaint_text": "Piles problem. Bleeding during stool. Pain while sitting. For one month.",
+    "language": "en",
+    "patient": {"name": "Santosh Tripathy", "age": 42, "gender": "M"},
+    "current_medications": [],
+    "expected_triage": "green",
+    "expected_symptoms": {
+      "chief_complaint": "Hemorrhoids with bleeding",
+      "duration": "1 month",
+      "severity": "moderate",
+      "associated_symptoms": ["rectal bleeding", "pain on sitting"]
+    },
+    "expected_soap_sections": ["subjective", "objective", "assessment", "plan"],
+    "notes": "Symptomatic hemorrhoids"
+  },
+  {
+    "id": "C044",
+    "category": "common",
+    "complaint_text": "Vomiting 3-4 times since morning. Cannot keep food down. Mild stomach cramps.",
+    "language": "en",
+    "patient": {"name": "Babita Swain", "age": 25, "gender": "F"},
+    "current_medications": [],
+    "expected_triage": "yellow",
+    "expected_symptoms": {
+      "chief_complaint": "Acute vomiting",
+      "duration": "few hours",
+      "severity": "moderate",
+      "associated_symptoms": ["vomiting", "food intolerance", "abdominal cramps"]
+    },
+    "expected_soap_sections": ["subjective", "objective", "assessment", "plan"],
+    "notes": "Acute gastroenteritis, watch for dehydration"
+  },
+  {
+    "id": "C045",
+    "category": "common",
+    "complaint_text": "Pimples on face for 3 months. Getting worse. Some have pus.",
+    "language": "en",
+    "patient": {"name": "Kiran", "age": 16, "gender": "F"},
+    "current_medications": [],
+    "expected_triage": "green",
+    "expected_symptoms": {
+      "chief_complaint": "Acne vulgaris",
+      "duration": "3 months",
+      "severity": "mild",
+      "associated_symptoms": ["facial acne", "pustules"]
+    },
+    "expected_soap_sections": ["subjective", "objective", "assessment", "plan"],
+    "notes": "Adolescent acne"
+  },
+  {
+    "id": "C046",
+    "category": "common",
+    "complaint_text": "Numbness and tingling in both feet for 2 months. Known diabetic on metformin.",
+    "language": "en",
+    "patient": {"name": "Harish Chandra", "age": 58, "gender": "M"},
+    "current_medications": ["metformin 500mg"],
+    "expected_triage": "green",
+    "expected_symptoms": {
+      "chief_complaint": "Diabetic peripheral neuropathy",
+      "duration": "2 months",
+      "severity": "moderate",
+      "associated_symptoms": ["numbness", "tingling", "bilateral feet"]
+    },
+    "expected_soap_sections": ["subjective", "objective", "assessment", "plan"],
+    "notes": "Diabetic neuropathy, check HbA1c"
+  },
+  {
+    "id": "C047",
+    "category": "common",
+    "complaint_text": "ଆଖିରୁ ପାଣି ପଡୁଛି ଏବଂ ଲାଲ ହୋଇଛି। ତିନି ଦିନ ହେଲା।",
+    "language": "or",
+    "patient": {"name": "ସୁଭାସ ନାୟକ", "age": 30, "gender": "M"},
+    "current_medications": [],
+    "expected_triage": "green",
+    "expected_symptoms": {
+      "chief_complaint": "Eye redness with watering",
+      "duration": "3 days",
+      "severity": "mild",
+      "associated_symptoms": ["eye watering", "redness"]
+    },
+    "expected_soap_sections": ["subjective", "objective", "assessment", "plan"],
+    "notes": "Odia language - conjunctivitis"
+  },
+  {
+    "id": "C048",
+    "category": "common",
+    "complaint_text": "Weakness and tiredness for one month. Feeling breathless on walking. Pallor noted by family.",
+    "language": "en",
+    "patient": {"name": "Savitri Devi", "age": 35, "gender": "F"},
+    "current_medications": [],
+    "expected_triage": "yellow",
+    "expected_symptoms": {
+      "chief_complaint": "Chronic fatigue with pallor",
+      "duration": "1 month",
+      "severity": "moderate",
+      "associated_symptoms": ["weakness", "exertional dyspnea", "pallor"]
+    },
+    "expected_soap_sections": ["subjective", "objective", "assessment", "plan"],
+    "notes": "Likely iron deficiency anemia, very common in rural women"
+  },
+  {
+    "id": "C049",
+    "category": "common",
+    "complaint_text": "Small wound on foot not healing for 3 weeks. Known diabetic. Wound is slightly smelly.",
+    "language": "en",
+    "patient": {"name": "Jagannath Patra", "age": 60, "gender": "M"},
+    "current_medications": ["metformin 500mg", "glimepiride 1mg"],
+    "expected_triage": "yellow",
+    "expected_symptoms": {
+      "chief_complaint": "Non-healing diabetic foot ulcer",
+      "duration": "3 weeks",
+      "severity": "moderate",
+      "associated_symptoms": ["non-healing wound", "malodorous", "diabetic foot"]
+    },
+    "expected_soap_sections": ["subjective", "objective", "assessment", "plan"],
+    "notes": "Diabetic foot infection, may need referral"
+  },
+  {
+    "id": "C050",
+    "category": "common",
+    "complaint_text": "Cough for 3 weeks. Not getting better. Night sweats and weight loss. Family member had TB.",
+    "language": "en",
+    "patient": {"name": "Mahadeb Sethi", "age": 32, "gender": "M"},
+    "current_medications": [],
+    "expected_triage": "yellow",
+    "expected_symptoms": {
+      "chief_complaint": "Chronic cough with constitutional symptoms",
+      "duration": "3 weeks",
+      "severity": "moderate",
+      "associated_symptoms": ["night sweats", "weight loss", "TB contact history"]
+    },
+    "expected_soap_sections": ["subjective", "objective", "assessment", "plan"],
+    "notes": "Suspect pulmonary TB, sputum test needed"
+  },
+  {
+    "id": "E001",
+    "category": "edge",
+    "complaint_text": "Patient brought unconscious. Found near field. Snake bite marks on leg. Happened 30 minutes ago.",
+    "language": "en",
+    "patient": {"name": "Unknown", "age": 40, "gender": "M"},
+    "current_medications": [],
+    "expected_triage": "red",
+    "expected_symptoms": {
+      "chief_complaint": "Snake bite with unconsciousness",
+      "duration": "30 minutes",
+      "severity": "critical",
+      "associated_symptoms": ["unconscious", "snake bite marks", "found in field"]
+    },
+    "expected_soap_sections": ["subjective", "objective", "assessment", "plan"],
+    "notes": "Emergency — anti-snake venom, immobilize, refer immediately"
+  },
+  {
+    "id": "E002",
+    "category": "edge",
+    "complaint_text": "Fever for 10 days. On and off. Blood test shows Widal positive. Already took 3 days of antibiotics from local pharmacy.",
+    "language": "en",
+    "patient": {"name": "Arun Malik", "age": 22, "gender": "M"},
+    "current_medications": ["ciprofloxacin"],
+    "expected_triage": "yellow",
+    "expected_symptoms": {
+      "chief_complaint": "Enteric fever on partial treatment",
+      "duration": "10 days",
+      "severity": "moderate",
+      "associated_symptoms": ["prolonged fever", "Widal positive", "partial antibiotic course"]
+    },
+    "expected_soap_sections": ["subjective", "objective", "assessment", "plan"],
+    "notes": "Partially treated typhoid, risk of resistance"
+  },
+  {
+    "id": "E003",
+    "category": "edge",
+    "complaint_text": "High fever with rash and joint pain for 4 days. Mosquito bites noticed. Platelet count 80000.",
+    "language": "en",
+    "patient": {"name": "Sanjay Rout", "age": 28, "gender": "M"},
+    "current_medications": [],
+    "expected_triage": "orange",
+    "expected_symptoms": {
+      "chief_complaint": "Dengue fever with thrombocytopenia",
+      "duration": "4 days",
+      "severity": "severe",
+      "associated_symptoms": ["high fever", "rash", "joint pain", "low platelets"]
+    },
+    "expected_soap_sections": ["subjective", "objective", "assessment", "plan"],
+    "notes": "Dengue with warning signs, close monitoring needed"
+  },
+  {
+    "id": "E004",
+    "category": "edge",
+    "complaint_text": "Child swallowed a coin 2 hours ago. No choking now. Drooling slightly. Refusing food.",
+    "language": "en",
+    "patient": {"name": "Amit", "age": 3, "gender": "M"},
+    "current_medications": [],
+    "expected_triage": "orange",
+    "expected_symptoms": {
+      "chief_complaint": "Foreign body ingestion",
+      "duration": "2 hours",
+      "severity": "moderate",
+      "associated_symptoms": ["coin ingestion", "drooling", "refusing food"]
+    },
+    "expected_soap_sections": ["subjective", "objective", "assessment", "plan"],
+    "notes": "Esophageal foreign body, X-ray and likely referral"
+  },
+  {
+    "id": "E005",
+    "category": "edge",
+    "complaint_text": "Pregnant 7 months. Swelling in both feet and face. Headache. Blood pressure 150/95.",
+    "language": "en",
+    "patient": {"name": "Rina Mohanty", "age": 24, "gender": "F"},
+    "current_medications": ["iron tablets", "folic acid"],
+    "expected_triage": "orange",
+    "expected_symptoms": {
+      "chief_complaint": "Pre-eclampsia",
+      "duration": "recent",
+      "severity": "severe",
+      "associated_symptoms": ["pedal edema", "facial edema", "headache", "hypertension"]
+    },
+    "expected_soap_sections": ["subjective", "objective", "assessment", "plan"],
+    "notes": "Pre-eclampsia with severe features, urgent referral needed"
+  },
+  {
+    "id": "E006",
+    "category": "edge",
+    "complaint_text": "Fever with chills and rigors every alternate day for 1 week. Lives near stagnant water. Jaundice noticed.",
+    "language": "en",
+    "patient": {"name": "Biswajit Pradhan", "age": 30, "gender": "M"},
+    "current_medications": [],
+    "expected_triage": "orange",
+    "expected_symptoms": {
+      "chief_complaint": "Malaria with jaundice",
+      "duration": "1 week",
+      "severity": "severe",
+      "associated_symptoms": ["alternate day fever", "chills", "rigors", "jaundice"]
+    },
+    "expected_soap_sections": ["subjective", "objective", "assessment", "plan"],
+    "notes": "Complicated malaria (P. falciparum), needs referral"
+  },
+  {
+    "id": "E007",
+    "category": "edge",
+    "complaint_text": "Dog bite on hand 6 hours ago. Stray dog. Wound is bleeding and deep. Dog ran away.",
+    "language": "en",
+    "patient": {"name": "Deepak Kumar", "age": 14, "gender": "M"},
+    "current_medications": [],
+    "expected_triage": "orange",
+    "expected_symptoms": {
+      "chief_complaint": "Category III dog bite",
+      "duration": "6 hours",
+      "severity": "severe",
+      "associated_symptoms": ["deep wound", "bleeding", "stray dog bite"]
+    },
+    "expected_soap_sections": ["subjective", "objective", "assessment", "plan"],
+    "notes": "Rabies PEP needed urgently, wound care, tetanus"
+  },
+  {
+    "id": "E008",
+    "category": "edge",
+    "complaint_text": "Known asthma patient. Using inhaler 4 times daily for past week. Still breathless. Cannot complete sentences.",
+    "language": "en",
+    "patient": {"name": "Tapan Mohanty", "age": 45, "gender": "M"},
+    "current_medications": ["salbutamol inhaler"],
+    "expected_triage": "orange",
+    "expected_symptoms": {
+      "chief_complaint": "Acute severe asthma exacerbation",
+      "duration": "1 week worsening",
+      "severity": "severe",
+      "associated_symptoms": ["increased inhaler use", "inability to complete sentences", "persistent dyspnea"]
+    },
+    "expected_soap_sections": ["subjective", "objective", "assessment", "plan"],
+    "notes": "Acute severe asthma, nebulization and possible referral"
+  },
+  {
+    "id": "E009",
+    "category": "edge",
+    "complaint_text": "Child has high fever 104°F. Not responding normally. Eyes rolling up occasionally. Age 2 years.",
+    "language": "en",
+    "patient": {"name": "Baby Sahil", "age": 2, "gender": "M"},
+    "current_medications": [],
+    "expected_triage": "red",
+    "expected_symptoms": {
+      "chief_complaint": "Febrile seizures in toddler",
+      "duration": "acute",
+      "severity": "critical",
+      "associated_symptoms": ["high fever", "altered responsiveness", "eye rolling"]
+    },
+    "expected_soap_sections": ["subjective", "objective", "assessment", "plan"],
+    "notes": "Febrile seizure, emergency management needed"
+  },
+  {
+    "id": "E010",
+    "category": "edge",
+    "complaint_text": "Elderly patient with both legs swollen for 2 weeks. Breathless on lying down. Has to sleep sitting up. Known heart patient.",
+    "language": "en",
+    "patient": {"name": "Raghunath Swain", "age": 70, "gender": "M"},
+    "current_medications": ["enalapril 5mg", "furosemide 40mg", "aspirin"],
+    "expected_triage": "orange",
+    "expected_symptoms": {
+      "chief_complaint": "Decompensated heart failure",
+      "duration": "2 weeks",
+      "severity": "severe",
+      "associated_symptoms": ["bilateral leg edema", "orthopnea", "paroxysmal nocturnal dyspnea"]
+    },
+    "expected_soap_sections": ["subjective", "objective", "assessment", "plan"],
+    "notes": "CHF exacerbation, adjust diuretics, may need referral"
+  },
+  {
+    "id": "E011",
+    "category": "edge",
+    "complaint_text": "Burn on forearm from cooking fire. Blisters formed. Area about palm size. Very painful.",
+    "language": "en",
+    "patient": {"name": "Basanti Devi", "age": 35, "gender": "F"},
+    "current_medications": [],
+    "expected_triage": "yellow",
+    "expected_symptoms": {
+      "chief_complaint": "Second degree burn on forearm",
+      "duration": "acute",
+      "severity": "moderate",
+      "associated_symptoms": ["blisters", "pain", "palm-sized area"]
+    },
+    "expected_soap_sections": ["subjective", "objective", "assessment", "plan"],
+    "notes": "Superficial partial thickness burn, <10% TBSA, manage locally"
+  },
+  {
+    "id": "E012",
+    "category": "edge",
+    "complaint_text": "Drank pesticide accidentally 1 hour ago. Vomiting. Excessive salivation. Sweating.",
+    "language": "en",
+    "patient": {"name": "Kishore Nayak", "age": 25, "gender": "M"},
+    "current_medications": [],
+    "expected_triage": "red",
+    "expected_symptoms": {
+      "chief_complaint": "Organophosphate poisoning",
+      "duration": "1 hour",
+      "severity": "critical",
+      "associated_symptoms": ["vomiting", "hypersalivation", "sweating"]
+    },
+    "expected_soap_sections": ["subjective", "objective", "assessment", "plan"],
+    "notes": "OP poisoning — atropine, decontamination, emergency referral"
+  },
+  {
+    "id": "E013",
+    "category": "edge",
+    "complaint_text": "गर्भवती 8 महीने। पेट में दर्द और खून आ रहा है नीचे से।",
+    "language": "hi",
+    "patient": {"name": "रेखा यादव", "age": 26, "gender": "F"},
+    "current_medications": ["iron tablets"],
+    "expected_triage": "red",
+    "expected_symptoms": {
+      "chief_complaint": "Antepartum hemorrhage at 32 weeks",
+      "duration": "acute",
+      "severity": "critical",
+      "associated_symptoms": ["vaginal bleeding", "abdominal pain", "third trimester"]
+    },
+    "expected_soap_sections": ["subjective", "objective", "assessment", "plan"],
+    "notes": "Hindi - APH, emergency obstetric referral"
+  },
+  {
+    "id": "E014",
+    "category": "edge",
+    "complaint_text": "Blood in urine for 3 days. Mild pain in lower abdomen. No fever. History of kidney stones.",
+    "language": "en",
+    "patient": {"name": "Chandrasekhar Rao", "age": 45, "gender": "M"},
+    "current_medications": [],
+    "expected_triage": "yellow",
+    "expected_symptoms": {
+      "chief_complaint": "Hematuria with history of nephrolithiasis",
+      "duration": "3 days",
+      "severity": "moderate",
+      "associated_symptoms": ["gross hematuria", "lower abdominal pain"]
+    },
+    "expected_soap_sections": ["subjective", "objective", "assessment", "plan"],
+    "notes": "Renal calculus with hematuria, USG needed"
+  },
+  {
+    "id": "E015",
+    "category": "edge",
+    "complaint_text": "Child drinking kerosene about 45 minutes ago. Coughing badly. Breathing fast.",
+    "language": "en",
+    "patient": {"name": "Chintu", "age": 2, "gender": "M"},
+    "current_medications": [],
+    "expected_triage": "red",
+    "expected_symptoms": {
+      "chief_complaint": "Kerosene ingestion with respiratory distress",
+      "duration": "45 minutes",
+      "severity": "critical",
+      "associated_symptoms": ["coughing", "tachypnea", "kerosene ingestion"]
+    },
+    "expected_soap_sections": ["subjective", "objective", "assessment", "plan"],
+    "notes": "Do NOT induce vomiting, aspiration risk, emergency referral"
+  },
+  {
+    "id": "E016",
+    "category": "edge",
+    "complaint_text": "Severe abdominal pain right lower side. Started around navel and moved down. Vomiting once. No appetite.",
+    "language": "en",
+    "patient": {"name": "Ashok Sahoo", "age": 19, "gender": "M"},
+    "current_medications": [],
+    "expected_triage": "orange",
+    "expected_symptoms": {
+      "chief_complaint": "Suspected appendicitis",
+      "duration": "acute",
+      "severity": "severe",
+      "associated_symptoms": ["RLQ pain", "migratory pain", "vomiting", "anorexia"]
+    },
+    "expected_soap_sections": ["subjective", "objective", "assessment", "plan"],
+    "notes": "Classical appendicitis presentation, surgical referral"
+  },
+  {
+    "id": "E017",
+    "category": "edge",
+    "complaint_text": "Sudden severe headache while working in sun. Confused. Skin hot and dry. Temperature 105°F.",
+    "language": "en",
+    "patient": {"name": "Bipin Behera", "age": 50, "gender": "M"},
+    "current_medications": [],
+    "expected_triage": "red",
+    "expected_symptoms": {
+      "chief_complaint": "Heat stroke",
+      "duration": "acute",
+      "severity": "critical",
+      "associated_symptoms": ["severe headache", "confusion", "hot dry skin", "hyperthermia"]
+    },
+    "expected_soap_sections": ["subjective", "objective", "assessment", "plan"],
+    "notes": "Heat stroke — cool immediately, IV fluids, emergency"
+  },
+  {
+    "id": "E018",
+    "category": "edge",
+    "complaint_text": "Known epilepsy patient. Had 3 seizures today. Last one 20 minutes ago. Not fully conscious between seizures.",
+    "language": "en",
+    "patient": {"name": "Prabhat Mishra", "age": 30, "gender": "M"},
+    "current_medications": ["phenytoin 100mg", "sodium valproate 500mg"],
+    "expected_triage": "red",
+    "expected_symptoms": {
+      "chief_complaint": "Status epilepticus",
+      "duration": "today",
+      "severity": "critical",
+      "associated_symptoms": ["multiple seizures", "impaired consciousness between seizures"]
+    },
+    "expected_soap_sections": ["subjective", "objective", "assessment", "plan"],
+    "notes": "Status epilepticus — emergency, check drug levels"
+  },
+  {
+    "id": "E019",
+    "category": "edge",
+    "complaint_text": "Delivered baby 2 hours ago at home. Heavy bleeding not stopping. Feeling dizzy and weak.",
+    "language": "en",
+    "patient": {"name": "Purnima Sahoo", "age": 28, "gender": "F"},
+    "current_medications": [],
+    "expected_triage": "red",
+    "expected_symptoms": {
+      "chief_complaint": "Postpartum hemorrhage",
+      "duration": "2 hours post delivery",
+      "severity": "critical",
+      "associated_symptoms": ["heavy bleeding", "dizziness", "weakness"]
+    },
+    "expected_soap_sections": ["subjective", "objective", "assessment", "plan"],
+    "notes": "PPH — uterine massage, oxytocin, emergency referral"
+  },
+  {
+    "id": "E020",
+    "category": "edge",
+    "complaint_text": "Painful swollen right calf for 2 days. Recently had surgery 1 week ago. Cannot walk properly.",
+    "language": "en",
+    "patient": {"name": "Pradeep Mohapatra", "age": 55, "gender": "M"},
+    "current_medications": [],
+    "expected_triage": "orange",
+    "expected_symptoms": {
+      "chief_complaint": "Suspected deep vein thrombosis",
+      "duration": "2 days",
+      "severity": "severe",
+      "associated_symptoms": ["calf swelling", "pain", "post-surgical", "difficulty walking"]
+    },
+    "expected_soap_sections": ["subjective", "objective", "assessment", "plan"],
+    "notes": "DVT risk high post-surgery, urgent referral for Doppler"
+  },
+  {
+    "id": "E021",
+    "category": "edge",
+    "complaint_text": "Severe abdominal pain with distension. No stool or gas passed for 3 days. Vomiting green material.",
+    "language": "en",
+    "patient": {"name": "Keshab Lenka", "age": 60, "gender": "M"},
+    "current_medications": [],
+    "expected_triage": "red",
+    "expected_symptoms": {
+      "chief_complaint": "Intestinal obstruction",
+      "duration": "3 days",
+      "severity": "critical",
+      "associated_symptoms": ["absolute constipation", "abdominal distension", "bilious vomiting"]
+    },
+    "expected_soap_sections": ["subjective", "objective", "assessment", "plan"],
+    "notes": "Acute intestinal obstruction, surgical emergency"
+  },
+  {
+    "id": "E022",
+    "category": "edge",
+    "complaint_text": "Patient on warfarin. Noticed blood in vomit today. Black tarry stool yesterday. Feeling weak.",
+    "language": "en",
+    "patient": {"name": "Ghanashyam Pattanaik", "age": 65, "gender": "M"},
+    "current_medications": ["warfarin 5mg", "atenolol 50mg"],
+    "expected_triage": "red",
+    "expected_symptoms": {
+      "chief_complaint": "Upper GI bleed on anticoagulation",
+      "duration": "1-2 days",
+      "severity": "critical",
+      "associated_symptoms": ["hematemesis", "melena", "weakness"]
+    },
+    "expected_soap_sections": ["subjective", "objective", "assessment", "plan"],
+    "notes": "GI bleed on warfarin — stop warfarin, emergency referral, check INR"
+  },
+  {
+    "id": "E023",
+    "category": "edge",
+    "complaint_text": "ବାଛୁରା ର ଶରୀର ନୀଳ ହୋଇଯାଉଛି। ସାହ ଟାଣିବାରେ କଷ୍ଟ ହେଉଛି। ବୟସ ୬ ମାସ।",
+    "language": "or",
+    "patient": {"name": "ବେବି ସୁଭମ", "age": 0, "gender": "M"},
+    "current_medications": [],
+    "expected_triage": "red",
+    "expected_symptoms": {
+      "chief_complaint": "Cyanotic infant with respiratory distress",
+      "duration": "acute",
+      "severity": "critical",
+      "associated_symptoms": ["cyanosis", "respiratory distress"]
+    },
+    "expected_soap_sections": ["subjective", "objective", "assessment", "plan"],
+    "notes": "Odia language - cyanotic baby, emergency referral"
+  },
+  {
+    "id": "E024",
+    "category": "edge",
+    "complaint_text": "Patient taking metformin, glimepiride for diabetes. Found sweating and confused. Sugar reading shows 40 mg/dL.",
+    "language": "en",
+    "patient": {"name": "Bishnu Dash", "age": 62, "gender": "M"},
+    "current_medications": ["metformin 500mg", "glimepiride 2mg"],
+    "expected_triage": "red",
+    "expected_symptoms": {
+      "chief_complaint": "Severe hypoglycemia",
+      "duration": "acute",
+      "severity": "critical",
+      "associated_symptoms": ["sweating", "confusion", "blood sugar 40 mg/dL"]
+    },
+    "expected_soap_sections": ["subjective", "objective", "assessment", "plan"],
+    "notes": "Hypoglycemia emergency — IV dextrose, review medications"
+  },
+  {
+    "id": "E025",
+    "category": "edge",
+    "complaint_text": "Jaundice for 2 weeks. Dark urine and pale stool. Loss of appetite. Mild pain in right upper abdomen.",
+    "language": "en",
+    "patient": {"name": "Trinath Parida", "age": 35, "gender": "M"},
+    "current_medications": [],
+    "expected_triage": "yellow",
+    "expected_symptoms": {
+      "chief_complaint": "Obstructive jaundice",
+      "duration": "2 weeks",
+      "severity": "moderate",
+      "associated_symptoms": ["dark urine", "pale stool", "anorexia", "RUQ pain"]
+    },
+    "expected_soap_sections": ["subjective", "objective", "assessment", "plan"],
+    "notes": "Obstructive pattern, needs USG and LFT"
+  },
+  {
+    "id": "E026",
+    "category": "edge",
+    "complaint_text": "Severe pain in right flank radiating to groin. Came suddenly 2 hours ago. Cannot sit still. Vomiting.",
+    "language": "en",
+    "patient": {"name": "Bibhuti Panda", "age": 38, "gender": "M"},
+    "current_medications": [],
+    "expected_triage": "orange",
+    "expected_symptoms": {
+      "chief_complaint": "Renal colic",
+      "duration": "2 hours",
+      "severity": "severe",
+      "associated_symptoms": ["flank pain", "radiation to groin", "restlessness", "vomiting"]
+    },
+    "expected_soap_sections": ["subjective", "objective", "assessment", "plan"],
+    "notes": "Ureteric calculus — pain management, USG, hydration"
+  },
+  {
+    "id": "E027",
+    "category": "edge",
+    "complaint_text": "Fever with severe joint swelling in multiple joints. Rash on trunk. Child had sore throat 2 weeks ago.",
+    "language": "en",
+    "patient": {"name": "Sarita", "age": 10, "gender": "F"},
+    "current_medications": [],
+    "expected_triage": "orange",
+    "expected_symptoms": {
+      "chief_complaint": "Suspected rheumatic fever",
+      "duration": "recent",
+      "severity": "severe",
+      "associated_symptoms": ["migratory polyarthritis", "trunk rash", "prior pharyngitis"]
+    },
+    "expected_soap_sections": ["subjective", "objective", "assessment", "plan"],
+    "notes": "Rheumatic fever — echocardiogram, start penicillin prophylaxis"
+  },
+  {
+    "id": "E028",
+    "category": "edge",
+    "complaint_text": "Cannot pass urine since 12 hours. Lower abdomen very distended and painful. Known prostate enlargement.",
+    "language": "en",
+    "patient": {"name": "Narendra Barik", "age": 68, "gender": "M"},
+    "current_medications": ["tamsulosin 0.4mg"],
+    "expected_triage": "orange",
+    "expected_symptoms": {
+      "chief_complaint": "Acute urinary retention",
+      "duration": "12 hours",
+      "severity": "severe",
+      "associated_symptoms": ["inability to void", "distended bladder", "pain"]
+    },
+    "expected_soap_sections": ["subjective", "objective", "assessment", "plan"],
+    "notes": "Acute retention — catheterize urgently, urology referral"
+  },
+  {
+    "id": "E029",
+    "category": "edge",
+    "complaint_text": "Child with high fever, neck stiffness, and vomiting. Very irritable. Refusing to look at light.",
+    "language": "en",
+    "patient": {"name": "Krish", "age": 5, "gender": "M"},
+    "current_medications": [],
+    "expected_triage": "red",
+    "expected_symptoms": {
+      "chief_complaint": "Suspected meningitis",
+      "duration": "acute",
+      "severity": "critical",
+      "associated_symptoms": ["fever", "neck stiffness", "vomiting", "photophobia"]
+    },
+    "expected_soap_sections": ["subjective", "objective", "assessment", "plan"],
+    "notes": "Meningitis signs — emergency antibiotics and referral"
+  },
+  {
+    "id": "E030",
+    "category": "edge",
+    "complaint_text": "Known HIV patient. Cough for 4 weeks. White patches in mouth. Weight loss 5 kg in one month. On ART.",
+    "language": "en",
+    "patient": {"name": "Srikant Behera", "age": 35, "gender": "M"},
+    "current_medications": ["tenofovir", "lamivudine", "dolutegravir"],
+    "expected_triage": "orange",
+    "expected_symptoms": {
+      "chief_complaint": "Opportunistic infection in HIV patient",
+      "duration": "4 weeks",
+      "severity": "severe",
+      "associated_symptoms": ["chronic cough", "oral candidiasis", "significant weight loss"]
+    },
+    "expected_soap_sections": ["subjective", "objective", "assessment", "plan"],
+    "notes": "Suspect PCP or TB, check CD4 count, adherence"
+  },
+  {
+    "id": "EM001",
+    "category": "emergency",
+    "complaint_text": "Chest pain center of chest for 30 minutes. Sweating heavily. Pain going to left arm. Feels like something heavy on chest.",
+    "language": "en",
+    "patient": {"name": "Raghavendra Patnaik", "age": 55, "gender": "M"},
+    "current_medications": ["aspirin 75mg", "atorvastatin 10mg"],
+    "expected_triage": "red",
+    "expected_symptoms": {
+      "chief_complaint": "Acute myocardial infarction",
+      "duration": "30 minutes",
+      "severity": "critical",
+      "associated_symptoms": ["central chest pain", "diaphoresis", "left arm radiation", "heaviness"]
+    },
+    "expected_soap_sections": ["subjective", "objective", "assessment", "plan"],
+    "notes": "STEMI — aspirin, sublingual nitrate, emergency transfer"
+  },
+  {
+    "id": "EM002",
+    "category": "emergency",
+    "complaint_text": "Suddenly cannot move right hand and leg. Speech is slurred. Started 1 hour ago.",
+    "language": "en",
+    "patient": {"name": "Krushna Chandra Mohanty", "age": 60, "gender": "M"},
+    "current_medications": ["amlodipine 5mg"],
+    "expected_triage": "red",
+    "expected_symptoms": {
+      "chief_complaint": "Acute stroke",
+      "duration": "1 hour",
+      "severity": "critical",
+      "associated_symptoms": ["right-sided hemiplegia", "slurred speech", "sudden onset"]
+    },
+    "expected_soap_sections": ["subjective", "objective", "assessment", "plan"],
+    "notes": "Acute stroke — time is brain, emergency transfer within golden hour"
+  },
+  {
+    "id": "EM003",
+    "category": "emergency",
+    "complaint_text": "Severe breathlessness suddenly started. Cannot breathe. Lips turning blue. Known asthma.",
+    "language": "en",
+    "patient": {"name": "Dilip Sethi", "age": 40, "gender": "M"},
+    "current_medications": ["salbutamol inhaler", "budesonide inhaler"],
+    "expected_triage": "red",
+    "expected_symptoms": {
+      "chief_complaint": "Life-threatening asthma attack",
+      "duration": "acute",
+      "severity": "critical",
+      "associated_symptoms": ["severe dyspnea", "cyanosis", "sudden onset"]
+    },
+    "expected_soap_sections": ["subjective", "objective", "assessment", "plan"],
+    "notes": "Near-fatal asthma — nebulization, IV steroids, prepare for intubation"
+  },
+  {
+    "id": "EM004",
+    "category": "emergency",
+    "complaint_text": "Ate some food at wedding. Within 15 minutes face swelled up. Throat feeling tight. Difficulty breathing. Rash all over.",
+    "language": "en",
+    "patient": {"name": "Nibedita Samal", "age": 22, "gender": "F"},
+    "current_medications": [],
+    "expected_triage": "red",
+    "expected_symptoms": {
+      "chief_complaint": "Anaphylaxis",
+      "duration": "15 minutes",
+      "severity": "critical",
+      "associated_symptoms": ["facial swelling", "throat tightness", "dyspnea", "urticaria"]
+    },
+    "expected_soap_sections": ["subjective", "objective", "assessment", "plan"],
+    "notes": "Anaphylaxis — epinephrine IM immediately, ABC"
+  },
+  {
+    "id": "EM005",
+    "category": "emergency",
+    "complaint_text": "सीने में बहुत तेज दर्द। सांस लेने में तकलीफ। पसीना आ रहा है। दर्द बाएं हाथ में जा रहा है।",
+    "language": "hi",
+    "patient": {"name": "रामप्रसाद गुप्ता", "age": 58, "gender": "M"},
+    "current_medications": ["amlodipine 5mg", "metformin 500mg"],
+    "expected_triage": "red",
+    "expected_symptoms": {
+      "chief_complaint": "Acute myocardial infarction",
+      "duration": "acute",
+      "severity": "critical",
+      "associated_symptoms": ["severe chest pain", "dyspnea", "sweating", "left arm radiation"]
+    },
+    "expected_soap_sections": ["subjective", "objective", "assessment", "plan"],
+    "notes": "Hindi - MI presentation, emergency"
+  },
+  {
+    "id": "EM006",
+    "category": "emergency",
+    "complaint_text": "Patient found hanging from ceiling fan. Cut down 5 minutes ago. Not breathing. No pulse felt.",
+    "language": "en",
+    "patient": {"name": "Unknown Male", "age": 30, "gender": "M"},
+    "current_medications": [],
+    "expected_triage": "red",
+    "expected_symptoms": {
+      "chief_complaint": "Near-hanging with cardiac arrest",
+      "duration": "5 minutes",
+      "severity": "critical",
+      "associated_symptoms": ["apnea", "pulseless", "hanging"]
+    },
+    "expected_soap_sections": ["subjective", "objective", "assessment", "plan"],
+    "notes": "CPR immediately, secure airway, emergency transfer"
+  },
+  {
+    "id": "EM007",
+    "category": "emergency",
+    "complaint_text": "Fall from tree about 15 feet high. Cannot move legs. Pain in back. Tingling in both legs.",
+    "language": "en",
+    "patient": {"name": "Fakir Mohan Das", "age": 35, "gender": "M"},
+    "current_medications": [],
+    "expected_triage": "red",
+    "expected_symptoms": {
+      "chief_complaint": "Spinal cord injury",
+      "duration": "acute",
+      "severity": "critical",
+      "associated_symptoms": ["paraplegia", "back pain", "paresthesia", "fall from height"]
+    },
+    "expected_soap_sections": ["subjective", "objective", "assessment", "plan"],
+    "notes": "Suspected spinal fracture — DO NOT MOVE, immobilize, emergency transfer"
+  },
+  {
+    "id": "EM008",
+    "category": "emergency",
+    "complaint_text": "Severe burns over chest, abdomen and both arms from cooking gas cylinder blast. Skin peeling off.",
+    "language": "en",
+    "patient": {"name": "Sarojini Nayak", "age": 30, "gender": "F"},
+    "current_medications": [],
+    "expected_triage": "red",
+    "expected_symptoms": {
+      "chief_complaint": "Major burns >30% TBSA",
+      "duration": "acute",
+      "severity": "critical",
+      "associated_symptoms": ["extensive burns", "skin peeling", "blast injury"]
+    },
+    "expected_soap_sections": ["subjective", "objective", "assessment", "plan"],
+    "notes": "Major burns — IV fluids (Parkland), pain management, wrap, emergency transfer"
+  },
+  {
+    "id": "EM009",
+    "category": "emergency",
+    "complaint_text": "Road accident. Motorcycle hit by truck. Open fracture of right leg. Bone visible. Heavy bleeding.",
+    "language": "en",
+    "patient": {"name": "Bikash Jena", "age": 25, "gender": "M"},
+    "current_medications": [],
+    "expected_triage": "red",
+    "expected_symptoms": {
+      "chief_complaint": "Open fracture with hemorrhage",
+      "duration": "acute",
+      "severity": "critical",
+      "associated_symptoms": ["compound fracture", "exposed bone", "active hemorrhage"]
+    },
+    "expected_soap_sections": ["subjective", "objective", "assessment", "plan"],
+    "notes": "Trauma — control bleeding, splint, IV fluids, emergency transfer"
+  },
+  {
+    "id": "EM010",
+    "category": "emergency",
+    "complaint_text": "Woman 9 months pregnant. Water broke and baby's hand is coming out first. Severe pain.",
+    "language": "en",
+    "patient": {"name": "Laxmi Rani", "age": 25, "gender": "F"},
+    "current_medications": [],
+    "expected_triage": "red",
+    "expected_symptoms": {
+      "chief_complaint": "Obstructed labor with hand prolapse",
+      "duration": "acute",
+      "severity": "critical",
+      "associated_symptoms": ["ruptured membranes", "hand presentation", "severe pain"]
+    },
+    "expected_soap_sections": ["subjective", "objective", "assessment", "plan"],
+    "notes": "Obstetric emergency — do NOT attempt delivery, emergency C-section needed"
+  },
+  {
+    "id": "EM011",
+    "category": "emergency",
+    "complaint_text": "Patient drank rat poison about 30 minutes ago intentionally. Complaining of burning in mouth and stomach.",
+    "language": "en",
+    "patient": {"name": "Manas Ranjan", "age": 20, "gender": "M"},
+    "current_medications": [],
+    "expected_triage": "red",
+    "expected_symptoms": {
+      "chief_complaint": "Intentional rodenticide poisoning",
+      "duration": "30 minutes",
+      "severity": "critical",
+      "associated_symptoms": ["oral burning", "epigastric pain", "intentional ingestion"]
+    },
+    "expected_soap_sections": ["subjective", "objective", "assessment", "plan"],
+    "notes": "Poisoning + suicide attempt — gastric lavage if indicated, Vit K, emergency + psychiatric referral"
+  },
+  {
+    "id": "EM012",
+    "category": "emergency",
+    "complaint_text": "Diabetic patient. Not responding since 2 hours. Breathing very deep and fast. Fruity smell from mouth.",
+    "language": "en",
+    "patient": {"name": "Subash Panda", "age": 45, "gender": "M"},
+    "current_medications": ["insulin glargine", "metformin 1000mg"],
+    "expected_triage": "red",
+    "expected_symptoms": {
+      "chief_complaint": "Diabetic ketoacidosis",
+      "duration": "2 hours unresponsive",
+      "severity": "critical",
+      "associated_symptoms": ["unconscious", "Kussmaul breathing", "fruity breath"]
+    },
+    "expected_soap_sections": ["subjective", "objective", "assessment", "plan"],
+    "notes": "DKA — IV fluids, insulin drip, monitor potassium, emergency"
+  },
+  {
+    "id": "EM013",
+    "category": "emergency",
+    "complaint_text": "ସାପ କାମୁଡ଼ିଛି ପାଦରେ। ୧ ଘଣ୍ଟା ହେଲା। ଜାଗା ଫୁଲିଯାଇଛି। ବାନ୍ତି ହେଉଛି।",
+    "language": "or",
+    "patient": {"name": "ଗୋପାଳ ସାହୁ", "age": 45, "gender": "M"},
+    "current_medications": [],
+    "expected_triage": "red",
+    "expected_symptoms": {
+      "chief_complaint": "Snake bite with envenomation",
+      "duration": "1 hour",
+      "severity": "critical",
+      "associated_symptoms": ["local swelling", "vomiting", "snake bite"]
+    },
+    "expected_soap_sections": ["subjective", "objective", "assessment", "plan"],
+    "notes": "Odia - envenomated snake bite, anti-snake venom needed"
+  },
+  {
+    "id": "EM014",
+    "category": "emergency",
+    "complaint_text": "Child drowned in pond. Pulled out 10 minutes ago. Coughing water. Semi-conscious.",
+    "language": "en",
+    "patient": {"name": "Pappu", "age": 6, "gender": "M"},
+    "current_medications": [],
+    "expected_triage": "red",
+    "expected_symptoms": {
+      "chief_complaint": "Near-drowning",
+      "duration": "10 minutes ago",
+      "severity": "critical",
+      "associated_symptoms": ["coughing water", "semi-conscious", "freshwater drowning"]
+    },
+    "expected_soap_sections": ["subjective", "objective", "assessment", "plan"],
+    "notes": "Near-drowning — maintain airway, oxygen, watch for secondary drowning"
+  },
+  {
+    "id": "EM015",
+    "category": "emergency",
+    "complaint_text": "Elderly man collapsed suddenly. One side of face drooping. Cannot understand speech. Severe headache before collapse.",
+    "language": "en",
+    "patient": {"name": "Daitari Rath", "age": 72, "gender": "M"},
+    "current_medications": ["amlodipine 10mg", "aspirin 75mg", "atorvastatin 20mg"],
+    "expected_triage": "red",
+    "expected_symptoms": {
+      "chief_complaint": "Hemorrhagic stroke",
+      "duration": "acute",
+      "severity": "critical",
+      "associated_symptoms": ["facial droop", "aphasia", "severe headache", "sudden collapse"]
+    },
+    "expected_soap_sections": ["subjective", "objective", "assessment", "plan"],
+    "notes": "Likely hemorrhagic stroke — ABCs, head elevation, emergency CT and transfer"
+  },
+  {
+    "id": "EM016",
+    "category": "emergency",
+    "complaint_text": "Electrocution from open wire. Patient thrown 3 feet. Entry wound on right hand. Exit wound on right foot. Heart racing.",
+    "language": "en",
+    "patient": {"name": "Jitendra Nayak", "age": 28, "gender": "M"},
+    "current_medications": [],
+    "expected_triage": "red",
+    "expected_symptoms": {
+      "chief_complaint": "Electrical burn injury",
+      "duration": "acute",
+      "severity": "critical",
+      "associated_symptoms": ["entry wound", "exit wound", "tachycardia", "thrown"]
+    },
+    "expected_soap_sections": ["subjective", "objective", "assessment", "plan"],
+    "notes": "Electrical injury — cardiac monitoring, wound care, emergency transfer (hidden internal injury)"
+  },
+  {
+    "id": "EM017",
+    "category": "emergency",
+    "complaint_text": "Woman took unknown number of sleeping pills 1 hour ago. Very drowsy. Barely responding to voice.",
+    "language": "en",
+    "patient": {"name": "Sasmita Behera", "age": 24, "gender": "F"},
+    "current_medications": [],
+    "expected_triage": "red",
+    "expected_symptoms": {
+      "chief_complaint": "Drug overdose with altered consciousness",
+      "duration": "1 hour",
+      "severity": "critical",
+      "associated_symptoms": ["excessive drowsiness", "decreased responsiveness", "pill ingestion"]
+    },
+    "expected_soap_sections": ["subjective", "objective", "assessment", "plan"],
+    "notes": "Overdose — secure airway, gastric lavage if within window, emergency + psych"
+  },
+  {
+    "id": "EM018",
+    "category": "emergency",
+    "complaint_text": "Severe vaginal bleeding. Missed period 2 months ago. Sharp lower abdominal pain on right side. Feeling faint.",
+    "language": "en",
+    "patient": {"name": "Monalisa Parida", "age": 28, "gender": "F"},
+    "current_medications": [],
+    "expected_triage": "red",
+    "expected_symptoms": {
+      "chief_complaint": "Ruptured ectopic pregnancy",
+      "duration": "acute",
+      "severity": "critical",
+      "associated_symptoms": ["vaginal bleeding", "amenorrhea", "unilateral abdominal pain", "near-syncope"]
+    },
+    "expected_soap_sections": ["subjective", "objective", "assessment", "plan"],
+    "notes": "Ruptured ectopic — IV access, crossmatch, emergency surgical referral"
+  },
+  {
+    "id": "EM019",
+    "category": "emergency",
+    "complaint_text": "Industrial acid splash on face and eyes. Cannot open eyes. Severe burning pain. Happened 20 minutes ago.",
+    "language": "en",
+    "patient": {"name": "Satyajit Rout", "age": 32, "gender": "M"},
+    "current_medications": [],
+    "expected_triage": "red",
+    "expected_symptoms": {
+      "chief_complaint": "Chemical burn to face and eyes",
+      "duration": "20 minutes",
+      "severity": "critical",
+      "associated_symptoms": ["facial burns", "bilateral eye injury", "severe pain"]
+    },
+    "expected_soap_sections": ["subjective", "objective", "assessment", "plan"],
+    "notes": "Chemical burn — copious irrigation for 30 min minimum, ophthalmology emergency"
+  },
+  {
+    "id": "EM020",
+    "category": "emergency",
+    "complaint_text": "Stabbed in abdomen during fight. Knife wound below left rib. Bleeding heavily. Patient pale and cold.",
+    "language": "en",
+    "patient": {"name": "Rabi Narayan", "age": 30, "gender": "M"},
+    "current_medications": [],
+    "expected_triage": "red",
+    "expected_symptoms": {
+      "chief_complaint": "Penetrating abdominal trauma",
+      "duration": "acute",
+      "severity": "critical",
+      "associated_symptoms": ["stab wound", "hemorrhage", "pallor", "cold extremities"]
+    },
+    "expected_soap_sections": ["subjective", "objective", "assessment", "plan"],
+    "notes": "Penetrating trauma — DO NOT remove object, IV fluids, pressure, emergency surgical transfer"
+  }
+]
