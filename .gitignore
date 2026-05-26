@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# Environment
+.env
+.venv/
+venv/
+
+# Models & large files
+*.gguf
+*.bin
+models/
+
+# Database
+*.db
+.chroma/
+
+# Frontend build
+node_modules/
+dist/
+build/
+
+# Sample images (keep .gitkeep)
+data/sample_images/*.jpg
+data/sample_images/*.png
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Evaluation results (regenerated)
+eval/results/

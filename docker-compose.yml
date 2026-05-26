@@ -1,0 +1,15 @@
+version: "3.8"
+
+services:
+  svasthya-sathi:
+    build: .
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./data:/app/data
+      - ./models:/app/models
+    environment:
+      - SVASTHYA_INFERENCE_MODE=mock
+      - SVASTHYA_DB_PATH=/app/data/svasthya.db
+      - SVASTHYA_CHROMA_PATH=/app/data/.chroma
+    restart: unless-stopped
