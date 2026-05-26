@@ -1,1 +1,806 @@
-[]
+[
+  {
+    "code": "A03",
+    "title": "Fever",
+    "chapter": "A - General and Unspecified",
+    "description": "Elevated body temperature above 38°C (100.4°F), a non-specific symptom indicating the body's response to infection, inflammation, or other pathological processes.",
+    "common_presentations": [
+      "High temperature with chills and rigors",
+      "Sweating and hot skin to touch",
+      "Headache and body aches with fever",
+      "Fever with no obvious cause in children",
+      "Fever persisting more than 3 days"
+    ],
+    "severity_range": "mild-moderate",
+    "typical_triage": "yellow"
+  },
+  {
+    "code": "A04",
+    "title": "Weakness/tiredness general",
+    "chapter": "A - General and Unspecified",
+    "description": "Generalised feeling of fatigue, exhaustion, or reduced energy not explained by exertion. May be acute or chronic and is a common primary care presentation with broad differential diagnosis.",
+    "common_presentations": [
+      "Persistent tiredness despite adequate sleep",
+      "Lack of energy affecting daily activities",
+      "Generalised weakness and lethargy",
+      "Fatigue associated with recent illness",
+      "Unexplained tiredness for several weeks"
+    ],
+    "severity_range": "mild-moderate",
+    "typical_triage": "green"
+  },
+  {
+    "code": "A09",
+    "title": "Problem of unknown origin",
+    "chapter": "A - General and Unspecified",
+    "description": "Unexplained or undiagnosed health problem where the aetiology remains unclear after initial assessment. Includes undifferentiated presentations requiring further investigation.",
+    "common_presentations": [
+      "Multiple vague symptoms without clear diagnosis",
+      "Unexplained weight loss with no identified cause",
+      "Recurring malaise with no identifiable source",
+      "Patient concerned about unspecified health issue"
+    ],
+    "severity_range": "mild-moderate",
+    "typical_triage": "green"
+  },
+  {
+    "code": "A77",
+    "title": "Viral disease other/NOS",
+    "chapter": "A - General and Unspecified",
+    "description": "Viral infection not classified elsewhere; typically self-limiting systemic viral illness presenting with constitutional symptoms such as fever, myalgia, and malaise.",
+    "common_presentations": [
+      "Fever, body aches, and fatigue",
+      "Viral-type illness without specific localising signs",
+      "Non-specific upper respiratory or systemic viral symptoms",
+      "Post-viral fatigue and malaise"
+    ],
+    "severity_range": "mild-moderate",
+    "typical_triage": "green"
+  },
+  {
+    "code": "B02",
+    "title": "Blood symptom/complaint",
+    "chapter": "B - Blood, Blood-Forming Organs and Immune Mechanism",
+    "description": "Symptoms referrable to blood, lymph, or immune system including bruising, bleeding tendency, swollen lymph nodes, and pallor suggesting haematological disorder.",
+    "common_presentations": [
+      "Easy bruising or prolonged bleeding",
+      "Swollen or tender lymph nodes",
+      "Pallor and suspected anaemia",
+      "Petechiae or unexplained skin bleeding"
+    ],
+    "severity_range": "mild-moderate",
+    "typical_triage": "yellow"
+  },
+  {
+    "code": "B80",
+    "title": "Iron deficiency anaemia",
+    "chapter": "B - Blood, Blood-Forming Organs and Immune Mechanism",
+    "description": "Most common form of anaemia caused by insufficient iron for haemoglobin synthesis, frequently due to dietary deficiency, blood loss, or malabsorption.",
+    "common_presentations": [
+      "Fatigue, pallor, and breathlessness on exertion",
+      "Pica and unusual cravings",
+      "Cold intolerance and poor concentration",
+      "Found on routine blood test (low Hb and ferritin)",
+      "Heavy menstrual periods with tiredness"
+    ],
+    "severity_range": "mild-moderate",
+    "typical_triage": "green"
+  },
+  {
+    "code": "D01",
+    "title": "Abdominal pain/cramps general",
+    "chapter": "D - Digestive",
+    "description": "Pain or discomfort in the abdominal region without a specific identified cause at initial presentation. One of the most common reasons for primary care consultation.",
+    "common_presentations": [
+      "Diffuse or localised abdominal pain",
+      "Cramping pain with bloating",
+      "Abdominal pain with nausea",
+      "Recurrent abdominal pain in children",
+      "Abdominal discomfort after meals"
+    ],
+    "severity_range": "mild-moderate",
+    "typical_triage": "yellow"
+  },
+  {
+    "code": "D11",
+    "title": "Diarrhoea",
+    "chapter": "D - Digestive",
+    "description": "Abnormally frequent, loose, or watery bowel movements, commonly caused by infections, dietary factors, medications, or inflammatory bowel disease.",
+    "common_presentations": [
+      "Frequent loose or watery stools",
+      "Diarrhoea with nausea and vomiting",
+      "Traveller's diarrhoea after travel",
+      "Diarrhoea with abdominal cramps",
+      "Bloody diarrhoea (dysentery)"
+    ],
+    "severity_range": "mild-moderate",
+    "typical_triage": "yellow"
+  },
+  {
+    "code": "D73",
+    "title": "Gastroenteritis presumed infection",
+    "chapter": "D - Digestive",
+    "description": "Acute inflammatory condition of the stomach and intestines of presumed infectious aetiology, presenting with vomiting, diarrhoea, and abdominal cramps.",
+    "common_presentations": [
+      "Acute vomiting and diarrhoea",
+      "Abdominal cramps and nausea",
+      "Fever with gastrointestinal symptoms",
+      "Dehydration signs especially in children",
+      "Outbreak in household or community"
+    ],
+    "severity_range": "mild-moderate",
+    "typical_triage": "yellow"
+  },
+  {
+    "code": "D84",
+    "title": "Oesophagus disease",
+    "chapter": "D - Digestive",
+    "description": "Disorders affecting the oesophagus including gastro-oesophageal reflux disease (GORD), oesophagitis, and dysmotility causing heartburn and dysphagia.",
+    "common_presentations": [
+      "Heartburn and acid regurgitation",
+      "Difficulty or pain on swallowing",
+      "Chest pain of oesophageal origin",
+      "Chronic cough attributed to reflux",
+      "Epigastric burning after meals"
+    ],
+    "severity_range": "mild-moderate",
+    "typical_triage": "green"
+  },
+  {
+    "code": "D86",
+    "title": "Peptic ulcer",
+    "chapter": "D - Digestive",
+    "description": "Mucosal ulceration of the stomach or duodenum, commonly associated with H. pylori infection or NSAID use, presenting as epigastric pain.",
+    "common_presentations": [
+      "Epigastric pain relieved or worsened by food",
+      "Night-time waking with epigastric pain",
+      "Nausea and loss of appetite",
+      "Haematemesis or melaena (bleeding ulcer)",
+      "History of H. pylori or NSAID use"
+    ],
+    "severity_range": "moderate-severe",
+    "typical_triage": "yellow"
+  },
+  {
+    "code": "F02",
+    "title": "Red eye",
+    "chapter": "F - Eye",
+    "description": "Redness of the eye (conjunctival injection) due to various causes including conjunctivitis, subconjunctival haemorrhage, uveitis, or acute angle closure glaucoma.",
+    "common_presentations": [
+      "Unilateral or bilateral red eye with discharge",
+      "Itchy red eyes (allergic conjunctivitis)",
+      "Painful red eye with photophobia",
+      "Red eye after foreign body exposure",
+      "Red eye with blurred vision (urgent)"
+    ],
+    "severity_range": "mild-moderate",
+    "typical_triage": "yellow"
+  },
+  {
+    "code": "F73",
+    "title": "Eye infection/inflammation",
+    "chapter": "F - Eye",
+    "description": "Infectious or inflammatory conditions affecting the eye and adnexa, including bacterial and viral conjunctivitis, blepharitis, and styes.",
+    "common_presentations": [
+      "Purulent discharge with red eye",
+      "Eyelid swelling and crusting",
+      "Gritty sensation and tearing",
+      "Bilateral sticky eyes on waking (neonatal)",
+      "Eyelid margin inflammation and dandruff"
+    ],
+    "severity_range": "mild-moderate",
+    "typical_triage": "green"
+  },
+  {
+    "code": "H01",
+    "title": "Ear pain/earache",
+    "chapter": "H - Ear",
+    "description": "Pain in or around the ear, most commonly due to acute otitis media, otitis externa, or referred pain from adjacent structures such as teeth or temporomandibular joint.",
+    "common_presentations": [
+      "Ear pain especially in children",
+      "Ear pain with fever and reduced hearing",
+      "Pain worsened by pulling the ear (otitis externa)",
+      "Ear pain after swimming or water exposure",
+      "Referred ear pain with normal ear examination"
+    ],
+    "severity_range": "mild-moderate",
+    "typical_triage": "yellow"
+  },
+  {
+    "code": "H71",
+    "title": "Acute otitis media",
+    "chapter": "H - Ear",
+    "description": "Acute bacterial or viral infection of the middle ear, a very common condition in children presenting with ear pain, fever, and reduced hearing, often following upper respiratory infection.",
+    "common_presentations": [
+      "Ear pain and fever in a child",
+      "Child pulling or rubbing the ear",
+      "Reduced hearing and muffled sounds",
+      "Ear discharge if tympanic membrane perforated",
+      "Irritability and poor sleep in infants"
+    ],
+    "severity_range": "mild-moderate",
+    "typical_triage": "yellow"
+  },
+  {
+    "code": "K74",
+    "title": "Ischaemic heart disease with angina",
+    "chapter": "K - Cardiovascular",
+    "description": "Coronary artery disease causing myocardial ischaemia manifesting as chest pain or discomfort (angina pectoris) typically on exertion, relieved by rest or nitrates.",
+    "common_presentations": [
+      "Chest tightness on exertion relieved by rest",
+      "Chest pain radiating to arm or jaw",
+      "Breathlessness on exertion",
+      "Stable angina with predictable trigger",
+      "Worsening angina at lower exertion thresholds"
+    ],
+    "severity_range": "moderate-severe",
+    "typical_triage": "orange"
+  },
+  {
+    "code": "K75",
+    "title": "Acute myocardial infarction",
+    "chapter": "K - Cardiovascular",
+    "description": "Life-threatening cardiac emergency caused by acute occlusion of a coronary artery leading to myocardial necrosis, requiring immediate intervention.",
+    "common_presentations": [
+      "Sudden severe chest pain at rest",
+      "Crushing chest pain radiating to left arm or jaw",
+      "Diaphoresis, nausea, and pallor",
+      "Breathlessness and sense of impending doom",
+      "Silent MI in diabetics presenting as collapse"
+    ],
+    "severity_range": "emergency",
+    "typical_triage": "red"
+  },
+  {
+    "code": "K86",
+    "title": "Hypertension uncomplicated",
+    "chapter": "K - Cardiovascular",
+    "description": "Persistently elevated blood pressure (systolic ≥140 mmHg or diastolic ≥90 mmHg) without evidence of end-organ damage, frequently discovered incidentally.",
+    "common_presentations": [
+      "Elevated blood pressure on routine measurement",
+      "Headache and dizziness attributed to hypertension",
+      "Incidental finding during other consultation",
+      "Known hypertensive presenting for medication review",
+      "Hypertension in pregnancy (screening)"
+    ],
+    "severity_range": "mild-moderate",
+    "typical_triage": "green"
+  },
+  {
+    "code": "K87",
+    "title": "Hypertension complicated",
+    "chapter": "K - Cardiovascular",
+    "description": "Hypertension with evidence of target organ damage including left ventricular hypertrophy, nephropathy, retinopathy, or history of hypertensive emergency.",
+    "common_presentations": [
+      "Very high BP with headache and visual disturbance",
+      "Hypertension with proteinuria or renal impairment",
+      "Hypertensive urgency or emergency",
+      "Known hypertension with new heart failure signs",
+      "Hypertension with stroke history"
+    ],
+    "severity_range": "moderate-severe",
+    "typical_triage": "orange"
+  },
+  {
+    "code": "L02",
+    "title": "Back symptom/complaint",
+    "chapter": "L - Musculoskeletal",
+    "description": "Pain, stiffness, or other symptoms in the back (thoracic or lumbar region) without a specified diagnosis; one of the leading causes of primary care consultation and disability worldwide.",
+    "common_presentations": [
+      "Acute low back pain after lifting or twisting",
+      "Chronic low back pain affecting mobility",
+      "Back pain with radiation down the leg (sciatica)",
+      "Morning stiffness improving with movement",
+      "Back pain in pregnancy"
+    ],
+    "severity_range": "mild-moderate",
+    "typical_triage": "yellow"
+  },
+  {
+    "code": "L04",
+    "title": "Chest symptom/complaint",
+    "chapter": "L - Musculoskeletal",
+    "description": "Musculoskeletal chest pain arising from the chest wall, ribs, costochondral junctions, or intercostal muscles, commonly sharp, positional, and reproducible on palpation.",
+    "common_presentations": [
+      "Sharp chest pain worsened by breathing or movement",
+      "Localised chest wall tenderness on palpation",
+      "Chest pain after coughing or physical strain",
+      "Costochondritis presenting as anterior chest pain"
+    ],
+    "severity_range": "mild-moderate",
+    "typical_triage": "yellow"
+  },
+  {
+    "code": "L84",
+    "title": "Osteoarthritis of knee",
+    "chapter": "L - Musculoskeletal",
+    "description": "Degenerative joint disease of the knee characterised by articular cartilage loss, osteophyte formation, and joint space narrowing, causing pain and functional impairment.",
+    "common_presentations": [
+      "Knee pain worsened by activity and relieved by rest",
+      "Morning stiffness lasting less than 30 minutes",
+      "Crepitus and bony swelling of knee",
+      "Difficulty climbing stairs or kneeling",
+      "Gradual onset knee pain in older adults"
+    ],
+    "severity_range": "mild-moderate",
+    "typical_triage": "green"
+  },
+  {
+    "code": "L89",
+    "title": "Osteoarthritis other",
+    "chapter": "L - Musculoskeletal",
+    "description": "Degenerative joint disease affecting joints other than the knee (e.g. hip, hand, spine), causing pain, stiffness, and reduced range of motion.",
+    "common_presentations": [
+      "Hip pain and groin pain on walking",
+      "Finger joint swelling and Heberden's nodes",
+      "Cervical spine pain and stiffness",
+      "Shoulder pain with restricted movement in elderly"
+    ],
+    "severity_range": "mild-moderate",
+    "typical_triage": "green"
+  },
+  {
+    "code": "N01",
+    "title": "Headache",
+    "chapter": "N - Neurological",
+    "description": "Pain in any part of the head; one of the most common neurological presentations in primary care. Differential includes tension-type headache, migraine, cluster headache, and secondary causes.",
+    "common_presentations": [
+      "Bilateral pressing or tightening headache (tension)",
+      "Unilateral throbbing headache with nausea (migraine)",
+      "Sudden severe 'thunderclap' headache",
+      "Headache with fever and neck stiffness (meningitis)",
+      "Chronic daily headache affecting quality of life"
+    ],
+    "severity_range": "mild-moderate",
+    "typical_triage": "yellow"
+  },
+  {
+    "code": "N17",
+    "title": "Vertigo/dizziness",
+    "chapter": "N - Neurological",
+    "description": "Sensation of spinning or movement (true vertigo) or lightheadedness and imbalance (dizziness), due to causes ranging from benign positional vertigo to central nervous system disorders.",
+    "common_presentations": [
+      "Episodic rotational vertigo triggered by head movement (BPPV)",
+      "Vertigo with hearing loss and tinnitus (Meniere's)",
+      "Constant dizziness and unsteadiness",
+      "Lightheadedness on standing (postural hypotension)",
+      "Acute severe vertigo with vomiting (labyrinthitis)"
+    ],
+    "severity_range": "mild-moderate",
+    "typical_triage": "yellow"
+  },
+  {
+    "code": "N89",
+    "title": "Migraine",
+    "chapter": "N - Neurological",
+    "description": "Primary headache disorder characterised by recurrent episodes of moderate-to-severe unilateral, pulsating headache often associated with nausea, photophobia, and phonophobia.",
+    "common_presentations": [
+      "Unilateral throbbing headache lasting 4-72 hours",
+      "Nausea, vomiting, and sensitivity to light and sound",
+      "Visual aura preceding headache",
+      "Headache aggravated by routine physical activity",
+      "Menstrual migraine in women"
+    ],
+    "severity_range": "moderate-severe",
+    "typical_triage": "yellow"
+  },
+  {
+    "code": "P01",
+    "title": "Feeling anxious/nervous/tense",
+    "chapter": "P - Psychological",
+    "description": "Subjective experience of anxiety, nervousness, or tension as a presenting complaint, which may represent a symptom of an anxiety disorder or an appropriate response to life stressors.",
+    "common_presentations": [
+      "Generalised worry and inability to relax",
+      "Physical symptoms of anxiety (palpitations, sweating)",
+      "Panic attacks with fear of dying",
+      "Social anxiety affecting daily function",
+      "Anxiety related to a specific situation or trigger"
+    ],
+    "severity_range": "mild-moderate",
+    "typical_triage": "yellow"
+  },
+  {
+    "code": "P03",
+    "title": "Feeling depressed",
+    "chapter": "P - Psychological",
+    "description": "Subjective complaint of low mood, sadness, or depression as a presenting symptom, which may reflect depressive disorder, adjustment reaction, or grief response.",
+    "common_presentations": [
+      "Persistent low mood and loss of enjoyment",
+      "Sleep disturbance and appetite changes",
+      "Hopelessness and low self-worth",
+      "Reduced concentration and energy",
+      "Expressing thoughts of self-harm or suicide"
+    ],
+    "severity_range": "moderate-severe",
+    "typical_triage": "yellow"
+  },
+  {
+    "code": "P76",
+    "title": "Depressive disorder",
+    "chapter": "P - Psychological",
+    "description": "Major depressive disorder or other depressive conditions meeting diagnostic criteria, characterised by persistent low mood and neurovegetative symptoms for at least two weeks.",
+    "common_presentations": [
+      "Persistent depressed mood for most of the day",
+      "Anhedonia and loss of interest in activities",
+      "Significant weight change and psychomotor changes",
+      "Recurrent thoughts of death or suicidal ideation",
+      "Functional impairment in work or relationships"
+    ],
+    "severity_range": "moderate-severe",
+    "typical_triage": "orange"
+  },
+  {
+    "code": "P74",
+    "title": "Anxiety disorder/anxiety state",
+    "chapter": "P - Psychological",
+    "description": "Established anxiety disorder including generalised anxiety disorder (GAD), panic disorder, and phobias, characterised by excessive and persistent anxiety interfering with daily functioning.",
+    "common_presentations": [
+      "Chronic excessive worry difficult to control",
+      "Recurrent unexpected panic attacks",
+      "Avoidance behaviour impacting daily life",
+      "Physical symptoms without medical explanation",
+      "Post-traumatic stress symptoms after trauma"
+    ],
+    "severity_range": "moderate-severe",
+    "typical_triage": "yellow"
+  },
+  {
+    "code": "R05",
+    "title": "Cough",
+    "chapter": "R - Respiratory",
+    "description": "Cough as a presenting symptom; one of the most frequent reasons for primary care attendance. May be acute (infection) or chronic (>8 weeks), with wide differential.",
+    "common_presentations": [
+      "Acute productive cough with cold symptoms",
+      "Dry persistent cough after respiratory infection",
+      "Chronic cough in smoker (COPD)",
+      "Nocturnal cough in asthma or GORD",
+      "Cough with haemoptysis requiring investigation"
+    ],
+    "severity_range": "mild-moderate",
+    "typical_triage": "green"
+  },
+  {
+    "code": "R74",
+    "title": "Upper respiratory infection acute",
+    "chapter": "R - Respiratory",
+    "description": "Acute infection of the upper respiratory tract (common cold, rhinitis, pharyngitis, sinusitis) typically caused by viruses, characterised by nasal discharge, sore throat, and malaise.",
+    "common_presentations": [
+      "Runny nose, sore throat, and mild fever",
+      "Nasal congestion and sneezing",
+      "Sore throat without exudates",
+      "Cough and hoarseness",
+      "Facial pain and purulent nasal discharge (sinusitis)"
+    ],
+    "severity_range": "mild-moderate",
+    "typical_triage": "green"
+  },
+  {
+    "code": "R75",
+    "title": "Sinusitis acute/chronic",
+    "chapter": "R - Respiratory",
+    "description": "Inflammation of the paranasal sinuses, typically following a viral upper respiratory infection, presenting with facial pain, nasal blockage, and purulent discharge.",
+    "common_presentations": [
+      "Facial pain and pressure over sinuses",
+      "Nasal congestion and thick purulent discharge",
+      "Headache worsened by bending forward",
+      "Reduced sense of smell",
+      "Post-nasal drip with chronic cough"
+    ],
+    "severity_range": "mild-moderate",
+    "typical_triage": "green"
+  },
+  {
+    "code": "R78",
+    "title": "Acute bronchitis/bronchiolitis",
+    "chapter": "R - Respiratory",
+    "description": "Acute inflammation of the bronchi usually following viral upper respiratory infection, presenting with cough, often productive, and sometimes wheeze, typically self-limiting.",
+    "common_presentations": [
+      "Productive cough following a cold",
+      "Wheeze and chest tightness",
+      "Low-grade fever and malaise",
+      "Breathlessness on exertion with cough",
+      "Bronchiolitis with wheeze in infants"
+    ],
+    "severity_range": "mild-moderate",
+    "typical_triage": "yellow"
+  },
+  {
+    "code": "R96",
+    "title": "Asthma",
+    "chapter": "R - Respiratory",
+    "description": "Chronic inflammatory airway disease characterised by variable airflow obstruction, bronchial hyperresponsiveness, and episodes of wheeze, breathlessness, chest tightness, and cough.",
+    "common_presentations": [
+      "Episodic wheeze and breathlessness",
+      "Nocturnal cough and wheeze disturbing sleep",
+      "Chest tightness triggered by exercise or allergens",
+      "Acute asthma attack with severe dyspnoea",
+      "Poorly controlled asthma requiring step-up therapy"
+    ],
+    "severity_range": "moderate-severe",
+    "typical_triage": "yellow"
+  },
+  {
+    "code": "S02",
+    "title": "Pruritus/itching",
+    "chapter": "S - Skin",
+    "description": "Itch as a primary symptom affecting the skin, which may be localised or generalised and caused by dermatological conditions, systemic disease, or drug reactions.",
+    "common_presentations": [
+      "Generalised itch without visible rash",
+      "Localised itch with visible skin changes",
+      "Nocturnal itch (scabies)",
+      "Itch associated with jaundice",
+      "Allergic itch after exposure to substance"
+    ],
+    "severity_range": "mild-moderate",
+    "typical_triage": "green"
+  },
+  {
+    "code": "S76",
+    "title": "Skin infection/inflammation",
+    "chapter": "S - Skin",
+    "description": "Infectious or inflammatory conditions of the skin including cellulitis, impetigo, folliculitis, and abscesses caused by bacterial, viral, or fungal pathogens.",
+    "common_presentations": [
+      "Red, hot, swollen skin spreading over hours (cellulitis)",
+      "Honey-coloured crusted lesions (impetigo)",
+      "Painful red swelling containing pus (abscess)",
+      "Blister-like rash in dermatomal distribution (shingles)",
+      "Scalp or body ringworm (tinea)"
+    ],
+    "severity_range": "mild-moderate",
+    "typical_triage": "yellow"
+  },
+  {
+    "code": "S86",
+    "title": "Dermatitis/eczema",
+    "chapter": "S - Skin",
+    "description": "Inflammatory skin condition characterised by itch, erythema, scaling, and sometimes vesiculation. Includes atopic, contact, seborrhoeic, and discoid eczema.",
+    "common_presentations": [
+      "Itchy red scaly patches in flexural areas",
+      "Childhood eczema on face and limb flexures",
+      "Contact dermatitis after exposure to allergen",
+      "Chronic itch with lichenified skin",
+      "Seborrhoeic dermatitis on scalp and face"
+    ],
+    "severity_range": "mild-moderate",
+    "typical_triage": "green"
+  },
+  {
+    "code": "T89",
+    "title": "Diabetes insulin dependent",
+    "chapter": "T - Endocrine, Metabolic and Nutritional",
+    "description": "Type 1 diabetes mellitus requiring insulin therapy, caused by autoimmune destruction of pancreatic beta cells, presenting with hyperglycaemia and associated complications.",
+    "common_presentations": [
+      "Polydipsia, polyuria, and weight loss (new diagnosis)",
+      "Hypoglycaemic episode with sweating and confusion",
+      "Diabetic ketoacidosis with vomiting and drowsiness",
+      "Monitoring visit for glucose control review",
+      "Complication screening (feet, eyes, kidneys)"
+    ],
+    "severity_range": "moderate-severe",
+    "typical_triage": "yellow"
+  },
+  {
+    "code": "T90",
+    "title": "Diabetes non-insulin dependent",
+    "chapter": "T - Endocrine, Metabolic and Nutritional",
+    "description": "Type 2 diabetes mellitus characterised by insulin resistance and relative insulin deficiency, often associated with obesity, hypertension, and dyslipidaemia.",
+    "common_presentations": [
+      "Incidental hyperglycaemia on blood testing",
+      "Fatigue, thirst, and increased urination",
+      "Recurrent infections (skin, urinary)",
+      "Poorly controlled diabetes on oral medication",
+      "Foot ulcer or neuropathy in established diabetes"
+    ],
+    "severity_range": "mild-moderate",
+    "typical_triage": "green"
+  },
+  {
+    "code": "T83",
+    "title": "Obesity",
+    "chapter": "T - Endocrine, Metabolic and Nutritional",
+    "description": "Condition characterised by excess body fat (BMI ≥30 kg/m²) associated with increased risk of type 2 diabetes, cardiovascular disease, musculoskeletal problems, and certain cancers.",
+    "common_presentations": [
+      "BMI ≥30 identified on health screening",
+      "Weight gain consultation requesting advice",
+      "Obesity with comorbidities such as diabetes or OSA",
+      "Bariatric surgery referral assessment",
+      "Obesity in children and adolescents"
+    ],
+    "severity_range": "mild-moderate",
+    "typical_triage": "green"
+  },
+  {
+    "code": "T85",
+    "title": "Hyperthyroidism/thyrotoxicosis",
+    "chapter": "T - Endocrine, Metabolic and Nutritional",
+    "description": "Excessive thyroid hormone production causing increased metabolic rate, palpitations, weight loss, heat intolerance, and anxiety. Most commonly caused by Graves' disease.",
+    "common_presentations": [
+      "Weight loss despite good appetite",
+      "Palpitations and heat intolerance",
+      "Tremor, anxiety, and irritability",
+      "Goitre and eye changes (Graves')",
+      "Thyroid storm: severe tachycardia and hyperpyrexia"
+    ],
+    "severity_range": "moderate-severe",
+    "typical_triage": "yellow"
+  },
+  {
+    "code": "T86",
+    "title": "Hypothyroidism/myxoedema",
+    "chapter": "T - Endocrine, Metabolic and Nutritional",
+    "description": "Deficiency of thyroid hormone leading to slowing of metabolic processes, presenting with fatigue, weight gain, cold intolerance, and constipation. Often detected biochemically.",
+    "common_presentations": [
+      "Fatigue, weight gain, and cold intolerance",
+      "Constipation and dry skin and hair",
+      "Depression and cognitive slowing",
+      "Raised TSH on routine blood test",
+      "Goitre with hypothyroid features"
+    ],
+    "severity_range": "mild-moderate",
+    "typical_triage": "green"
+  },
+  {
+    "code": "U01",
+    "title": "Dysuria",
+    "chapter": "U - Urological",
+    "description": "Pain, burning, or discomfort on urination, most commonly caused by urinary tract infection (cystitis) or urethritis, occasionally by stones or other urological pathology.",
+    "common_presentations": [
+      "Burning pain on passing urine",
+      "Frequency and urgency with dysuria",
+      "Dysuria with suprapubic discomfort",
+      "Recurrent UTI in women",
+      "Dysuria with urethral discharge (STI)"
+    ],
+    "severity_range": "mild-moderate",
+    "typical_triage": "yellow"
+  },
+  {
+    "code": "U71",
+    "title": "Urinary tract infection",
+    "chapter": "U - Urological",
+    "description": "Bacterial infection of the urinary tract including cystitis (lower UTI) and pyelonephritis (upper UTI). Among the most common bacterial infections in primary care.",
+    "common_presentations": [
+      "Dysuria, frequency, and urgency",
+      "Suprapubic pain and cloudy or offensive urine",
+      "Haematuria with UTI symptoms",
+      "Flank pain and fever (pyelonephritis)",
+      "Asymptomatic bacteriuria in pregnant women"
+    ],
+    "severity_range": "mild-moderate",
+    "typical_triage": "yellow"
+  },
+  {
+    "code": "W78",
+    "title": "Pregnancy",
+    "chapter": "W - Pregnancy, Childbearing, Family Planning",
+    "description": "Confirmation of pregnancy and antenatal care, covering routine monitoring of maternal and fetal wellbeing from conception through to delivery.",
+    "common_presentations": [
+      "Missed period and positive pregnancy test",
+      "Nausea and vomiting in early pregnancy",
+      "Routine antenatal check-up",
+      "Concern about fetal movement",
+      "Booking visit for antenatal care"
+    ],
+    "severity_range": "mild-moderate",
+    "typical_triage": "green"
+  },
+  {
+    "code": "W79",
+    "title": "Unwanted pregnancy",
+    "chapter": "W - Pregnancy, Childbearing, Family Planning",
+    "description": "Pregnancy that is unintended or unwanted by the patient, requiring sensitive counselling regarding options including continuation of pregnancy, adoption, or termination.",
+    "common_presentations": [
+      "Positive pregnancy test with distress",
+      "Request for pregnancy options counselling",
+      "Referral for termination of pregnancy",
+      "Contraception failure and unwanted pregnancy"
+    ],
+    "severity_range": "mild-moderate",
+    "typical_triage": "green"
+  },
+  {
+    "code": "W82",
+    "title": "Spontaneous abortion",
+    "chapter": "W - Pregnancy, Childbearing, Family Planning",
+    "description": "Spontaneous pregnancy loss before 20 weeks gestation, presenting with vaginal bleeding and cramping. Includes threatened, inevitable, incomplete, and complete miscarriage.",
+    "common_presentations": [
+      "Vaginal bleeding in early pregnancy",
+      "Cramping abdominal pain with bleeding in pregnancy",
+      "Passage of products of conception",
+      "Bleeding with closed cervical os (threatened miscarriage)",
+      "Recurrent pregnancy loss"
+    ],
+    "severity_range": "moderate-severe",
+    "typical_triage": "orange"
+  },
+  {
+    "code": "X01",
+    "title": "Female genital pain",
+    "chapter": "X - Female Genital",
+    "description": "Pain in the female genital tract or pelvis including dyspareunia, vulvodynia, and chronic pelvic pain, arising from gynaecological or other pelvic structures.",
+    "common_presentations": [
+      "Chronic pelvic pain affecting daily life",
+      "Pain during intercourse (dyspareunia)",
+      "Vulval pain and burning (vulvodynia)",
+      "Acute pelvic pain with fever (PID)",
+      "Cyclical pelvic pain (endometriosis)"
+    ],
+    "severity_range": "mild-moderate",
+    "typical_triage": "yellow"
+  },
+  {
+    "code": "X71",
+    "title": "Gonorrhoea female",
+    "chapter": "X - Female Genital",
+    "description": "Sexually transmitted infection caused by Neisseria gonorrhoeae in females, presenting with vaginal discharge, pelvic pain, or dysuria, often asymptomatic.",
+    "common_presentations": [
+      "Increased or altered vaginal discharge",
+      "Pelvic pain and dyspareunia",
+      "Dysuria without urinary tract infection",
+      "Contact tracing for gonorrhoea exposure",
+      "Asymptomatic STI screen positive"
+    ],
+    "severity_range": "mild-moderate",
+    "typical_triage": "yellow"
+  },
+  {
+    "code": "X75",
+    "title": "Vaginal discharge",
+    "chapter": "X - Female Genital",
+    "description": "Abnormal vaginal discharge as a presenting symptom, caused by physiological changes, bacterial vaginosis, candidiasis, or sexually transmitted infections.",
+    "common_presentations": [
+      "White curdy discharge with itch (thrush)",
+      "Thin grey-white discharge with fishy odour (BV)",
+      "Purulent discharge with pelvic pain (STI)",
+      "Post-menopausal vaginal discharge",
+      "Unusual discharge in pregnancy"
+    ],
+    "severity_range": "mild-moderate",
+    "typical_triage": "green"
+  },
+  {
+    "code": "X99",
+    "title": "Genital disease female other",
+    "chapter": "X - Female Genital",
+    "description": "Female genital conditions not classified elsewhere including menstrual disorders, cervical pathology, fibroids, and ovarian cysts presenting in primary care.",
+    "common_presentations": [
+      "Irregular or heavy menstrual bleeding",
+      "Amenorrhoea or oligomenorrhoea",
+      "Abnormal cervical smear result",
+      "Pelvic mass identified on examination",
+      "Post-menopausal bleeding"
+    ],
+    "severity_range": "mild-moderate",
+    "typical_triage": "yellow"
+  },
+  {
+    "code": "Y02",
+    "title": "Scrotal symptom/complaint",
+    "chapter": "Y - Male Genital",
+    "description": "Symptoms or complaints referable to the scrotum and its contents including pain, swelling, or lumps, requiring assessment to exclude testicular torsion, epididymo-orchitis, or malignancy.",
+    "common_presentations": [
+      "Sudden severe scrotal pain (torsion - emergency)",
+      "Painful swollen testis with fever (epididymo-orchitis)",
+      "Painless testicular lump (malignancy concern)",
+      "Scrotal swelling (hydrocele, varicocele)",
+      "Groin and scrotal pain radiating from kidney stone"
+    ],
+    "severity_range": "moderate-severe",
+    "typical_triage": "orange"
+  },
+  {
+    "code": "Y73",
+    "title": "Prostate disease",
+    "chapter": "Y - Male Genital",
+    "description": "Conditions affecting the prostate gland including benign prostatic hyperplasia (BPH), prostatitis, and prostate cancer, commonly presenting with lower urinary tract symptoms in older men.",
+    "common_presentations": [
+      "Hesitancy, poor stream, and terminal dribbling",
+      "Frequency, urgency, and nocturia",
+      "Acute urinary retention",
+      "Elevated PSA on blood testing",
+      "Painful ejaculation with perineal pain (prostatitis)"
+    ],
+    "severity_range": "mild-moderate",
+    "typical_triage": "yellow"
+  }
+]

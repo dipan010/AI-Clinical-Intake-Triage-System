@@ -1,1 +1,2344 @@
-[]
+[
+  {
+    "name": "Aspirin (Acetylsalicylic acid)",
+    "category": "Analgesics, Antipyretics, Anti-inflammatory",
+    "indications": [
+      "Mild to moderate pain",
+      "Fever",
+      "Rheumatic fever",
+      "Acute myocardial infarction (antiplatelet)",
+      "Secondary prevention of cardiovascular events",
+      "Kawasaki disease"
+    ],
+    "contraindications": [
+      "Hypersensitivity to salicylates or NSAIDs",
+      "Children under 16 with viral illness (risk of Reye syndrome)",
+      "Active peptic ulcer disease",
+      "Haemophilia and bleeding disorders",
+      "Severe renal impairment",
+      "Severe hepatic impairment",
+      "Last trimester of pregnancy"
+    ],
+    "common_interactions": [
+      "Warfarin: increased anticoagulant effect and bleeding risk",
+      "Methotrexate: reduced renal clearance leading to toxicity",
+      "Ibuprofen and other NSAIDs: antagonises cardioprotective platelet effect",
+      "ACE inhibitors: reduced antihypertensive effect",
+      "Valproate: increased free valproate levels"
+    ],
+    "dosage_forms": [
+      "Tablet 100 mg",
+      "Tablet 300 mg",
+      "Tablet 500 mg",
+      "Dispersible tablet 300 mg",
+      "Enteric-coated tablet 75 mg",
+      "Enteric-coated tablet 100 mg"
+    ]
+  },
+  {
+    "name": "Paracetamol (Acetaminophen)",
+    "category": "Analgesics, Antipyretics",
+    "indications": [
+      "Mild to moderate pain",
+      "Fever",
+      "Headache",
+      "Osteoarthritis",
+      "Postoperative pain"
+    ],
+    "contraindications": [
+      "Hypersensitivity to paracetamol",
+      "Severe hepatic impairment",
+      "Chronic alcoholism with hepatic disease"
+    ],
+    "common_interactions": [
+      "Warfarin: prolonged use may enhance anticoagulant effect",
+      "Isoniazid: increased risk of hepatotoxicity",
+      "Alcohol: increased risk of hepatotoxicity with chronic use",
+      "Phenytoin, carbamazepine: increased risk of hepatotoxicity due to enzyme induction",
+      "Cholestyramine: reduced absorption of paracetamol"
+    ],
+    "dosage_forms": [
+      "Tablet 100 mg",
+      "Tablet 500 mg",
+      "Dispersible tablet 100 mg",
+      "Dispersible tablet 500 mg",
+      "Oral solution 125 mg/5 mL",
+      "Suppository 100 mg",
+      "Suppository 400 mg",
+      "Injection 10 mg/mL (IV infusion)"
+    ]
+  },
+  {
+    "name": "Ibuprofen",
+    "category": "Analgesics, Anti-inflammatory, Antipyretics (NSAIDs)",
+    "indications": [
+      "Mild to moderate pain",
+      "Fever in children",
+      "Osteoarthritis",
+      "Rheumatoid arthritis",
+      "Dysmenorrhoea",
+      "Patent ductus arteriosus closure in neonates"
+    ],
+    "contraindications": [
+      "Hypersensitivity to ibuprofen or other NSAIDs",
+      "Active peptic ulcer or gastrointestinal bleeding",
+      "Severe heart failure",
+      "Severe renal impairment",
+      "Third trimester of pregnancy",
+      "Children under 3 months"
+    ],
+    "common_interactions": [
+      "Aspirin: antagonises antiplatelet effect of low-dose aspirin",
+      "Lithium: increased plasma lithium concentration",
+      "Methotrexate: reduced renal clearance of methotrexate",
+      "Antihypertensives: reduced antihypertensive effect",
+      "Warfarin: increased risk of bleeding"
+    ],
+    "dosage_forms": [
+      "Tablet 200 mg",
+      "Tablet 400 mg",
+      "Tablet 600 mg",
+      "Oral suspension 100 mg/5 mL",
+      "Injection 5 mg/mL (IV, for neonatal use)"
+    ]
+  },
+  {
+    "name": "Morphine",
+    "category": "Opioid Analgesics",
+    "indications": [
+      "Severe pain",
+      "Cancer pain",
+      "Postoperative pain",
+      "Myocardial infarction pain",
+      "Pulmonary oedema (acute relief)",
+      "Severe dyspnoea in palliative care"
+    ],
+    "contraindications": [
+      "Acute respiratory depression",
+      "Acute alcoholism",
+      "Head injury with raised intracranial pressure",
+      "Paralytic ileus",
+      "Monoamine oxidase inhibitor use within 14 days",
+      "Hypersensitivity to morphine"
+    ],
+    "common_interactions": [
+      "CNS depressants (benzodiazepines, alcohol): additive CNS and respiratory depression",
+      "MAO inhibitors: severe and unpredictable reaction",
+      "Naloxone: antagonises analgesic effect",
+      "Rifampicin: reduced plasma morphine concentrations",
+      "Cimetidine: increased plasma morphine levels"
+    ],
+    "dosage_forms": [
+      "Tablet 10 mg",
+      "Tablet 30 mg",
+      "Modified-release tablet 10 mg",
+      "Modified-release tablet 30 mg",
+      "Modified-release tablet 60 mg",
+      "Oral solution 10 mg/5 mL",
+      "Injection 10 mg/mL (IM/SC/IV)",
+      "Injection 1 mg/mL"
+    ]
+  },
+  {
+    "name": "Codeine",
+    "category": "Opioid Analgesics",
+    "indications": [
+      "Mild to moderate pain",
+      "Dry cough suppression",
+      "Diarrhoea"
+    ],
+    "contraindications": [
+      "Children under 12 years for pain",
+      "Children under 18 after tonsillectomy or adenoidectomy",
+      "Known ultra-rapid CYP2D6 metabolisers",
+      "Acute respiratory depression",
+      "Acute alcoholism"
+    ],
+    "common_interactions": [
+      "CNS depressants: additive sedation",
+      "CYP2D6 inhibitors (fluoxetine, paroxetine): reduced conversion to active morphine",
+      "MAO inhibitors: severe CNS excitation or depression",
+      "Naltrexone: blocks opioid effect"
+    ],
+    "dosage_forms": [
+      "Tablet 30 mg",
+      "Tablet 60 mg",
+      "Oral solution 25 mg/5 mL"
+    ]
+  },
+  {
+    "name": "Amoxicillin",
+    "category": "Antibiotics (Penicillins)",
+    "indications": [
+      "Community-acquired pneumonia",
+      "Acute otitis media",
+      "Acute bacterial sinusitis",
+      "Urinary tract infections",
+      "Streptococcal pharyngitis",
+      "Helicobacter pylori eradication (combination)",
+      "Lyme disease"
+    ],
+    "contraindications": [
+      "Hypersensitivity to penicillins",
+      "History of severe allergic reaction to cephalosporins or carbapenems (cross-reactivity)"
+    ],
+    "common_interactions": [
+      "Warfarin: may enhance anticoagulant effect",
+      "Methotrexate: reduced renal elimination of methotrexate",
+      "Oral contraceptives: may reduce efficacy (theoretical)",
+      "Allopurinol: increased risk of skin rash",
+      "Probenecid: increased amoxicillin plasma levels"
+    ],
+    "dosage_forms": [
+      "Capsule 250 mg",
+      "Capsule 500 mg",
+      "Tablet 500 mg",
+      "Dispersible tablet 125 mg",
+      "Dispersible tablet 250 mg",
+      "Oral suspension 125 mg/5 mL",
+      "Oral suspension 250 mg/5 mL",
+      "Powder for injection 500 mg",
+      "Powder for injection 1 g"
+    ]
+  },
+  {
+    "name": "Amoxicillin + Clavulanic acid",
+    "category": "Antibiotics (Beta-lactam / Beta-lactamase inhibitor)",
+    "indications": [
+      "Lower respiratory tract infections",
+      "Urinary tract infections",
+      "Skin and soft tissue infections",
+      "Dental abscess",
+      "Bite wounds",
+      "Sinusitis"
+    ],
+    "contraindications": [
+      "Hypersensitivity to penicillins",
+      "History of amoxicillin-clavulanate-associated jaundice or hepatic dysfunction",
+      "Severe renal impairment (requires dose adjustment)"
+    ],
+    "common_interactions": [
+      "Warfarin: increased anticoagulant effect",
+      "Methotrexate: increased toxicity",
+      "Oral contraceptives: possible reduced efficacy",
+      "Probenecid: increased amoxicillin levels"
+    ],
+    "dosage_forms": [
+      "Tablet 375 mg (250 mg + 125 mg)",
+      "Tablet 625 mg (500 mg + 125 mg)",
+      "Oral suspension 156.25 mg/5 mL",
+      "Powder for injection 1.2 g"
+    ]
+  },
+  {
+    "name": "Benzylpenicillin (Penicillin G)",
+    "category": "Antibiotics (Penicillins)",
+    "indications": [
+      "Meningococcal meningitis",
+      "Streptococcal infections",
+      "Syphilis",
+      "Diphtheria",
+      "Gas gangrene",
+      "Anthrax",
+      "Tetanus (adjunct)"
+    ],
+    "contraindications": [
+      "Hypersensitivity to penicillins",
+      "History of severe anaphylactic reaction to beta-lactams"
+    ],
+    "common_interactions": [
+      "Probenecid: reduced renal excretion, increased penicillin levels",
+      "Warfarin: enhanced anticoagulant effect",
+      "Tetracyclines: may reduce bactericidal effect (avoid combination)",
+      "Methotrexate: reduced renal clearance"
+    ],
+    "dosage_forms": [
+      "Powder for injection 600 mg (1 million units)",
+      "Powder for injection 3 g (5 million units)"
+    ]
+  },
+  {
+    "name": "Doxycycline",
+    "category": "Antibiotics (Tetracyclines)",
+    "indications": [
+      "Community-acquired pneumonia",
+      "Chlamydia infections",
+      "Lyme disease",
+      "Malaria prophylaxis",
+      "Brucellosis",
+      "Rickettsia infections",
+      "Pelvic inflammatory disease",
+      "Cholera"
+    ],
+    "contraindications": [
+      "Children under 8 years (permanent tooth discolouration)",
+      "Pregnancy",
+      "Breastfeeding",
+      "Severe hepatic impairment",
+      "Hypersensitivity to tetracyclines"
+    ],
+    "common_interactions": [
+      "Antacids (calcium, magnesium, aluminium): chelation reduces absorption",
+      "Iron supplements: reduced doxycycline absorption",
+      "Warfarin: enhanced anticoagulant effect",
+      "Phenytoin, carbamazepine, barbiturates: reduced doxycycline efficacy",
+      "Oral contraceptives: possible reduced efficacy"
+    ],
+    "dosage_forms": [
+      "Tablet 100 mg",
+      "Capsule 100 mg",
+      "Oral suspension 25 mg/5 mL"
+    ]
+  },
+  {
+    "name": "Ciprofloxacin",
+    "category": "Antibiotics (Fluoroquinolones)",
+    "indications": [
+      "Urinary tract infections",
+      "Typhoid fever",
+      "Gonorrhoea",
+      "Anthrax (post-exposure prophylaxis)",
+      "Shigellosis",
+      "Pseudomonal infections",
+      "Traveller's diarrhoea"
+    ],
+    "contraindications": [
+      "Hypersensitivity to fluoroquinolones",
+      "Children and adolescents under 18 (except specific indications)",
+      "Pregnancy",
+      "History of tendon disorder related to fluoroquinolones",
+      "Myasthenia gravis"
+    ],
+    "common_interactions": [
+      "Antacids, iron, zinc, calcium: chelation reduces ciprofloxacin absorption",
+      "Theophylline: increased theophylline levels with risk of toxicity",
+      "Warfarin: enhanced anticoagulant effect",
+      "Clozapine: increased clozapine levels",
+      "NSAIDs: increased risk of CNS stimulation and convulsions",
+      "QT-prolonging drugs: additive QT prolongation"
+    ],
+    "dosage_forms": [
+      "Tablet 250 mg",
+      "Tablet 500 mg",
+      "Tablet 750 mg",
+      "Oral suspension 250 mg/5 mL",
+      "Injection 200 mg/100 mL (IV infusion)",
+      "Eye drops 0.3%"
+    ]
+  },
+  {
+    "name": "Metronidazole",
+    "category": "Antibiotics (Nitroimidazoles), Antiprotozoals",
+    "indications": [
+      "Anaerobic bacterial infections",
+      "Bacterial vaginosis",
+      "Trichomoniasis",
+      "Giardiasis",
+      "Amoebiasis",
+      "Helicobacter pylori eradication",
+      "Pseudomembranous colitis (C. difficile)"
+    ],
+    "contraindications": [
+      "Hypersensitivity to metronidazole or nitroimidazoles",
+      "First trimester of pregnancy",
+      "Alcohol consumption during and 48 hours after treatment"
+    ],
+    "common_interactions": [
+      "Alcohol: disulfiram-like reaction (flushing, vomiting, palpitations)",
+      "Warfarin: markedly enhanced anticoagulant effect",
+      "Phenytoin: increased phenytoin levels",
+      "Lithium: increased lithium toxicity",
+      "Fluorouracil: increased fluorouracil toxicity"
+    ],
+    "dosage_forms": [
+      "Tablet 200 mg",
+      "Tablet 400 mg",
+      "Tablet 500 mg",
+      "Oral suspension 200 mg/5 mL",
+      "Injection 500 mg/100 mL (IV infusion)",
+      "Vaginal gel 0.75%",
+      "Suppository 500 mg",
+      "Suppository 1 g"
+    ]
+  },
+  {
+    "name": "Azithromycin",
+    "category": "Antibiotics (Macrolides)",
+    "indications": [
+      "Community-acquired pneumonia",
+      "Chlamydia",
+      "Gonorrhoea",
+      "Typhoid fever",
+      "Trachoma",
+      "Pertussis",
+      "Non-gonococcal urethritis",
+      "Traveller's diarrhoea"
+    ],
+    "contraindications": [
+      "Hypersensitivity to azithromycin or macrolides",
+      "Severe hepatic impairment",
+      "History of cholestatic jaundice with azithromycin use"
+    ],
+    "common_interactions": [
+      "Antacids containing aluminium or magnesium: reduced azithromycin absorption",
+      "Warfarin: increased INR and anticoagulant effect",
+      "QT-prolonging drugs: additive QT prolongation risk",
+      "Ergotamine: risk of ergotism",
+      "Digoxin: increased digoxin levels"
+    ],
+    "dosage_forms": [
+      "Tablet 250 mg",
+      "Tablet 500 mg",
+      "Capsule 250 mg",
+      "Oral suspension 200 mg/5 mL",
+      "Powder for injection 500 mg"
+    ]
+  },
+  {
+    "name": "Chloramphenicol",
+    "category": "Antibiotics",
+    "indications": [
+      "Typhoid fever (when fluoroquinolones unavailable)",
+      "Bacterial meningitis (when penicillin unavailable)",
+      "Rickettsial infections",
+      "Brucellosis",
+      "Bacterial conjunctivitis (topical)"
+    ],
+    "contraindications": [
+      "Hypersensitivity to chloramphenicol",
+      "Bone marrow depression",
+      "Neonates (risk of grey baby syndrome)",
+      "Pregnancy",
+      "Breastfeeding"
+    ],
+    "common_interactions": [
+      "Warfarin: markedly enhanced anticoagulant effect",
+      "Phenytoin: increased phenytoin levels and toxicity",
+      "Tolbutamide: increased hypoglycaemic effect",
+      "Rifampicin: reduced chloramphenicol levels",
+      "Phenobarbitone: reduced chloramphenicol efficacy"
+    ],
+    "dosage_forms": [
+      "Capsule 250 mg",
+      "Oral suspension 150 mg/5 mL",
+      "Powder for injection 1 g",
+      "Eye drops 0.5%",
+      "Eye ointment 1%"
+    ]
+  },
+  {
+    "name": "Amlodipine",
+    "category": "Antihypertensives (Calcium Channel Blockers)",
+    "indications": [
+      "Hypertension",
+      "Stable angina pectoris",
+      "Vasospastic (Prinzmetal) angina"
+    ],
+    "contraindications": [
+      "Hypersensitivity to amlodipine or dihydropyridines",
+      "Severe aortic stenosis",
+      "Cardiogenic shock",
+      "Haemodynamically unstable heart failure"
+    ],
+    "common_interactions": [
+      "Simvastatin: increased simvastatin exposure (limit simvastatin dose to 20 mg)",
+      "Ciclosporin: increased ciclosporin levels",
+      "CYP3A4 inhibitors (ketoconazole, clarithromycin): increased amlodipine levels",
+      "CYP3A4 inducers (rifampicin): reduced amlodipine levels",
+      "Sildenafil: additive hypotensive effect"
+    ],
+    "dosage_forms": [
+      "Tablet 5 mg",
+      "Tablet 10 mg"
+    ]
+  },
+  {
+    "name": "Enalapril",
+    "category": "Antihypertensives (ACE Inhibitors)",
+    "indications": [
+      "Hypertension",
+      "Heart failure",
+      "Left ventricular dysfunction after myocardial infarction",
+      "Diabetic nephropathy",
+      "Prevention of progression of chronic kidney disease"
+    ],
+    "contraindications": [
+      "Hypersensitivity to ACE inhibitors",
+      "History of angioedema with ACE inhibitors",
+      "Bilateral renal artery stenosis",
+      "Pregnancy (especially second and third trimesters)",
+      "Concomitant use with aliskiren in diabetes or renal impairment"
+    ],
+    "common_interactions": [
+      "Potassium-sparing diuretics and potassium supplements: hyperkalaemia",
+      "NSAIDs: reduced antihypertensive effect and increased risk of renal impairment",
+      "Lithium: increased lithium toxicity",
+      "Allopurinol: risk of hypersensitivity reactions",
+      "Antidiabetics: enhanced hypoglycaemic effect"
+    ],
+    "dosage_forms": [
+      "Tablet 2.5 mg",
+      "Tablet 5 mg",
+      "Tablet 10 mg",
+      "Tablet 20 mg"
+    ]
+  },
+  {
+    "name": "Hydrochlorothiazide",
+    "category": "Antihypertensives, Diuretics (Thiazide)",
+    "indications": [
+      "Hypertension",
+      "Oedema (cardiac, hepatic, renal)",
+      "Nephrogenic diabetes insipidus",
+      "Hypercalciuria with renal calculi prevention"
+    ],
+    "contraindications": [
+      "Hypersensitivity to thiazides or sulfonamides",
+      "Anuria",
+      "Severe renal impairment",
+      "Severe hepatic impairment",
+      "Hypokalaemia",
+      "Hyponatraemia"
+    ],
+    "common_interactions": [
+      "Lithium: significantly reduced lithium excretion leading to toxicity",
+      "NSAIDs: reduced diuretic and antihypertensive effect",
+      "Digoxin: hypokalaemia increases digoxin toxicity",
+      "Antidiabetics: impaired glucose tolerance",
+      "Antihypertensives: additive hypotensive effect"
+    ],
+    "dosage_forms": [
+      "Tablet 12.5 mg",
+      "Tablet 25 mg",
+      "Tablet 50 mg"
+    ]
+  },
+  {
+    "name": "Atenolol",
+    "category": "Antihypertensives, Antiarrhythmics (Beta-blockers)",
+    "indications": [
+      "Hypertension",
+      "Angina pectoris",
+      "Cardiac arrhythmias",
+      "Myocardial infarction",
+      "Heart failure (stable)"
+    ],
+    "contraindications": [
+      "Cardiogenic shock",
+      "Uncompensated heart failure",
+      "Sick sinus syndrome",
+      "Second or third degree AV block",
+      "Severe bradycardia",
+      "Prinzmetal angina",
+      "Untreated phaeochromocytoma",
+      "Severe peripheral arterial disease"
+    ],
+    "common_interactions": [
+      "Calcium channel blockers (verapamil, diltiazem): additive bradycardia and AV block",
+      "Clonidine: rebound hypertension on clonidine withdrawal",
+      "NSAIDs: reduced antihypertensive effect",
+      "Antidiabetics: masking of hypoglycaemia symptoms",
+      "Antiarrhythmics: additive cardiac depression"
+    ],
+    "dosage_forms": [
+      "Tablet 25 mg",
+      "Tablet 50 mg",
+      "Tablet 100 mg",
+      "Injection 500 micrograms/mL (IV)"
+    ]
+  },
+  {
+    "name": "Losartan",
+    "category": "Antihypertensives (ARBs - Angiotensin Receptor Blockers)",
+    "indications": [
+      "Hypertension",
+      "Diabetic nephropathy in type 2 diabetes",
+      "Heart failure (when ACE inhibitor not tolerated)",
+      "Reduction of stroke risk in hypertensive patients with left ventricular hypertrophy"
+    ],
+    "contraindications": [
+      "Hypersensitivity to losartan",
+      "Pregnancy",
+      "Bilateral renal artery stenosis",
+      "Concomitant use with aliskiren in diabetes or renal impairment"
+    ],
+    "common_interactions": [
+      "Potassium-sparing diuretics: hyperkalaemia",
+      "NSAIDs: reduced antihypertensive effect and renal deterioration",
+      "Lithium: increased lithium levels",
+      "Fluconazole: increased losartan levels",
+      "Rifampicin: reduced losartan efficacy"
+    ],
+    "dosage_forms": [
+      "Tablet 25 mg",
+      "Tablet 50 mg",
+      "Tablet 100 mg"
+    ]
+  },
+  {
+    "name": "Metformin",
+    "category": "Antidiabetics (Biguanides)",
+    "indications": [
+      "Type 2 diabetes mellitus",
+      "Prevention of type 2 diabetes in high-risk individuals",
+      "Polycystic ovary syndrome (PCOS)"
+    ],
+    "contraindications": [
+      "eGFR less than 30 mL/min/1.73 m2",
+      "Metabolic acidosis including diabetic ketoacidosis",
+      "Iodinated contrast media administration (withhold temporarily)",
+      "Hepatic impairment",
+      "Excessive alcohol intake",
+      "Conditions predisposing to lactic acidosis"
+    ],
+    "common_interactions": [
+      "Alcohol: increased risk of lactic acidosis",
+      "Iodinated contrast: risk of lactic acidosis (withhold 48 hours)",
+      "Cimetidine: increased metformin plasma concentrations",
+      "Corticosteroids: antagonise hypoglycaemic effect",
+      "ACE inhibitors: may enhance hypoglycaemic effect"
+    ],
+    "dosage_forms": [
+      "Tablet 500 mg",
+      "Tablet 850 mg",
+      "Tablet 1000 mg",
+      "Modified-release tablet 500 mg",
+      "Modified-release tablet 750 mg",
+      "Oral solution 500 mg/5 mL"
+    ]
+  },
+  {
+    "name": "Glibenclamide (Glyburide)",
+    "category": "Antidiabetics (Sulfonylureas)",
+    "indications": [
+      "Type 2 diabetes mellitus (when metformin alone insufficient)",
+      "Neonatal diabetes mellitus (due to KCNJ11 or ABCC8 mutations)"
+    ],
+    "contraindications": [
+      "Type 1 diabetes",
+      "Diabetic ketoacidosis",
+      "Severe renal impairment",
+      "Severe hepatic impairment",
+      "Porphyria",
+      "Hypersensitivity to sulfonylureas or sulfonamides"
+    ],
+    "common_interactions": [
+      "Fluconazole: markedly increased glibenclamide levels causing hypoglycaemia",
+      "NSAIDs, particularly azapropazone: enhanced hypoglycaemic effect",
+      "Beta-blockers: masking of hypoglycaemia symptoms",
+      "Alcohol: enhanced hypoglycaemic effect",
+      "Rifampicin: reduced hypoglycaemic effect"
+    ],
+    "dosage_forms": [
+      "Tablet 1.25 mg",
+      "Tablet 2.5 mg",
+      "Tablet 5 mg"
+    ]
+  },
+  {
+    "name": "Insulin (regular human)",
+    "category": "Antidiabetics (Insulins)",
+    "indications": [
+      "Type 1 diabetes mellitus",
+      "Type 2 diabetes mellitus",
+      "Diabetic ketoacidosis",
+      "Hyperosmolar hyperglycaemic state",
+      "Gestational diabetes",
+      "Hyperkalaemia treatment (with glucose)"
+    ],
+    "contraindications": [
+      "Hypoglycaemia",
+      "Hypersensitivity to insulin preparations",
+      "Lipodystrophy at injection site (rotation required)"
+    ],
+    "common_interactions": [
+      "Beta-blockers: mask hypoglycaemia symptoms and prolong hypoglycaemia",
+      "Corticosteroids: antagonise hypoglycaemic effect",
+      "ACE inhibitors: may enhance hypoglycaemic effect",
+      "Alcohol: enhanced and prolonged hypoglycaemia",
+      "Salicylates in high doses: enhanced hypoglycaemia",
+      "Thiazide diuretics: impair glucose tolerance"
+    ],
+    "dosage_forms": [
+      "Injection 40 IU/mL (vial)",
+      "Injection 100 IU/mL (vial)",
+      "Injection 100 IU/mL (cartridge)",
+      "Injection 100 IU/mL (prefilled pen)"
+    ]
+  },
+  {
+    "name": "Insulin (NPH - isophane)",
+    "category": "Antidiabetics (Insulins - Intermediate acting)",
+    "indications": [
+      "Type 1 diabetes mellitus",
+      "Type 2 diabetes mellitus requiring basal insulin",
+      "Gestational diabetes"
+    ],
+    "contraindications": [
+      "Hypoglycaemia",
+      "Do not administer IV",
+      "Hypersensitivity to insulin"
+    ],
+    "common_interactions": [
+      "Corticosteroids: hyperglycaemia and reduced insulin effect",
+      "Beta-blockers: mask hypoglycaemia symptoms",
+      "Alcohol: potentiates hypoglycaemia",
+      "Thiazides: impair glucose tolerance",
+      "Salicylates (high dose): enhanced hypoglycaemia"
+    ],
+    "dosage_forms": [
+      "Injection 40 IU/mL (vial)",
+      "Injection 100 IU/mL (vial)",
+      "Injection 100 IU/mL (cartridge)"
+    ]
+  },
+  {
+    "name": "Artemether + Lumefantrine",
+    "category": "Antimalarials",
+    "indications": [
+      "Uncomplicated Plasmodium falciparum malaria",
+      "Mixed malarial infections when P. falciparum is suspected"
+    ],
+    "contraindications": [
+      "Severe malaria (use IV artesunate instead)",
+      "Hypersensitivity to artemether or lumefantrine",
+      "First trimester of pregnancy (unless benefit outweighs risk)",
+      "Severe hepatic impairment",
+      "QT interval prolongation or concurrent QT-prolonging drugs",
+      "Family history of congenital QT prolongation"
+    ],
+    "common_interactions": [
+      "QT-prolonging drugs (halofantrine, chloroquine, quinine): additive QT prolongation",
+      "CYP3A4 inducers (rifampicin, carbamazepine): reduced lumefantrine levels",
+      "Antiretrovirals (lopinavir/ritonavir): altered drug levels",
+      "Food enhances absorption (must be taken with food)",
+      "Antifungals (ketoconazole): increased lumefantrine exposure"
+    ],
+    "dosage_forms": [
+      "Tablet 20 mg artemether + 120 mg lumefantrine",
+      "Dispersible tablet 20 mg artemether + 120 mg lumefantrine"
+    ]
+  },
+  {
+    "name": "Artesunate",
+    "category": "Antimalarials",
+    "indications": [
+      "Severe Plasmodium falciparum malaria (parenteral)",
+      "Uncomplicated falciparum malaria (oral, in combination)"
+    ],
+    "contraindications": [
+      "Hypersensitivity to artesunate or artemisinin derivatives",
+      "First trimester of pregnancy (unless life-threatening)"
+    ],
+    "common_interactions": [
+      "CYP2A6 substrates: potential interaction",
+      "Mefloquine: increased risk of QT prolongation",
+      "Other artemisinin derivatives: avoid concomitant use"
+    ],
+    "dosage_forms": [
+      "Powder for injection 60 mg (IV/IM)",
+      "Tablet 50 mg",
+      "Tablet 200 mg",
+      "Suppository 100 mg",
+      "Suppository 400 mg"
+    ]
+  },
+  {
+    "name": "Chloroquine",
+    "category": "Antimalarials, Disease-modifying antirheumatic drugs",
+    "indications": [
+      "Malaria treatment and prophylaxis (where resistance allows)",
+      "Rheumatoid arthritis",
+      "Systemic lupus erythematosus",
+      "Extraintestinal amoebiasis"
+    ],
+    "contraindications": [
+      "Hypersensitivity to chloroquine or 4-aminoquinolines",
+      "Retinal or visual field changes",
+      "Myasthenia gravis",
+      "Epilepsy (relative)"
+    ],
+    "common_interactions": [
+      "Antacids and kaolin: reduced chloroquine absorption",
+      "QT-prolonging drugs: additive QT prolongation",
+      "Ciclosporin: increased ciclosporin levels",
+      "Mefloquine: increased convulsion risk",
+      "Praziquantel: reduced praziquantel levels"
+    ],
+    "dosage_forms": [
+      "Tablet 150 mg base",
+      "Tablet 300 mg base",
+      "Oral suspension 50 mg base/5 mL",
+      "Injection 40 mg base/mL (IM)"
+    ]
+  },
+  {
+    "name": "Primaquine",
+    "category": "Antimalarials",
+    "indications": [
+      "Radical cure of Plasmodium vivax malaria (liver stages)",
+      "Radical cure of Plasmodium ovale malaria",
+      "Terminal prophylaxis after chloroquine treatment"
+    ],
+    "contraindications": [
+      "G6PD deficiency (risk of haemolysis)",
+      "Pregnancy",
+      "Breastfeeding (if infant has G6PD deficiency)",
+      "Autoimmune conditions"
+    ],
+    "common_interactions": [
+      "Other haemolytic drugs: increased haemolysis risk in G6PD deficiency",
+      "Quinacrine: increased primaquine toxicity",
+      "Myelosuppressive agents: additive bone marrow suppression"
+    ],
+    "dosage_forms": [
+      "Tablet 7.5 mg base",
+      "Tablet 15 mg base"
+    ]
+  },
+  {
+    "name": "Tenofovir disoproxil fumarate (TDF)",
+    "category": "Antiretrovirals (Nucleoside/Nucleotide Reverse Transcriptase Inhibitors)",
+    "indications": [
+      "HIV-1 infection (in combination with other antiretrovirals)",
+      "HIV-2 infection",
+      "Hepatitis B virus infection",
+      "Pre-exposure prophylaxis (PrEP) for HIV"
+    ],
+    "contraindications": [
+      "Hypersensitivity to tenofovir",
+      "Severe renal impairment (eGFR < 30 mL/min) - requires dose adjustment or avoidance",
+      "Concomitant use with other tenofovir-containing products"
+    ],
+    "common_interactions": [
+      "Didanosine: increased didanosine levels and toxicity",
+      "Atazanavir: reduced atazanavir exposure when given without ritonavir boosting",
+      "NSAIDs: increased risk of renal toxicity",
+      "Aciclovir, cidofovir, ganciclovir: competitive tubular secretion, increased tenofovir levels",
+      "Lopinavir/ritonavir: increased tenofovir exposure"
+    ],
+    "dosage_forms": [
+      "Tablet 300 mg",
+      "Granules 33.3 mg/g (oral, paediatric)"
+    ]
+  },
+  {
+    "name": "Lamivudine (3TC)",
+    "category": "Antiretrovirals (Nucleoside Reverse Transcriptase Inhibitors)",
+    "indications": [
+      "HIV-1 infection (in combination regimens)",
+      "Hepatitis B virus infection",
+      "Prevention of mother-to-child transmission of HIV"
+    ],
+    "contraindications": [
+      "Hypersensitivity to lamivudine",
+      "Severe renal impairment (requires dose reduction)"
+    ],
+    "common_interactions": [
+      "Trimethoprim: increased lamivudine levels (via renal tubular secretion competition)",
+      "Zalcitabine: additive peripheral neuropathy (avoid combination)",
+      "Sorbitol-containing solutions: reduced lamivudine absorption"
+    ],
+    "dosage_forms": [
+      "Tablet 100 mg (hepatitis B formulation)",
+      "Tablet 150 mg",
+      "Tablet 300 mg",
+      "Oral solution 10 mg/mL",
+      "Oral solution 5 mg/mL"
+    ]
+  },
+  {
+    "name": "Efavirenz",
+    "category": "Antiretrovirals (Non-nucleoside Reverse Transcriptase Inhibitors)",
+    "indications": [
+      "HIV-1 infection (in combination with other antiretrovirals)",
+      "Standard component of first-line ART in adults and children"
+    ],
+    "contraindications": [
+      "Hypersensitivity to efavirenz",
+      "Pregnancy (especially first trimester - teratogenic risk)",
+      "Severe hepatic impairment",
+      "Concomitant use with voriconazole (markedly reduced voriconazole levels)"
+    ],
+    "common_interactions": [
+      "Rifampicin: reduced efavirenz levels (dose increase may be needed)",
+      "Protease inhibitors: altered drug levels",
+      "Warfarin: altered warfarin effect (monitor INR)",
+      "Hormonal contraceptives: potential reduced contraceptive efficacy",
+      "Methadone: significantly reduced methadone levels causing withdrawal"
+    ],
+    "dosage_forms": [
+      "Tablet 200 mg",
+      "Tablet 600 mg",
+      "Capsule 50 mg",
+      "Capsule 200 mg",
+      "Oral granules 100 mg/sachet"
+    ]
+  },
+  {
+    "name": "Lopinavir + Ritonavir",
+    "category": "Antiretrovirals (Protease Inhibitors)",
+    "indications": [
+      "HIV-1 infection in adults and children (in combination)",
+      "Preferred protease inhibitor for children under 3 years"
+    ],
+    "contraindications": [
+      "Severe hepatic impairment",
+      "Congenital or documented acquired QT prolongation",
+      "Hypersensitivity to lopinavir or ritonavir",
+      "Concomitant drugs metabolised by CYP3A with narrow therapeutic windows (ergotamine, midazolam, triazolam, simvastatin, lovastatin)"
+    ],
+    "common_interactions": [
+      "Rifampicin: contraindicated - drastically reduces lopinavir levels",
+      "Statins (simvastatin, lovastatin): increased statin exposure and myopathy risk",
+      "Midazolam, triazolam: greatly increased sedation risk",
+      "Sildenafil, tadalafil: markedly increased exposure with hypotension risk",
+      "Tenofovir: increased tenofovir exposure with renal toxicity risk"
+    ],
+    "dosage_forms": [
+      "Tablet 200 mg lopinavir + 50 mg ritonavir",
+      "Oral solution 80 mg lopinavir + 20 mg ritonavir per mL",
+      "Pellets 40 mg lopinavir + 10 mg ritonavir per sachet"
+    ]
+  },
+  {
+    "name": "Dolutegravir",
+    "category": "Antiretrovirals (Integrase Strand Transfer Inhibitors)",
+    "indications": [
+      "HIV-1 infection in adults and adolescents (treatment-naive and experienced)",
+      "HIV-1 infection in children weighing at least 3 kg",
+      "Preferred first-line agent in many WHO guidelines"
+    ],
+    "contraindications": [
+      "Hypersensitivity to dolutegravir",
+      "Concomitant use with dofetilide",
+      "Periconceptional use (neural tube defect risk, relative contraindication)"
+    ],
+    "common_interactions": [
+      "Rifampicin: reduces dolutegravir levels (dose increase to 50 mg twice daily)",
+      "Metformin: increases metformin levels (monitor renal function)",
+      "Antacids containing calcium, aluminium, magnesium: reduced dolutegravir absorption (separate doses)",
+      "Carbamazepine, oxcarbazepine, phenytoin: reduced dolutegravir levels",
+      "Efavirenz: reduced dolutegravir levels"
+    ],
+    "dosage_forms": [
+      "Tablet 10 mg",
+      "Tablet 25 mg",
+      "Tablet 50 mg",
+      "Dispersible tablet 5 mg"
+    ]
+  },
+  {
+    "name": "Phenobarbital (Phenobarbitone)",
+    "category": "Antiepileptics",
+    "indications": [
+      "Epilepsy (tonic-clonic, partial seizures)",
+      "Neonatal seizures",
+      "Status epilepticus",
+      "Febrile convulsions"
+    ],
+    "contraindications": [
+      "Respiratory depression",
+      "Acute porphyria",
+      "Severe hepatic impairment",
+      "Hypersensitivity to barbiturates",
+      "Alcohol or sedative dependence"
+    ],
+    "common_interactions": [
+      "CNS depressants: additive sedation and respiratory depression",
+      "Warfarin: reduced anticoagulant effect due to CYP enzyme induction",
+      "Oral contraceptives: reduced contraceptive efficacy",
+      "Valproate: increased phenobarbital levels",
+      "Phenytoin: unpredictable interaction affecting both drugs",
+      "Rifampicin: reduced phenobarbital efficacy"
+    ],
+    "dosage_forms": [
+      "Tablet 15 mg",
+      "Tablet 30 mg",
+      "Tablet 60 mg",
+      "Tablet 100 mg",
+      "Oral solution 15 mg/5 mL",
+      "Injection 200 mg/mL (IV/IM)"
+    ]
+  },
+  {
+    "name": "Phenytoin",
+    "category": "Antiepileptics",
+    "indications": [
+      "Tonic-clonic epilepsy",
+      "Partial seizures",
+      "Status epilepticus",
+      "Prevention of seizures following neurosurgery"
+    ],
+    "contraindications": [
+      "Sinus bradycardia, sino-atrial block, second and third degree AV block",
+      "Hypersensitivity to phenytoin or hydantoins",
+      "Acute porphyria",
+      "Concomitant delavirdine use"
+    ],
+    "common_interactions": [
+      "Valproate: complex interaction - valproate may increase or decrease phenytoin levels",
+      "Carbamazepine: decreased phenytoin levels",
+      "Warfarin: initially increased then decreased anticoagulant effect",
+      "Oral contraceptives: reduced contraceptive efficacy",
+      "Fluconazole: markedly increased phenytoin levels"
+    ],
+    "dosage_forms": [
+      "Tablet 50 mg",
+      "Tablet 100 mg",
+      "Capsule 25 mg",
+      "Capsule 50 mg",
+      "Capsule 100 mg",
+      "Oral suspension 30 mg/5 mL",
+      "Injection 50 mg/mL (IV)"
+    ]
+  },
+  {
+    "name": "Valproic acid (Sodium valproate)",
+    "category": "Antiepileptics, Mood Stabilisers",
+    "indications": [
+      "All forms of epilepsy",
+      "Absence seizures",
+      "Myoclonic epilepsy",
+      "Bipolar disorder (mood stabilisation)",
+      "Migraine prophylaxis"
+    ],
+    "contraindications": [
+      "Hepatic impairment",
+      "Urea cycle disorders",
+      "Porphyria",
+      "Women of childbearing potential without effective contraception (teratogenic - neural tube defects, neurodevelopmental effects)",
+      "Pregnancy (unless no alternative)"
+    ],
+    "common_interactions": [
+      "Lamotrigine: valproate significantly increases lamotrigine levels (halve lamotrigine dose)",
+      "Aspirin: increased free valproate levels",
+      "Phenytoin: complex interaction with unpredictable effect on phenytoin levels",
+      "Carbapenem antibiotics: dramatically reduce valproate levels",
+      "Meropenem, imipenem: contraindicated combination"
+    ],
+    "dosage_forms": [
+      "Tablet 200 mg",
+      "Tablet 500 mg",
+      "Enteric-coated tablet 200 mg",
+      "Enteric-coated tablet 500 mg",
+      "Modified-release tablet 300 mg",
+      "Modified-release tablet 500 mg",
+      "Oral solution 200 mg/5 mL",
+      "Powder for injection 400 mg"
+    ]
+  },
+  {
+    "name": "Carbamazepine",
+    "category": "Antiepileptics, Mood Stabilisers",
+    "indications": [
+      "Epilepsy (focal and generalised tonic-clonic seizures)",
+      "Trigeminal neuralgia",
+      "Bipolar disorder",
+      "Diabetic neuropathy"
+    ],
+    "contraindications": [
+      "AV conduction abnormalities",
+      "Bone marrow depression",
+      "Acute porphyria",
+      "Concomitant MAO inhibitor use",
+      "Hypersensitivity to carbamazepine or tricyclic antidepressants",
+      "HLA-B*1502 allele carriers at higher risk of Stevens-Johnson syndrome"
+    ],
+    "common_interactions": [
+      "Many interactions via CYP3A4 induction: reduces efficacy of many drugs",
+      "Warfarin: significantly reduced anticoagulant effect",
+      "Oral contraceptives: contraceptive failure",
+      "Valproate: reduced carbamazepine levels but active metabolite may increase",
+      "Lithium: increased neurotoxicity risk"
+    ],
+    "dosage_forms": [
+      "Tablet 100 mg",
+      "Tablet 200 mg",
+      "Tablet 400 mg",
+      "Chewable tablet 100 mg",
+      "Modified-release tablet 200 mg",
+      "Modified-release tablet 400 mg",
+      "Oral suspension 100 mg/5 mL"
+    ]
+  },
+  {
+    "name": "Diazepam",
+    "category": "Antiepileptics, Anxiolytics, Muscle Relaxants (Benzodiazepines)",
+    "indications": [
+      "Acute seizures and status epilepticus",
+      "Anxiety disorders",
+      "Alcohol withdrawal",
+      "Muscle spasm",
+      "Premedication for anaesthesia",
+      "Tetanus (muscle spasm control)"
+    ],
+    "contraindications": [
+      "Respiratory depression",
+      "Acute angle-closure glaucoma",
+      "Severe hepatic impairment",
+      "Sleep apnoea",
+      "Myasthenia gravis",
+      "Hypersensitivity to benzodiazepines"
+    ],
+    "common_interactions": [
+      "CNS depressants (alcohol, opioids, antipsychotics): additive CNS and respiratory depression",
+      "Ritonavir and other CYP3A4 inhibitors: increased diazepam levels",
+      "Rifampicin: reduced diazepam efficacy",
+      "Cimetidine: increased diazepam levels",
+      "Clozapine: risk of cardiorespiratory collapse"
+    ],
+    "dosage_forms": [
+      "Tablet 2 mg",
+      "Tablet 5 mg",
+      "Tablet 10 mg",
+      "Oral solution 2 mg/5 mL",
+      "Injection 5 mg/mL (IV/IM/rectal)",
+      "Rectal solution 5 mg/2.5 mL",
+      "Rectal solution 10 mg/2.5 mL"
+    ]
+  },
+  {
+    "name": "Haloperidol",
+    "category": "Antipsychotics (Typical), Psychotropics",
+    "indications": [
+      "Schizophrenia",
+      "Acute psychosis",
+      "Mania",
+      "Tourette syndrome",
+      "Agitation in palliative care",
+      "Hyperemesis gravidarum (short-term)",
+      "Delirium"
+    ],
+    "contraindications": [
+      "Comatose states",
+      "Parkinson's disease",
+      "QT prolongation or history of ventricular arrhythmia",
+      "Hypersensitivity to haloperidol",
+      "Severe CNS depression"
+    ],
+    "common_interactions": [
+      "QT-prolonging drugs: additive QT prolongation",
+      "Lithium: neurotoxicity and increased extrapyramidal effects",
+      "Anticholinergic drugs: additive antimuscarinic effects",
+      "Rifampicin, carbamazepine: reduced haloperidol levels",
+      "CNS depressants: additive sedation",
+      "Levodopa: mutually antagonistic effects"
+    ],
+    "dosage_forms": [
+      "Tablet 0.5 mg",
+      "Tablet 1.5 mg",
+      "Tablet 5 mg",
+      "Oral solution 2 mg/mL",
+      "Injection 5 mg/mL (IM/IV)",
+      "Injection 50 mg/mL (depot, haloperidol decanoate)"
+    ]
+  },
+  {
+    "name": "Chlorpromazine",
+    "category": "Antipsychotics (Typical), Psychotropics",
+    "indications": [
+      "Schizophrenia",
+      "Psychosis",
+      "Mania",
+      "Severe anxiety and agitation",
+      "Hiccups (intractable)",
+      "Nausea and vomiting"
+    ],
+    "contraindications": [
+      "Comatose states or CNS depression",
+      "Bone marrow suppression",
+      "Phaeochromocytoma",
+      "Prolactin-dependent tumours",
+      "Hypersensitivity to phenothiazines"
+    ],
+    "common_interactions": [
+      "CNS depressants: additive sedation",
+      "Antihypertensives: exaggerated hypotensive effect",
+      "QT-prolonging drugs: additive QT prolongation",
+      "Lithium: neurotoxicity",
+      "Anticonvulsants: lowered seizure threshold"
+    ],
+    "dosage_forms": [
+      "Tablet 10 mg",
+      "Tablet 25 mg",
+      "Tablet 100 mg",
+      "Oral solution 25 mg/5 mL",
+      "Injection 25 mg/mL (IM)",
+      "Suppository 100 mg"
+    ]
+  },
+  {
+    "name": "Fluoxetine",
+    "category": "Antidepressants (SSRIs), Psychotropics",
+    "indications": [
+      "Major depressive disorder",
+      "Obsessive-compulsive disorder",
+      "Bulimia nervosa",
+      "Panic disorder",
+      "Premenstrual dysphoric disorder",
+      "Generalised anxiety disorder"
+    ],
+    "contraindications": [
+      "Concomitant MAO inhibitor use (within 14 days)",
+      "Concomitant thioridazine use",
+      "Hypersensitivity to fluoxetine",
+      "Concomitant pimozide use"
+    ],
+    "common_interactions": [
+      "MAO inhibitors: severe serotonin syndrome (contraindicated)",
+      "Tramadol, triptans: serotonin syndrome risk",
+      "Warfarin: increased bleeding risk",
+      "Tricyclic antidepressants: increased TCA levels via CYP2D6 inhibition",
+      "Phenytoin: increased phenytoin levels"
+    ],
+    "dosage_forms": [
+      "Capsule 20 mg",
+      "Capsule 40 mg",
+      "Tablet 20 mg",
+      "Oral solution 20 mg/5 mL"
+    ]
+  },
+  {
+    "name": "Amitriptyline",
+    "category": "Antidepressants (TCAs), Psychotropics",
+    "indications": [
+      "Major depressive disorder",
+      "Neuropathic pain",
+      "Migraine prophylaxis",
+      "Enuresis in children"
+    ],
+    "contraindications": [
+      "Recent myocardial infarction",
+      "Arrhythmias (especially heart block)",
+      "MAO inhibitor use within 14 days",
+      "Severe hepatic impairment",
+      "Angle-closure glaucoma",
+      "Urinary retention"
+    ],
+    "common_interactions": [
+      "MAO inhibitors: potentially fatal hyperpyrexia and CNS excitation",
+      "QT-prolonging drugs: additive QT prolongation",
+      "CNS depressants, alcohol: enhanced sedation",
+      "Sympathomimetics: risk of hypertension and arrhythmias",
+      "Anticholinergic drugs: additive antimuscarinic effects"
+    ],
+    "dosage_forms": [
+      "Tablet 10 mg",
+      "Tablet 25 mg",
+      "Tablet 50 mg",
+      "Tablet 75 mg",
+      "Oral solution 25 mg/5 mL",
+      "Injection 10 mg/mL (IM)"
+    ]
+  },
+  {
+    "name": "Salbutamol (Albuterol)",
+    "category": "Respiratory (Short-acting Beta-2 Agonists - SABA)",
+    "indications": [
+      "Acute bronchospasm in asthma",
+      "Exercise-induced bronchospasm",
+      "Chronic obstructive pulmonary disease (COPD) bronchospasm",
+      "Acute severe asthma (nebulised)",
+      "Hyperkalaemia (IV)"
+    ],
+    "contraindications": [
+      "Hypersensitivity to salbutamol",
+      "Tocolytic use in threatened abortion"
+    ],
+    "common_interactions": [
+      "Non-selective beta-blockers (propranolol): antagonise bronchodilator effect",
+      "Digoxin: hypokalaemia from salbutamol may increase digoxin toxicity",
+      "Theophylline: additive hypokalaemic effect",
+      "MAO inhibitors, tricyclic antidepressants: increased cardiovascular effects",
+      "Diuretics: additive hypokalaemia"
+    ],
+    "dosage_forms": [
+      "Inhaler (MDI) 100 micrograms/actuation",
+      "Dry powder inhaler 200 micrograms/dose",
+      "Nebuliser solution 2.5 mg/2.5 mL",
+      "Nebuliser solution 5 mg/2.5 mL",
+      "Tablet 2 mg",
+      "Tablet 4 mg",
+      "Oral solution 2 mg/5 mL",
+      "Injection 500 micrograms/mL (IV/IM/SC)"
+    ]
+  },
+  {
+    "name": "Beclometasone dipropionate",
+    "category": "Respiratory (Inhaled Corticosteroids)",
+    "indications": [
+      "Asthma prophylaxis",
+      "Allergic rhinitis (nasal formulation)",
+      "Chronic obstructive pulmonary disease (with frequent exacerbations)"
+    ],
+    "contraindications": [
+      "Active pulmonary tuberculosis (without anti-TB cover)",
+      "Hypersensitivity to beclometasone",
+      "Severe hypersensitivity to milk proteins (dry powder formulations)"
+    ],
+    "common_interactions": [
+      "Ritonavir, cobicistat: increased systemic corticosteroid exposure",
+      "Ketoconazole, itraconazole: increased plasma corticosteroid levels",
+      "Live vaccines: avoid in those receiving high-dose systemic steroids"
+    ],
+    "dosage_forms": [
+      "Inhaler (MDI) 50 micrograms/actuation",
+      "Inhaler (MDI) 100 micrograms/actuation",
+      "Inhaler (MDI) 200 micrograms/actuation",
+      "Nasal spray 50 micrograms/actuation",
+      "Nasal spray 100 micrograms/actuation"
+    ]
+  },
+  {
+    "name": "Prednisolone",
+    "category": "Corticosteroids, Anti-inflammatory",
+    "indications": [
+      "Severe asthma exacerbations",
+      "Rheumatoid arthritis",
+      "Inflammatory bowel disease",
+      "Allergic conditions",
+      "Autoimmune diseases",
+      "Adrenocortical insufficiency",
+      "Cerebral oedema",
+      "Organ transplant rejection prevention"
+    ],
+    "contraindications": [
+      "Systemic infection without adequate antimicrobial therapy",
+      "Hypersensitivity to prednisolone",
+      "Live vaccines (relative contraindication in immunosuppression)",
+      "Untreated tuberculosis"
+    ],
+    "common_interactions": [
+      "NSAIDs and aspirin: increased risk of GI ulceration and bleeding",
+      "Antidiabetics: impaired glycaemic control",
+      "Antihypertensives: reduced antihypertensive effect",
+      "Antiepileptics (phenytoin, carbamazepine): reduced corticosteroid effect",
+      "Mifepristone: reduced effect of mifepristone"
+    ],
+    "dosage_forms": [
+      "Tablet 1 mg",
+      "Tablet 5 mg",
+      "Tablet 10 mg",
+      "Tablet 25 mg",
+      "Oral solution 5 mg/5 mL",
+      "Oral solution 15 mg/5 mL"
+    ]
+  },
+  {
+    "name": "Omeprazole",
+    "category": "Gastrointestinal (Proton Pump Inhibitors)",
+    "indications": [
+      "Peptic ulcer disease (gastric and duodenal)",
+      "Helicobacter pylori eradication (combination therapy)",
+      "Gastro-oesophageal reflux disease (GERD)",
+      "Zollinger-Ellison syndrome",
+      "Prevention of NSAID-associated ulcers",
+      "Stress ulcer prophylaxis"
+    ],
+    "contraindications": [
+      "Hypersensitivity to omeprazole, substituted benzimidazoles, or PPI class",
+      "Concomitant use with rilpivirine or nelfinavir"
+    ],
+    "common_interactions": [
+      "Clopidogrel: significantly reduced antiplatelet effect (CYP2C19 competition)",
+      "Methotrexate: increased methotrexate toxicity",
+      "Atazanavir, nelfinavir: reduced antiretroviral absorption (avoid combination)",
+      "Warfarin: possible increased anticoagulant effect",
+      "Digoxin: slightly increased digoxin levels"
+    ],
+    "dosage_forms": [
+      "Capsule 10 mg",
+      "Capsule 20 mg",
+      "Capsule 40 mg",
+      "Tablet 20 mg",
+      "Tablet 40 mg",
+      "Powder for injection 40 mg",
+      "Oral suspension 10 mg/mL"
+    ]
+  },
+  {
+    "name": "Oral rehydration salts (ORS)",
+    "category": "Gastrointestinal, Fluids and Electrolytes",
+    "indications": [
+      "Diarrhoea-associated dehydration in children and adults",
+      "Fluid and electrolyte replacement in gastroenteritis",
+      "Cholera",
+      "Heat exhaustion"
+    ],
+    "contraindications": [
+      "Intractable vomiting (IV therapy preferred)",
+      "Unconsciousness or inability to drink",
+      "Paralytic ileus",
+      "Glucose-galactose malabsorption"
+    ],
+    "common_interactions": [
+      "No clinically significant drug interactions known",
+      "Should be given separately from other oral medications"
+    ],
+    "dosage_forms": [
+      "Powder for oral solution (sachet): glucose 13.5 g, sodium chloride 2.6 g, trisodium citrate 2.9 g, potassium chloride 1.5 g per litre when dissolved"
+    ]
+  },
+  {
+    "name": "Zinc sulfate",
+    "category": "Vitamins and Minerals, Gastrointestinal",
+    "indications": [
+      "Zinc deficiency",
+      "Adjunct treatment of diarrhoea in children under 5",
+      "Prevention of diarrhoea recurrence",
+      "Acrodermatitis enteropathica",
+      "Wilson disease (maintenance)"
+    ],
+    "contraindications": [
+      "Hypersensitivity to zinc salts",
+      "High doses: copper deficiency"
+    ],
+    "common_interactions": [
+      "Tetracyclines: mutual absorption reduction (separate by 2-3 hours)",
+      "Fluoroquinolones: reduced antibiotic absorption (separate by 2 hours)",
+      "Iron supplements: mutual absorption interference",
+      "Penicillamine: reduced zinc absorption"
+    ],
+    "dosage_forms": [
+      "Tablet 20 mg (elemental zinc)",
+      "Dispersible tablet 20 mg",
+      "Dispersible tablet 10 mg",
+      "Oral solution 10 mg/5 mL"
+    ]
+  },
+  {
+    "name": "Folic acid",
+    "category": "Vitamins and Minerals, Haematinics",
+    "indications": [
+      "Folate-deficiency megaloblastic anaemia",
+      "Prevention of neural tube defects (periconceptional)",
+      "Prophylaxis in haemolytic anaemia, pregnancy, dialysis",
+      "Methotrexate toxicity prevention"
+    ],
+    "contraindications": [
+      "Pernicious anaemia (must not be used alone - can mask B12 deficiency)",
+      "Undiagnosed megaloblastic anaemia (until B12 status determined)"
+    ],
+    "common_interactions": [
+      "Methotrexate: folate may reduce methotrexate efficacy (use leucovorin for rescue)",
+      "Anticonvulsants (phenytoin, carbamazepine): reduced folate levels; high-dose folate may reduce anticonvulsant levels",
+      "Sulfasalazine, pyrimethamine: folate antagonism"
+    ],
+    "dosage_forms": [
+      "Tablet 1 mg",
+      "Tablet 5 mg",
+      "Injection 15 mg/mL (IM/SC/IV)",
+      "Oral solution 1 mg/mL"
+    ]
+  },
+  {
+    "name": "Ferrous sulfate",
+    "category": "Vitamins and Minerals, Haematinics",
+    "indications": [
+      "Iron-deficiency anaemia treatment",
+      "Iron-deficiency anaemia prophylaxis (pregnancy, infants)",
+      "Anaemia of chronic disease with concurrent iron deficiency"
+    ],
+    "contraindications": [
+      "Haemochromatosis and other iron storage disorders",
+      "Haemolytic anaemia without iron deficiency",
+      "Repeated blood transfusions",
+      "Hypersensitivity to iron"
+    ],
+    "common_interactions": [
+      "Tetracyclines: mutual chelation reducing absorption of both (separate by 2-3 hours)",
+      "Fluoroquinolones: reduced antibiotic absorption",
+      "Levodopa: reduced levodopa absorption",
+      "Antacids: reduced iron absorption",
+      "Penicillamine: reduced absorption of both drugs"
+    ],
+    "dosage_forms": [
+      "Tablet 200 mg (60 mg elemental iron)",
+      "Tablet 325 mg",
+      "Oral solution 150 mg/5 mL (30 mg elemental iron)",
+      "Drops 125 mg/mL (paediatric)"
+    ]
+  },
+  {
+    "name": "Vitamin A (Retinol)",
+    "category": "Vitamins and Minerals",
+    "indications": [
+      "Vitamin A deficiency",
+      "Xerophthalmia and night blindness",
+      "Prophylaxis in high-risk children (measles, malnutrition, HIV)",
+      "Measles (reduces severity and mortality in deficient children)"
+    ],
+    "contraindications": [
+      "Hypervitaminosis A",
+      "Pregnancy (high doses > 10,000 IU/day are teratogenic)",
+      "Hypersensitivity to vitamin A"
+    ],
+    "common_interactions": [
+      "Isotretinoin and other retinoids: additive toxicity",
+      "Orlistat: reduced vitamin A absorption",
+      "Mineral oil: reduced fat-soluble vitamin absorption",
+      "Cholestyramine: reduced absorption of fat-soluble vitamins"
+    ],
+    "dosage_forms": [
+      "Capsule 10,000 IU",
+      "Capsule 25,000 IU",
+      "Capsule 50,000 IU",
+      "Capsule 200,000 IU",
+      "Oral oil solution 100,000 IU/mL",
+      "Injection 100,000 IU/mL (IM)"
+    ]
+  },
+  {
+    "name": "Furosemide (Frusemide)",
+    "category": "Diuretics (Loop diuretics)",
+    "indications": [
+      "Oedema associated with heart failure, cirrhosis, renal disease",
+      "Acute pulmonary oedema",
+      "Hypertension",
+      "Hypercalcaemia",
+      "Oliguric renal failure"
+    ],
+    "contraindications": [
+      "Anuria",
+      "Severe hypokalaemia or hyponatraemia",
+      "Comatose states with hepatic cirrhosis",
+      "Hypersensitivity to furosemide or sulfonamides",
+      "Addison disease"
+    ],
+    "common_interactions": [
+      "Lithium: markedly increased lithium levels and toxicity",
+      "Digoxin: hypokalaemia enhances digoxin toxicity",
+      "NSAIDs: reduced diuretic effect and risk of renal impairment",
+      "Aminoglycosides: additive ototoxicity and nephrotoxicity",
+      "ACE inhibitors: first-dose hypotension"
+    ],
+    "dosage_forms": [
+      "Tablet 20 mg",
+      "Tablet 40 mg",
+      "Tablet 80 mg",
+      "Oral solution 10 mg/mL",
+      "Injection 10 mg/mL (IV/IM)"
+    ]
+  },
+  {
+    "name": "Spironolactone",
+    "category": "Diuretics (Potassium-sparing), Aldosterone Antagonists",
+    "indications": [
+      "Heart failure (to reduce mortality)",
+      "Oedema in cirrhosis and nephrotic syndrome",
+      "Primary hyperaldosteronism",
+      "Hypertension (adjunct)",
+      "Resistant hypertension",
+      "Ascites"
+    ],
+    "contraindications": [
+      "Hyperkalaemia",
+      "Addison disease",
+      "Anuria",
+      "Acute renal impairment",
+      "Concomitant eplerenone use",
+      "Hypersensitivity to spironolactone"
+    ],
+    "common_interactions": [
+      "ACE inhibitors, ARBs: significant risk of hyperkalaemia",
+      "Potassium supplements: hyperkalaemia risk",
+      "NSAIDs: reduced diuretic effect",
+      "Digoxin: increased digoxin levels",
+      "Lithium: reduced lithium excretion"
+    ],
+    "dosage_forms": [
+      "Tablet 25 mg",
+      "Tablet 50 mg",
+      "Tablet 100 mg",
+      "Oral suspension 5 mg/mL",
+      "Oral suspension 25 mg/5 mL"
+    ]
+  },
+  {
+    "name": "Digoxin",
+    "category": "Cardiac glycosides, Antiarrhythmics",
+    "indications": [
+      "Heart failure with reduced ejection fraction",
+      "Atrial fibrillation (rate control)",
+      "Atrial flutter (rate control)",
+      "Supraventricular tachycardias"
+    ],
+    "contraindications": [
+      "Ventricular fibrillation",
+      "Hypertrophic obstructive cardiomyopathy",
+      "Wolff-Parkinson-White syndrome",
+      "Second or third degree AV block",
+      "Hypersensitivity to digoxin"
+    ],
+    "common_interactions": [
+      "Amiodarone: substantially increased digoxin levels (halve digoxin dose)",
+      "Quinidine, verapamil, diltiazem: increased digoxin levels",
+      "Diuretics causing hypokalaemia: increased digoxin toxicity",
+      "Clarithromycin, erythromycin: increased digoxin absorption",
+      "Antacids, cholestyramine: reduced digoxin absorption"
+    ],
+    "dosage_forms": [
+      "Tablet 62.5 micrograms",
+      "Tablet 125 micrograms",
+      "Tablet 250 micrograms",
+      "Oral solution 50 micrograms/mL",
+      "Injection 250 micrograms/mL (IV)"
+    ]
+  },
+  {
+    "name": "Atorvastatin",
+    "category": "Lipid-lowering agents (Statins)",
+    "indications": [
+      "Hypercholesterolaemia",
+      "Mixed dyslipidaemia",
+      "Prevention of cardiovascular events in high-risk patients",
+      "Familial hypercholesterolaemia"
+    ],
+    "contraindications": [
+      "Active liver disease or unexplained persistent elevated serum transaminases",
+      "Pregnancy",
+      "Breastfeeding",
+      "Hypersensitivity to atorvastatin"
+    ],
+    "common_interactions": [
+      "Ciclosporin: markedly increased atorvastatin levels (increased myopathy risk)",
+      "Clarithromycin, itraconazole: increased atorvastatin levels",
+      "Gemfibrozil: increased myopathy risk",
+      "Amiodarone: increased myopathy risk",
+      "Fusidic acid: severe rhabdomyolysis risk (avoid combination)"
+    ],
+    "dosage_forms": [
+      "Tablet 10 mg",
+      "Tablet 20 mg",
+      "Tablet 40 mg",
+      "Tablet 80 mg"
+    ]
+  },
+  {
+    "name": "Oxytocin",
+    "category": "Uterotonic agents, Hormones",
+    "indications": [
+      "Induction of labour",
+      "Augmentation of labour",
+      "Prevention and treatment of postpartum haemorrhage",
+      "Management of incomplete or inevitable miscarriage",
+      "Uterine atony"
+    ],
+    "contraindications": [
+      "Hypertonic or traumatic uterine contractions",
+      "Placenta praevia or vasa praevia",
+      "Transverse lie",
+      "Cord presentation",
+      "Mechanical obstruction to delivery"
+    ],
+    "common_interactions": [
+      "Prostaglandins: additive uterotonic effect (risk of uterine hyperstimulation)",
+      "Sympathomimetics (ephedrine, adrenaline): cardiovascular instability",
+      "Inhalational anaesthetics: reduced oxytocin effect and hypotension",
+      "Dinoprostone: additive and excessive uterine stimulation"
+    ],
+    "dosage_forms": [
+      "Injection 5 IU/mL (IV/IM)",
+      "Injection 10 IU/mL (IV/IM)"
+    ]
+  },
+  {
+    "name": "Misoprostol",
+    "category": "Uterotonic agents, Gastrointestinal (Prostaglandin E1 analogue)",
+    "indications": [
+      "Prevention of postpartum haemorrhage",
+      "Medical management of miscarriage and incomplete abortion",
+      "Cervical ripening for induction of labour",
+      "Medical termination of pregnancy (with mifepristone)",
+      "Prevention of NSAID-induced gastric ulcers"
+    ],
+    "contraindications": [
+      "Hypersensitivity to prostaglandins",
+      "Previous uterine scar with current term pregnancy (relative - risk of rupture)",
+      "Active thromboembolic disease",
+      "Multiple previous caesarean sections"
+    ],
+    "common_interactions": [
+      "Oxytocin: additive uterotonic effect (separate by at least 6 hours at term)",
+      "Antacids (magnesium-containing): increased misoprostol exposure",
+      "Mifepristone: sequential use for medical abortion (synergistic)"
+    ],
+    "dosage_forms": [
+      "Tablet 200 micrograms",
+      "Vaginal/sublingual tablet 25 micrograms",
+      "Vaginal/sublingual tablet 200 micrograms"
+    ]
+  },
+  {
+    "name": "Magnesium sulfate",
+    "category": "Obstetric, Antiepileptic, Electrolyte supplement",
+    "indications": [
+      "Prevention and treatment of eclamptic seizures",
+      "Severe pre-eclampsia",
+      "Hypomagnesaemia",
+      "Torsade de pointes arrhythmia",
+      "Severe acute asthma (IV adjunct)",
+      "Preterm labour (neuroprotection and tocolysis)"
+    ],
+    "contraindications": [
+      "Myasthenia gravis",
+      "Severe renal impairment",
+      "Heart block",
+      "Bradycardia"
+    ],
+    "common_interactions": [
+      "Calcium channel blockers (nifedipine): enhanced hypotensive and neuromuscular blocking effect",
+      "Non-depolarising muscle relaxants: enhanced and prolonged neuromuscular blockade",
+      "Digoxin: increased digoxin toxicity with hypermagnesaemia",
+      "Aminoglycosides: additive neuromuscular blockade"
+    ],
+    "dosage_forms": [
+      "Injection 500 mg/mL (50% solution, IM)",
+      "Injection 500 mg/mL (50% diluted for IV)",
+      "Injection 200 mg/mL (20% solution, IV)"
+    ]
+  },
+  {
+    "name": "Gentamicin",
+    "category": "Antibiotics (Aminoglycosides)",
+    "indications": [
+      "Serious Gram-negative infections",
+      "Septicaemia",
+      "Neonatal sepsis",
+      "Endocarditis (in combination)",
+      "Urinary tract infections (complicated)",
+      "Pneumonia in hospitalised patients"
+    ],
+    "contraindications": [
+      "Hypersensitivity to aminoglycosides",
+      "Myasthenia gravis",
+      "Established renal impairment (requires dose adjustment and monitoring)",
+      "Auditory or vestibular impairment"
+    ],
+    "common_interactions": [
+      "Loop diuretics (furosemide): additive ototoxicity and nephrotoxicity",
+      "Non-depolarising muscle relaxants: enhanced neuromuscular blockade",
+      "Amphotericin B, ciclosporin: additive nephrotoxicity",
+      "Vancomycin: additive nephrotoxicity",
+      "Penicillins: physically incompatible (do not mix in same syringe)"
+    ],
+    "dosage_forms": [
+      "Injection 10 mg/mL (IV/IM)",
+      "Injection 40 mg/mL (IV/IM)",
+      "Eye drops 0.3%",
+      "Eye ointment 0.3%"
+    ]
+  },
+  {
+    "name": "Ceftriaxone",
+    "category": "Antibiotics (Third-generation Cephalosporins)",
+    "indications": [
+      "Community-acquired pneumonia (severe)",
+      "Bacterial meningitis",
+      "Gonorrhoea",
+      "Typhoid fever",
+      "Septicaemia",
+      "Intra-abdominal infections",
+      "Bone and joint infections",
+      "Lyme disease (late stage)"
+    ],
+    "contraindications": [
+      "Hypersensitivity to cephalosporins",
+      "Cross-reactivity with penicillin allergy (use with caution)",
+      "Neonates (jaundiced, premature, with hyperbilirubinaemia) - do not administer with calcium-containing IV solutions",
+      "Premature neonates up to 41 weeks postconceptional age"
+    ],
+    "common_interactions": [
+      "Warfarin: enhanced anticoagulant effect",
+      "Aminoglycosides: additive nephrotoxicity (avoid mixing in same solution)",
+      "Probenecid: increased ceftriaxone levels",
+      "Calcium-containing IV solutions: precipitation (contraindicated in neonates)",
+      "Oral anticoagulants: increased anticoagulant effect"
+    ],
+    "dosage_forms": [
+      "Powder for injection 250 mg (IM/IV)",
+      "Powder for injection 500 mg (IM/IV)",
+      "Powder for injection 1 g (IM/IV)",
+      "Powder for injection 2 g (IV)"
+    ]
+  },
+  {
+    "name": "Benzathine benzylpenicillin",
+    "category": "Antibiotics (Long-acting Penicillins)",
+    "indications": [
+      "Streptococcal pharyngitis and tonsillitis",
+      "Secondary prevention of rheumatic fever",
+      "Syphilis (primary, secondary, latent)",
+      "Congenital syphilis",
+      "Yaws, pinta, bejel"
+    ],
+    "contraindications": [
+      "Hypersensitivity to penicillins",
+      "Intravenous or intravascular administration (must be IM only)",
+      "History of severe anaphylaxis to beta-lactams"
+    ],
+    "common_interactions": [
+      "Probenecid: increased benzylpenicillin levels",
+      "Warfarin: enhanced anticoagulant effect",
+      "Tetracyclines: may reduce bactericidal effect",
+      "Oral contraceptives: possible reduced efficacy"
+    ],
+    "dosage_forms": [
+      "Powder for injection 900 mg (1.2 million IU) (IM only)",
+      "Powder for injection 1.44 g (2.4 million IU) (IM only)"
+    ]
+  },
+  {
+    "name": "Fluconazole",
+    "category": "Antifungals (Triazoles)",
+    "indications": [
+      "Oropharyngeal and oesophageal candidiasis",
+      "Vaginal candidiasis",
+      "Systemic candidiasis",
+      "Cryptococcal meningitis",
+      "Tinea infections",
+      "Prophylaxis in immunocompromised patients"
+    ],
+    "contraindications": [
+      "Hypersensitivity to fluconazole or azole antifungals",
+      "Concomitant use with terfenadine, astemizole, cisapride, pimozide, quinidine (QT prolongation risk)"
+    ],
+    "common_interactions": [
+      "Warfarin: substantially increased anticoagulant effect",
+      "Phenytoin: significantly increased phenytoin levels",
+      "Sulfonylureas: enhanced hypoglycaemic effect",
+      "Ciclosporin, tacrolimus: increased immunosuppressant levels",
+      "Simvastatin, atorvastatin: increased statin levels and myopathy risk"
+    ],
+    "dosage_forms": [
+      "Capsule 50 mg",
+      "Capsule 150 mg",
+      "Capsule 200 mg",
+      "Oral suspension 50 mg/5 mL",
+      "Oral suspension 200 mg/5 mL",
+      "Injection 2 mg/mL (IV infusion)"
+    ]
+  },
+  {
+    "name": "Aciclovir (Acyclovir)",
+    "category": "Antivirals",
+    "indications": [
+      "Herpes simplex virus infections (orolabial and genital)",
+      "Herpes zoster (shingles)",
+      "Varicella (chickenpox) in immunocompromised",
+      "Herpes simplex encephalitis",
+      "Herpes simplex in neonates",
+      "Prophylaxis in immunocompromised patients"
+    ],
+    "contraindications": [
+      "Hypersensitivity to aciclovir or valaciclovir",
+      "Severe renal impairment (requires dose adjustment)"
+    ],
+    "common_interactions": [
+      "Probenecid: reduced renal clearance increasing aciclovir levels",
+      "Mycophenolate: increased levels of both drugs",
+      "Ciclosporin, tacrolimus: additive nephrotoxicity",
+      "Cimetidine: reduced renal tubular secretion of aciclovir"
+    ],
+    "dosage_forms": [
+      "Tablet 200 mg",
+      "Tablet 400 mg",
+      "Tablet 800 mg",
+      "Oral suspension 200 mg/5 mL",
+      "Powder for injection 250 mg (IV infusion)",
+      "Cream 5% (topical)"
+    ]
+  },
+  {
+    "name": "Praziquantel",
+    "category": "Antihelminthics, Antiprotozoals",
+    "indications": [
+      "Schistosomiasis (bilharzia)",
+      "Liver fluke infections (Clonorchis, Opisthorchis)",
+      "Neurocysticercosis (in combination)",
+      "Tapeworm infections (Taenia species)",
+      "Diphyllobothrium infections"
+    ],
+    "contraindications": [
+      "Ocular cysticercosis (risk of severe inflammatory reaction)",
+      "Hypersensitivity to praziquantel",
+      "Pregnancy (first trimester, relative)"
+    ],
+    "common_interactions": [
+      "Dexamethasone, other corticosteroids: significantly reduced praziquantel levels",
+      "Rifampicin, carbamazepine, phenytoin: substantially reduced praziquantel levels",
+      "Cimetidine: increased praziquantel levels",
+      "Chloroquine: reduced praziquantel levels"
+    ],
+    "dosage_forms": [
+      "Tablet 150 mg",
+      "Tablet 600 mg"
+    ]
+  },
+  {
+    "name": "Albendazole",
+    "category": "Antihelminthics",
+    "indications": [
+      "Soil-transmitted helminths (roundworm, whipworm, hookworm)",
+      "Giardiasis",
+      "Neurocysticercosis",
+      "Hydatid disease",
+      "Strongyloidiasis",
+      "Trichinosis"
+    ],
+    "contraindications": [
+      "Pregnancy (especially first trimester - teratogenic in animals)",
+      "Hypersensitivity to albendazole or benzimidazoles",
+      "Ocular neurocysticercosis (relative contraindication)"
+    ],
+    "common_interactions": [
+      "Dexamethasone: increased albendazole sulfoxide levels",
+      "Cimetidine: increased albendazole levels",
+      "Praziquantel: increased albendazole levels",
+      "Carbamazepine, phenytoin, rifampicin: reduced albendazole efficacy"
+    ],
+    "dosage_forms": [
+      "Tablet 200 mg",
+      "Tablet 400 mg",
+      "Chewable tablet 400 mg",
+      "Oral suspension 100 mg/5 mL",
+      "Oral suspension 200 mg/5 mL"
+    ]
+  },
+  {
+    "name": "Ivermectin",
+    "category": "Antihelminthics, Antiparasitic",
+    "indications": [
+      "Onchocerciasis (river blindness)",
+      "Lymphatic filariasis",
+      "Strongyloidiasis",
+      "Scabies",
+      "Pediculosis",
+      "Intestinal strongyloidiasis"
+    ],
+    "contraindications": [
+      "Hypersensitivity to ivermectin",
+      "Pregnancy (relative - limited data)",
+      "Breastfeeding (neonates under 1 week)",
+      "Loiasis co-infection (risk of encephalopathy at high Loa loa microfilaraemia)"
+    ],
+    "common_interactions": [
+      "Warfarin: increased anticoagulant effect reported",
+      "CNS depressants: possible increased CNS effects",
+      "P-glycoprotein inhibitors: increased ivermectin CNS penetration"
+    ],
+    "dosage_forms": [
+      "Tablet 3 mg",
+      "Tablet 6 mg",
+      "Oral solution 10 mg/mL"
+    ]
+  },
+  {
+    "name": "Sulfamethoxazole + Trimethoprim (Co-trimoxazole)",
+    "category": "Antibiotics (Sulfonamide/Dihydrofolate reductase inhibitor combination)",
+    "indications": [
+      "Pneumocystis jirovecii pneumonia (PCP) treatment and prophylaxis",
+      "Toxoplasmosis prophylaxis in HIV",
+      "Urinary tract infections",
+      "Shigellosis",
+      "Nocardiosis",
+      "Brucellosis (combination)"
+    ],
+    "contraindications": [
+      "Hypersensitivity to sulfonamides or trimethoprim",
+      "Severe renal or hepatic impairment",
+      "Folate deficiency megaloblastic anaemia",
+      "Pregnancy at term (neonatal haemolysis and kernicterus risk)",
+      "Neonates under 6 weeks (except for PCP treatment)"
+    ],
+    "common_interactions": [
+      "Warfarin: markedly enhanced anticoagulant effect",
+      "Phenytoin: increased phenytoin levels and toxicity",
+      "Methotrexate: enhanced antifolate toxicity",
+      "ACE inhibitors, potassium-sparing diuretics: hyperkalaemia",
+      "Dapsone: increased methaemoglobinaemia risk"
+    ],
+    "dosage_forms": [
+      "Tablet 80 mg trimethoprim + 400 mg sulfamethoxazole (standard)",
+      "Tablet 160 mg trimethoprim + 800 mg sulfamethoxazole (double strength)",
+      "Oral suspension 40 mg trimethoprim + 200 mg sulfamethoxazole per 5 mL",
+      "Injection 16 mg trimethoprim + 80 mg sulfamethoxazole per mL"
+    ]
+  },
+  {
+    "name": "Rifampicin (Rifampin)",
+    "category": "Antibiotics (Rifamycins), Antituberculosis",
+    "indications": [
+      "Tuberculosis (first-line, combination therapy)",
+      "Leprosy (multidrug regimen)",
+      "Prophylaxis of meningococcal disease and Haemophilus influenzae type b",
+      "Brucellosis (combination)"
+    ],
+    "contraindications": [
+      "Hypersensitivity to rifamycins",
+      "Jaundice",
+      "Concomitant saquinavir-ritonavir",
+      "Severe hepatic impairment"
+    ],
+    "common_interactions": [
+      "Massive CYP enzyme inducer - many clinically significant interactions:",
+      "Warfarin: markedly reduced anticoagulant effect",
+      "Oral contraceptives: contraceptive failure",
+      "Antiretrovirals: significantly reduced levels of most antiretrovirals",
+      "Antifungals: reduced azole levels",
+      "Corticosteroids: reduced efficacy",
+      "Ciclosporin, tacrolimus: transplant rejection risk"
+    ],
+    "dosage_forms": [
+      "Capsule 150 mg",
+      "Capsule 300 mg",
+      "Tablet 150 mg",
+      "Tablet 300 mg",
+      "Oral suspension 20 mg/mL",
+      "Powder for injection 300 mg",
+      "Powder for injection 600 mg"
+    ]
+  },
+  {
+    "name": "Isoniazid",
+    "category": "Antituberculosis",
+    "indications": [
+      "Tuberculosis treatment (always in combination)",
+      "Latent tuberculosis infection (preventive therapy)",
+      "Post-exposure TB prophylaxis in high-risk individuals"
+    ],
+    "contraindications": [
+      "Hypersensitivity to isoniazid",
+      "Drug-induced hepatitis",
+      "Acute liver disease",
+      "History of isoniazid-associated severe adverse reactions"
+    ],
+    "common_interactions": [
+      "Phenytoin: significantly increased phenytoin levels (toxicity)",
+      "Carbamazepine: increased carbamazepine toxicity",
+      "Alcohol: increased hepatotoxicity",
+      "Antacids (aluminium-containing): reduced isoniazid absorption",
+      "Paracetamol: increased hepatotoxicity",
+      "Tyramine-rich foods (cheese, wine): possible mild tyramine interaction"
+    ],
+    "dosage_forms": [
+      "Tablet 100 mg",
+      "Tablet 300 mg",
+      "Oral solution 50 mg/5 mL",
+      "Injection 25 mg/mL (IV/IM)"
+    ]
+  },
+  {
+    "name": "Ethambutol",
+    "category": "Antituberculosis",
+    "indications": [
+      "Tuberculosis (combination therapy)",
+      "Atypical mycobacterial infections (MAC)"
+    ],
+    "contraindications": [
+      "Pre-existing optic neuritis",
+      "Hypersensitivity to ethambutol",
+      "Children too young for visual acuity testing (relative - risk of optic neuritis monitoring)"
+    ],
+    "common_interactions": [
+      "Antacids (aluminium-containing): reduced ethambutol absorption",
+      "Other drugs causing optic neuropathy: additive visual toxicity risk"
+    ],
+    "dosage_forms": [
+      "Tablet 100 mg",
+      "Tablet 400 mg",
+      "Oral solution 25 mg/mL"
+    ]
+  },
+  {
+    "name": "Pyrazinamide",
+    "category": "Antituberculosis",
+    "indications": [
+      "Tuberculosis (intensive phase, combination therapy)"
+    ],
+    "contraindications": [
+      "Hypersensitivity to pyrazinamide",
+      "Severe hepatic impairment",
+      "Acute gout",
+      "Pregnancy (use with caution)"
+    ],
+    "common_interactions": [
+      "Allopurinol: reduced uricosuria effect",
+      "Ciclosporin: may reduce ciclosporin levels",
+      "Other hepatotoxic drugs: increased hepatotoxicity risk"
+    ],
+    "dosage_forms": [
+      "Tablet 400 mg",
+      "Tablet 500 mg"
+    ]
+  },
+  {
+    "name": "Levothyroxine",
+    "category": "Hormones, Thyroid agents",
+    "indications": [
+      "Hypothyroidism (primary, secondary)",
+      "Myxoedema",
+      "Thyroid cancer (suppression therapy)",
+      "Goitre",
+      "Hashimoto's thyroiditis"
+    ],
+    "contraindications": [
+      "Thyrotoxicosis (untreated)",
+      "Acute myocardial infarction (relative)",
+      "Uncorrected adrenal insufficiency"
+    ],
+    "common_interactions": [
+      "Antacids, calcium, iron: reduced levothyroxine absorption (separate by 2-4 hours)",
+      "Warfarin: enhanced anticoagulant effect",
+      "Antiepileptics (carbamazepine, phenytoin): increased levothyroxine metabolism",
+      "Proton pump inhibitors: reduced levothyroxine absorption",
+      "Soy, high-fibre foods: reduced absorption"
+    ],
+    "dosage_forms": [
+      "Tablet 25 micrograms",
+      "Tablet 50 micrograms",
+      "Tablet 100 micrograms",
+      "Oral solution 25 micrograms/5 mL",
+      "Powder for injection 100 micrograms (IV)"
+    ]
+  },
+  {
+    "name": "Hydrocortisone",
+    "category": "Corticosteroids",
+    "indications": [
+      "Adrenocortical insufficiency (Addison disease)",
+      "Congenital adrenal hyperplasia",
+      "Anaphylaxis (adjunct)",
+      "Severe asthma (IV)",
+      "Inflammatory and allergic conditions",
+      "Shock (septic, adrenal crisis)"
+    ],
+    "contraindications": [
+      "Systemic fungal infections (without antifungal cover)",
+      "Hypersensitivity to hydrocortisone",
+      "Live vaccines in immunosuppressed patients"
+    ],
+    "common_interactions": [
+      "NSAIDs and aspirin: increased GI ulceration risk",
+      "Antidiabetics: impaired glycaemic control",
+      "CYP3A4 inducers (rifampicin, carbamazepine): reduced corticosteroid effect",
+      "Mifepristone: reduced mifepristone effect for up to 3-4 days",
+      "Anticoagulants: altered anticoagulant effect"
+    ],
+    "dosage_forms": [
+      "Tablet 10 mg",
+      "Tablet 20 mg",
+      "Injection 100 mg/2 mL (IV/IM)",
+      "Cream 1% (topical)",
+      "Ointment 1% (topical)"
+    ]
+  },
+  {
+    "name": "Adrenaline (Epinephrine)",
+    "category": "Emergency medications, Vasopressors, Sympathomimetics",
+    "indications": [
+      "Anaphylaxis (first-line treatment)",
+      "Cardiac arrest (ventricular fibrillation, asystole)",
+      "Severe anaphylactic shock",
+      "Severe croup (nebulised)",
+      "Local anaesthesia adjunct (vasoconstriction)"
+    ],
+    "contraindications": [
+      "No absolute contraindication in life-threatening emergencies",
+      "Closed-angle glaucoma (eye drops)",
+      "Severe hypertension (relative)",
+      "Severe coronary artery disease (relative)",
+      "Hypertrophic cardiomyopathy (relative)"
+    ],
+    "common_interactions": [
+      "Non-selective beta-blockers: paradoxical severe hypertension with bradycardia",
+      "Tricyclic antidepressants, MAO inhibitors: enhanced pressor effect",
+      "Volatile anaesthetics (halothane): sensitise myocardium - arrhythmia risk",
+      "Cocaine, ergot alkaloids: potentiated vasoconstriction",
+      "Antidiabetics: glycaemic disruption (hyperglycaemia)"
+    ],
+    "dosage_forms": [
+      "Injection 0.1 mg/mL (1:10,000) (IV/intracardiac)",
+      "Injection 1 mg/mL (1:1,000) (IM/SC)",
+      "Prefilled autoinjector 0.15 mg (EpiPen Jr)",
+      "Prefilled autoinjector 0.3 mg (EpiPen)",
+      "Nebuliser solution 1 mg/mL (for croup)"
+    ]
+  },
+  {
+    "name": "Atropine",
+    "category": "Emergency medications, Anticholinergics",
+    "indications": [
+      "Symptomatic bradycardia",
+      "Organophosphate and carbamate poisoning",
+      "Preanesthetic medication (antisialogogue)",
+      "Antidote for cholinergic toxicity",
+      "Iritis and cycloplegia (ophthalmic)"
+    ],
+    "contraindications": [
+      "Angle-closure glaucoma",
+      "Paralytic ileus",
+      "Urinary retention",
+      "Myasthenia gravis",
+      "Thyrotoxicosis"
+    ],
+    "common_interactions": [
+      "Anticholinergic drugs: additive antimuscarinic effects",
+      "Phenothiazines: enhanced anticholinergic effects",
+      "Tricyclic antidepressants: additive antimuscarinic adverse effects",
+      "Metoclopramide: antagonism of GI motility effects",
+      "Quinidine: additive anticholinergic effect"
+    ],
+    "dosage_forms": [
+      "Injection 0.1 mg/mL (IV/IM/SC)",
+      "Injection 0.25 mg/mL",
+      "Injection 0.5 mg/mL",
+      "Injection 1 mg/mL",
+      "Eye drops 0.5%",
+      "Eye drops 1%",
+      "Eye ointment 1%"
+    ]
+  },
+  {
+    "name": "Lidocaine (Lignocaine)",
+    "category": "Local Anaesthetics, Antiarrhythmics",
+    "indications": [
+      "Local and regional anaesthesia",
+      "Topical anaesthesia",
+      "Ventricular arrhythmias (particularly post-myocardial infarction)",
+      "Acute ventricular tachycardia"
+    ],
+    "contraindications": [
+      "Hypersensitivity to amide-type local anaesthetics",
+      "Second or third degree AV block (IV antiarrhythmic use)",
+      "Adams-Stokes syndrome",
+      "Severe sinoatrial block",
+      "Congenital or acquired QT prolongation"
+    ],
+    "common_interactions": [
+      "Beta-blockers (propranolol): increased lidocaine levels and cardiac depression",
+      "Cimetidine: increased lidocaine levels",
+      "Other antiarrhythmics: additive cardiac depression",
+      "Phenytoin: additive cardiac depressant effects",
+      "Succinylcholine: prolonged neuromuscular blockade"
+    ],
+    "dosage_forms": [
+      "Injection 10 mg/mL (1%) (local anaesthesia)",
+      "Injection 20 mg/mL (2%) (local anaesthesia)",
+      "Injection with adrenaline 20 mg/mL + 12.5 micrograms/mL",
+      "Injection 10 mg/mL (IV for arrhythmia)",
+      "Gel 2% (topical/urethral)",
+      "Spray 10% (topical)"
+    ]
+  },
+  {
+    "name": "Ketamine",
+    "category": "Anaesthetics (Dissociative)",
+    "indications": [
+      "Induction and maintenance of anaesthesia",
+      "Procedural sedation",
+      "Analgesia for short procedures",
+      "Burn dressing changes",
+      "Emergency anaesthesia in resource-limited settings",
+      "Bronchospasm management under anaesthesia"
+    ],
+    "contraindications": [
+      "Hypertensive states or conditions where hypertension would be hazardous",
+      "Ischaemic heart disease",
+      "History of stroke",
+      "Psychosis or schizophrenia",
+      "Hypersensitivity to ketamine",
+      "Raised intracranial pressure (relative)"
+    ],
+    "common_interactions": [
+      "CNS depressants (benzodiazepines, opioids): additive sedation and respiratory depression",
+      "Halothane: enhanced halothane cardiac depression",
+      "Thyroid hormones: risk of hypertension and tachycardia",
+      "Neuromuscular blocking agents: altered effect",
+      "Xanthines (theophylline, caffeine): lower seizure threshold"
+    ],
+    "dosage_forms": [
+      "Injection 10 mg/mL (IV/IM)",
+      "Injection 50 mg/mL (IV/IM)",
+      "Injection 100 mg/mL (IV/IM)"
+    ]
+  },
+  {
+    "name": "Halothane",
+    "category": "Anaesthetics (Inhalational)",
+    "indications": [
+      "Induction and maintenance of general anaesthesia",
+      "Used where other inhalational agents unavailable"
+    ],
+    "contraindications": [
+      "History of halothane-associated jaundice or unexplained pyrexia",
+      "Family history of malignant hyperthermia",
+      "Phaeochromocytoma",
+      "Repeat exposure within 3 months"
+    ],
+    "common_interactions": [
+      "Adrenaline: ventricular arrhythmias (limit adrenaline dose)",
+      "Suxamethonium: malignant hyperthermia trigger in susceptible individuals",
+      "Beta-blockers: enhanced cardiac depression",
+      "Aminoglycosides: enhanced neuromuscular blockade",
+      "Sympathomimetics: increased arrhythmia risk"
+    ],
+    "dosage_forms": [
+      "Inhalation vapour (liquid for vaporiser)"
+    ]
+  },
+  {
+    "name": "Naloxone",
+    "category": "Opioid Antagonists, Emergency Medicines",
+    "indications": [
+      "Opioid overdose reversal (respiratory depression, coma)",
+      "Reversal of opioid-induced respiratory depression post-surgery",
+      "Neonatal opioid-induced respiratory depression",
+      "Diagnosis of opioid dependence"
+    ],
+    "contraindications": [
+      "Hypersensitivity to naloxone"
+    ],
+    "common_interactions": [
+      "Opioid analgesics: reversal of analgesic effect (may precipitate acute withdrawal)",
+      "Buprenorphine: partial reversal (may require higher doses)",
+      "Cardiovascular drugs: in post-operative patients, reversal may cause hypertension and arrhythmias"
+    ],
+    "dosage_forms": [
+      "Injection 0.4 mg/mL (IV/IM/SC)",
+      "Injection 1 mg/mL",
+      "Intranasal spray 1.8 mg/0.1 mL",
+      "Intranasal spray 4 mg/0.1 mL"
+    ]
+  },
+  {
+    "name": "Suxamethonium (Succinylcholine)",
+    "category": "Neuromuscular blocking agents (Depolarising)",
+    "indications": [
+      "Rapid sequence induction of anaesthesia",
+      "Endotracheal intubation",
+      "Short surgical procedures requiring neuromuscular blockade",
+      "Laryngospasm"
+    ],
+    "contraindications": [
+      "Personal or family history of malignant hyperthermia",
+      "Hyperkalaemia or conditions predisposing to it (burns, crush injury, denervation)",
+      "Penetrating eye injuries",
+      "Deficiency of plasma cholinesterase",
+      "Hypersensitivity to suxamethonium",
+      "Myopathies"
+    ],
+    "common_interactions": [
+      "Neostigmine, anticholinesterases: prolonged neuromuscular blockade",
+      "Aminoglycosides, clindamycin: enhanced and prolonged blockade",
+      "Volatile anaesthetics: malignant hyperthermia trigger in susceptible individuals",
+      "Lithium: enhanced and prolonged blockade",
+      "Metoclopramide: prolonged blockade due to cholinesterase inhibition"
+    ],
+    "dosage_forms": [
+      "Injection 50 mg/mL (IV/IM)",
+      "Injection 100 mg/mL (IV)"
+    ]
+  }
+]
