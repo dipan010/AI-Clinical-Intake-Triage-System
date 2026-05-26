@@ -133,9 +133,10 @@ python -m uvicorn src.app.main:app --host 0.0.0.0 --port 8000
 
 ## Demo
 
-<!-- Replace with actual GIF after recording -->
-> **Demo GIF placeholder** — Record a 30-second walkthrough showing:
-> voice input → symptom extraction → triage badge → SOAP note
+> **To run the demo locally:** `SVASTHYA_INFERENCE_MODE=mock make demo` then open http://localhost:8000
+>
+> The mock mode provides instant responses using keyword-matched clinical scenarios,
+> allowing full pipeline testing without GPU access.
 
 ## Benchmark Results
 
