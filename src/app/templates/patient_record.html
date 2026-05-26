@@ -1,1 +1,61 @@
-<!-- Patient record — will be implemented in Phase 12 -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SvasthyaSathi — Patient Record</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+    {% include "components/header.html" %}
+
+    <main class="container">
+        <h1 class="page-title">Patient Record</h1>
+
+        {% if patient %}
+        <div class="patient-header">
+            <div class="patient-info">
+                <h2>{{ patient.name or 'Anonymous Patient' }}</h2>
+                {% if patient.age %}<span class="patient-detail">Age: {{ patient.age }}</span>{% endif %}
+                {% if patient.gender %}<span class="patient-detail">Gender: {{ patient.gender }}</span>{% endif %}
+            </div>
+            <span class="patient-id">ID: {{ patient.id[:8] }}...</span>
+        </div>
+
+        <section class="timeline">
+            <h2>Encounter History</h2>
+            {% for enc in encounters %}
+            <div class="timeline-item">
+                <div class="timeline-header">
+                    <span class="encounter-badge triage-{{ enc.triage.triage_level if enc.triage else 'yellow' }}">
+                        {{ (enc.triage.triage_level if enc.triage else 'yellow') | upper }}
+                    </span>
+                    <span class="timeline-date">{{ enc.created_at[:16] }}</span>
+                </div>
+                <div class="timeline-body">
+                    <p class="complaint">{{ enc.complaint_text or 'No complaint recorded' }}</p>
+                    {% if enc.soap %}
+                    <details class="soap-details">
+                        <summary>View SOAP Note</summary>
+                        <div class="soap-note">
+                            <div class="soap-section"><h4>S — Subjective</h4><p>{{ enc.soap.subjective }}</p></div>
+                            <div class="soap-section"><h4>O — Objective</h4><p>{{ enc.soap.objective }}</p></div>
+                            <div class="soap-section"><h4>A — Assessment</h4><p>{{ enc.soap.assessment }}</p></div>
+                            <div class="soap-section"><h4>P — Plan</h4><p>{{ enc.soap.plan }}</p></div>
+                        </div>
+                    </details>
+                    {% endif %}
+                </div>
+            </div>
+            {% else %}
+            <p class="no-data">No encounters recorded for this patient.</p>
+            {% endfor %}
+        </section>
+        {% else %}
+        <p class="no-data">Patient not found.</p>
+        {% endif %}
+    </main>
+
+    <script src="/static/js/app.js"></script>
+</body>
+</html>

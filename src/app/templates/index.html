@@ -1,1 +1,61 @@
-<!-- Dashboard — will be implemented in Phase 12 -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SvasthyaSathi — Dashboard</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+    {% include "components/header.html" %}
+
+    <main class="container">
+        <h1 class="page-title">Dashboard</h1>
+
+        <div class="stats-grid">
+            <div class="stat-card">
+                <div class="stat-value" id="stat-total">{{ stats.total_encounters_today }}</div>
+                <div class="stat-label">Patients Today</div>
+            </div>
+            <div class="stat-card triage-green-bg">
+                <div class="stat-value" id="stat-green">{{ stats.triage_distribution.green }}</div>
+                <div class="stat-label">Green</div>
+            </div>
+            <div class="stat-card triage-yellow-bg">
+                <div class="stat-value" id="stat-yellow">{{ stats.triage_distribution.yellow }}</div>
+                <div class="stat-label">Yellow</div>
+            </div>
+            <div class="stat-card triage-orange-bg">
+                <div class="stat-value" id="stat-orange">{{ stats.triage_distribution.orange }}</div>
+                <div class="stat-label">Orange</div>
+            </div>
+            <div class="stat-card triage-red-bg">
+                <div class="stat-value" id="stat-red">{{ stats.triage_distribution.red }}</div>
+                <div class="stat-label">Red</div>
+            </div>
+        </div>
+
+        <a href="/intake" class="btn btn-primary btn-large">+ New Patient Intake</a>
+
+        <section class="recent-section">
+            <h2>Recent Encounters</h2>
+            <div class="encounter-list" id="encounter-list">
+                {% for e in stats.recent_encounters %}
+                <div class="encounter-card">
+                    <span class="encounter-badge triage-{{ e.triage_level }}">{{ e.triage_level | upper }}</span>
+                    <div class="encounter-info">
+                        <span class="encounter-complaint">{{ e.complaint_text[:80] }}</span>
+                        <span class="encounter-time">{{ e.created_at[:16] }}</span>
+                    </div>
+                </div>
+                {% else %}
+                <p class="no-data">No encounters yet today. Start a new intake.</p>
+                {% endfor %}
+            </div>
+        </section>
+    </main>
+
+    <script src="/static/js/app.js"></script>
+    <script>setInterval(refreshStats, 30000);</script>
+</body>
+</html>

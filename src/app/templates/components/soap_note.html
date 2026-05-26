@@ -1,1 +1,25 @@
-<!-- SOAP note component — will be implemented in Phase 12 -->
+<div class="soap-note" id="soap-note">
+    <h3>SOAP Note</h3>
+    <div class="soap-section">
+        <h4>S — Subjective</h4>
+        <p id="soap-subjective">{{ soap.subjective if soap else '' }}</p>
+    </div>
+    <div class="soap-section">
+        <h4>O — Objective</h4>
+        <p id="soap-objective">{{ soap.objective if soap else '' }}</p>
+    </div>
+    <div class="soap-section">
+        <h4>A — Assessment</h4>
+        <p id="soap-assessment">{{ soap.assessment if soap else '' }}</p>
+    </div>
+    <div class="soap-section">
+        <h4>P — Plan</h4>
+        <p id="soap-plan">{{ soap.plan if soap else '' }}</p>
+    </div>
+    {% if soap and soap.follow_up_days %}
+    <div class="soap-followup">
+        Follow-up in <strong>{{ soap.follow_up_days }} days</strong>
+    </div>
+    {% endif %}
+    <button class="btn btn-secondary" onclick="printSOAP()">Print SOAP Note</button>
+</div>

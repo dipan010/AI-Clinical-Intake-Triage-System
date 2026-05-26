@@ -1,1 +1,6 @@
-<!-- Triage badge component — will be implemented in Phase 12 -->
+<div class="triage-badge triage-{{ level }}">
+    <span class="triage-label">
+        {% if level == 'red' %}EMERGENCY{% elif level == 'orange' %}URGENT{% elif level == 'yellow' %}SEMI-URGENT{% else %}NON-URGENT{% endif %}
+    </span>
+    <span class="triage-level">{{ level | upper }}</span>
+</div>

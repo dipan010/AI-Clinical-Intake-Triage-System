@@ -1,1 +1,11 @@
-<!-- Voice input component — will be implemented in Phase 12 -->
+<div class="voice-input" id="voice-input-panel">
+    <button class="btn btn-voice" id="btn-record" onclick="toggleRecording()">
+        <span class="mic-icon" id="mic-icon">🎤</span>
+        <span id="record-label">Start Recording</span>
+    </button>
+    <div class="recording-indicator" id="recording-indicator" style="display:none;">
+        <span class="pulse-dot"></span> Recording...
+        <span id="record-timer">0s</span>
+    </div>
+    <p class="voice-hint">Speak the patient's complaint in Hindi, Odia, or English</p>
+</div>

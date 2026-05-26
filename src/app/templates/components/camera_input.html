@@ -1,1 +1,17 @@
-<!-- Camera input component — will be implemented in Phase 12 -->
+<div class="camera-input" id="camera-input-panel">
+    <video id="camera-preview" autoplay playsinline style="display:none;"></video>
+    <canvas id="camera-canvas" style="display:none;"></canvas>
+    <img id="captured-image" style="display:none;" alt="Captured clinical image">
+    <div class="camera-controls">
+        <button class="btn btn-camera" id="btn-start-camera" onclick="startCamera()">
+            📸 Open Camera
+        </button>
+        <button class="btn btn-primary" id="btn-capture" onclick="captureImage()" style="display:none;">
+            Capture Photo
+        </button>
+        <button class="btn btn-secondary" id="btn-retake" onclick="retakeImage()" style="display:none;">
+            Retake
+        </button>
+    </div>
+    <p class="camera-hint">Capture skin lesions, wounds, or eye conditions</p>
+</div>
